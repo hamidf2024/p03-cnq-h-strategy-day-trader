@@ -4,7 +4,8 @@ Owner's request: "now can you design and develop new model/method based on advan
 4 goals".
 
 **Result: the design fixed the failure that broke every earlier model, but it still did not reach the four goals.
-None of 120 settings passed the gate, so nothing was run on 2024-2026 (still 27 runs, 33 tested models).**
+None of 120 settings passed the gate. At the owner's request the closest setting was then run once on 2024-2026
+(run 28, section 4).**
 
 - **What worked.** In 50 of the 72 AA settings, no training-year month lost more than 10%; Stages 13-20 had
   months of about -30%.
@@ -87,5 +88,40 @@ both, which is the same trade-off as in Stages 16-18. With the information avail
 about 0.2-0.3, one stock), no combination of the earlier models' strengths has met all four goals on the training
 years.
 
-Nothing was run on 2024-2026. If the owner asks, the closest setting can be run once, recorded as a run without
-passing the gate (run 28).
+## 4. Run 28: the closest setting on 2024-2026 (owner's request, without passing the gate)
+
+Owner: "run the closest setting once on 2024-2026", and "still ensure no data leak, or over rule happen".
+`src/stage21_blind.py` (freeze / dry / blind / verify).
+
+**Checks before the run**
+
+- `freeze` on data copies cut at 2023-12-29 reproduced the training result exactly (51 trades, +1.478%, 82.4%),
+  then fitted the three forecasters on all of 2020-2023. Artefact: `stage21_frozen_AA21.pkl` (sha 7a84d6d0...).
+- **Leak check:** all 127 inputs (108 features and 19 wavelet features), the valid-day flags and the regime-age
+  filter are identical on every 2020-2023 day whether the data ends in December 2023 or November 2026 (largest
+  difference 0.0).
+- **Rules:** the setting is exactly the reported closest one, nothing was re-selected, and there is one logged run
+  (blind look 18, project test run 28, `gate_passed: false`).
+- `verify` reproduced the result identically, and a second run was refused.
+
+**Results**
+
+| 2024-2026 | AA. Guarded pyramid |
+|---|---|
+| Trades | 43 (24 first buys, 19 second buys) |
+| Profit per trade (95% range) | +0.78% (-0.71 to +2.07) |
+| Winners | 80.5% of decided trades (76.7% of all; 3 break-even exits) |
+| Steady months 2024 / 2025 / 2026 (need 8 / 8 / 8) | 6 / 6 / 5 |
+| Months of +5% | 4 / 4 / 5 |
+| Losing months (worst) | 2 / 2 / 3 (-9.7 / -9.5 / -9.5%) |
+| Profit per trade by year | +0.79% / +1.09% / +0.53% |
+| Exits (target / stop / break-even) | 33 / 7 / 3 |
+| Worst trade | -9.8% |
+| Consensus forecast rank correlation (20 sessions) | 0.20 |
+| Goal levels | WR3 |
+
+**Reading.** The floor held on unseen years: no month lost more than 9.7%. Several models that trade with
+small stops or short holds (B, D, E, G, H, L, V and the same-day rules) had also kept every test month within -10%. The higher-profit monthly campaigns (M, O, P, T,
+U, Y, Z) all had months near -30%. But AA reached level 3 only on win rate. Its profit per trade fell to +0.78%
+(training +1.48%), its months of +5% were 4-5 a year, and 2026 had three losing months. By the fixed ranking it is
+sixth of 34, and it enters the Top 10 at place 6. No model reaches level 1 on all four goals.

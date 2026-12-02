@@ -954,3 +954,8 @@ nothing was run on 2024-2026.*
   on strength, so at most 6 such months came in the weakest year.
 - **Adding campaigns inside a month that is already up makes it worse.** A
   later stopped trade often turned a winning month into a losing one (AA2).
+- **(Run 28) The floor held out of sample, the profit did not.** On 2024-2026
+  model AA kept every month within -10% (worst -9.7%), as designed, but its
+  profit per trade fell from +1.48% to +0.78% and it had only 4-5 months of
+  +5% a year. A structural guarantee carries over to new data; a forecast's
+  edge shrinks.

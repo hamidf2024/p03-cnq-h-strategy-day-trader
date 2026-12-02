@@ -301,7 +301,12 @@ optional regime-age filter, a second buy only once the first is up (whose stop t
 moves to its entry), stops of at most 9.5%. On the training years 50 of 72 settings
 kept every month within -10%, but none reached 8 months of +5% with at most two
 losing months (best weakest year: 6 months of +5%); 0 of 120 settings (with AA2)
-pass the gate. Not run. `docs/19`.
+pass the gate. At the owner's request the closest setting was run once on
+2024-2026 (run 28, after a leak check showing all inputs identical on 2020-2023
+with or without the test years): 43 trades, +0.78%, 80.5% winners (WR3), S
+6/6/5, months of +5% 4/4/5, losing months 2/2/3, every month within -10% (worst
+-9.7%). Rank 6 of 34; Top 10 now M, Z, U, T, Y, AA; E, O, P, Rule OR Model.
+`docs/19` Section 4.
 
 **Goal 4 eased to -10% (owner, 2026-12-02).** Re-scored from the saved trade
 lists, no model re-run: no model reaches GM1 and the ranking is unchanged (M, U,
