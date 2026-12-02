@@ -202,5 +202,19 @@
   "result_sha256": "7fe166e553497a171efda8db9aeb0ab7b007de674ab570939464893295cdeeef",
   "gate_passed": false,
   "note": "run at the owner's request (2026-12-02) without passing the Stage 20 gate"
+ },
+ "AA21_guarded_pyramid": {
+  "frozen_artefact": "stage21_frozen_AA21.pkl",
+  "frozen_sha256": "7a84d6d02ce98ae3f738fe5edd5b40518235291230f25f71a9a113d652f7398a",
+  "ran_on": "2026-12-02 18:38:22.569110",
+  "blind_window": [
+   "2024-01-01",
+   "2026-11-18"
+  ],
+  "blind_look_number": 18,
+  "project_test_run_number": 28,
+  "result_sha256": "60bbc187b69d18a69b3a57d7525af7556a76c7e7f6d8cb6939f84987b82da9bb",
+  "gate_passed": false,
+  "note": "run at the owner's request (2026-12-02) without passing the Stage 21 gate"
  }
 }

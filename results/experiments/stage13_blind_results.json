@@ -1313,5 +1313,91 @@
   ],
   "worst_month_total_pct": -31.6,
   "worst_trade": -16.6
+ },
+ "AA21_guarded_pyramid": {
+  "G": 0.784,
+  "GM": [
+   4,
+   4,
+   5
+  ],
+  "G_ci95": [
+   -0.71,
+   2.07
+  ],
+  "S": [
+   6,
+   6,
+   5
+  ],
+  "WR": 76.7,
+  "best_trade": 3.83,
+  "consensus_rank_ic_20": 0.201,
+  "exits": {
+   "breakeven": 3,
+   "stop": 7,
+   "target": 33
+  },
+  "losing_months": [
+   2,
+   2,
+   3
+  ],
+  "n": 43,
+  "per_year": {
+   "2024": {
+    "G": 0.789,
+    "GM": 4,
+    "S": 6,
+    "WR": 71.4,
+    "gm_counts": false,
+    "losing_months": 2,
+    "n": 14,
+    "need": 8,
+    "total_pct": 11.0,
+    "worst_month": -9.72
+   },
+   "2025": {
+    "G": 1.087,
+    "GM": 4,
+    "S": 6,
+    "WR": 84.6,
+    "gm_counts": false,
+    "losing_months": 2,
+    "n": 13,
+    "need": 8,
+    "total_pct": 14.1,
+    "worst_month": -9.5
+   },
+   "2026": {
+    "G": 0.533,
+    "GM": 5,
+    "S": 5,
+    "WR": 75.0,
+    "gm_counts": false,
+    "losing_months": 3,
+    "n": 16,
+    "need": 8,
+    "total_pct": 8.5,
+    "worst_month": -9.5
+   }
+  },
+  "second_buys": 19,
+  "setting": {
+   "T": 3.0,
+   "a": 2.5,
+   "q": 0.5,
+   "regime": true,
+   "s": 9.5
+  },
+  "share_of_days_regime_ok": 0.692,
+  "signals": 24,
+  "worst_month": [
+   -9.72,
+   -9.5,
+   -9.5
+  ],
+  "worst_month_total_pct": -9.7,
+  "worst_trade": -9.79
  }
 }

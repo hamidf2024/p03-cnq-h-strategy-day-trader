@@ -1,0 +1,59 @@
+{
+ "frozen_on": "2026-12-02 18:37:31.488043",
+ "cutoff": "2023-12-29",
+ "artefact": "stage21_frozen_AA21.pkl",
+ "sha256": "7a84d6d02ce98ae3f738fe5edd5b40518235291230f25f71a9a113d652f7398a",
+ "gate_passed": false,
+ "note": "run at the owner's request without passing the Stage 21 gate",
+ "training_result": {
+  "n": 51,
+  "second_buys": 24,
+  "G": 1.478,
+  "WR": 82.4,
+  "stops": 6,
+  "S": [
+   7,
+   8,
+   6
+  ],
+  "GM5": [
+   5,
+   8,
+   6
+  ],
+  "losing_months": [
+   2,
+   1,
+   3
+  ],
+  "worst_month": [
+   -9.5,
+   -9.5,
+   -9.87
+  ],
+  "need": [
+   7,
+   8,
+   7
+  ],
+  "G_by_year": [
+   1.286,
+   2.421,
+   0.758
+  ],
+  "worst_trade": -9.5,
+  "years_all_four": 1,
+  "level1_all_four": false,
+  "excess_vs_every_day": {
+   "2021": 1.23,
+   "2022": 1.19,
+   "2023": 0.26
+  },
+  "gate": {
+   "A": false,
+   "B": true,
+   "E": false
+  },
+  "passes": false
+ }
+}
