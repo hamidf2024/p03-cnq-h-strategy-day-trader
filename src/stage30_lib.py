@@ -33,7 +33,7 @@ class Bench30:
         self.sig = {s: b.signal_days(s, 'REF', b.ref[s], dict(fam='F1', q=0.5), self.allow[s]) for s in L.STOCKS}
         self.close = {s: b.D[s].close for s in list(b.D)}
         led = json.load(open('results/experiments/stage22_validation.json')); self.var_sr = led['variance_of_monthly_sharpe_across_models']
-        self.trials0 = led['trials_total'] + 24 + 24 + 24 + 12          # Stages 26, 27, 28 (+ twins)
+        self.trials0 = led['trials_total']          # the ledger in stage22_validation.json includes every stage so far
         end = b.end['CNQ']; first = self.sig['CNQ'][1]
         cfgM = dict(fam='F1', q=0.5, T=4.0, stop=15.0, hold=60, buys='close+next1000')
         tm, fm = b.run('CNQ', 'REF', b.ref['CNQ'], cfgM)
