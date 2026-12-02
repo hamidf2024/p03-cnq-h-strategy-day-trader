@@ -1115,3 +1115,10 @@ nothing was run on 2024-2026.*
   -1.13% (72% winners). The total hid two different trades.
 - **CNQ tends to pull back after a quick +3% rise.** Buying at that moment is
   buying the top of a short swing.
+
+## 30. Model AO addition (2026-12-02)
+
+- **A diagnosis can be right and still not be enough.** Re-buying on a 2% pullback
+  after a win lifted second buys from -1.13% to +0.57% a trade, but the first buy
+  on a strong day (+3.09%, 22 of 22) remains the only high-quality trade, about 0.7
+  a month.
