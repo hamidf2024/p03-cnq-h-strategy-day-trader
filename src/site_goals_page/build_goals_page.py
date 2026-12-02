@@ -49,6 +49,7 @@ DESC = {
  'R8_peer_fusion_stop5': 'Model E with a 5% stop added: buys CNQ on the Peer-Fusion model\u2019s strongest forecasts and holds 5 days.',
  'R10_monthly_campaign_four_goals': 'Two trades a month, one in each half, on the first day the Peer-Fusion model is at least neutral. Sells at +6%, at a 15% stop, or after 60 trading days. Built for all four goals.',
  'R13_two_buys_stop15': 'Model M’s signal and exit with two buys at different times: on the day after the signal it buys at 10:00 and again at 1:00 pm. Sells each at +4%, at a 15% stop, or after 60 trading days.',
+ 'AA21_guarded_pyramid': 'Stage 21. Built from the strengths of earlier models: each month, the first day the average of three forecasts (models R, Y and T) ranks in its top half while CNQ’s price regime is at least 20 sessions old, buys $1,000 at the close. A second $1,000 only once the first is up 2.5%, and the first trade’s stop then moves to break-even. +3% target, 9.5% stop, 60 trading days, so a month can lose at most about one stop. Run once at the owner’s request without passing the training test.',
  'Y20_lstm_campaign': 'Stage 20. A deep-learning (LSTM) network reads the last 60 days of 20 daily inputs for CNQ and five peer oil stocks and forecasts the next 5 sessions. Each month, the first day the forecast ranks in its top half: buys at that close and at 10:00 the next day. Sells each at +3%, at a 15% stop, or after 60 trading days. Run once at the owner’s request without passing the training test.',
  'Z20_regime_age_campaign': 'Stage 20. Model R’s month-ahead forecast, traded only when CNQ’s current price regime (found by Bayesian change-point detection on its daily moves) has lasted at least 20 sessions. Each month, the first such day the forecast ranks in its top half: buys at that close and at 10:00 the next day; sells at +3%, a 15% stop, or after 60 trading days. Run once at the owner’s request without passing the training test.',
  'V16_sector_anchor': 'Stage 16. Buys $1,000 of CNQ and sells short a matching amount of the sector fund XLE (amount from a Kalman filter) when CNQ has fallen behind its sector over 20 sessions; the reverse when it has run ahead. Closes at +2% or −2% on the combined result, or after 10 trading days. Profit is shown as a % of the $1,000 CNQ leg. Run once at the owner’s request without passing the training test.',
@@ -58,7 +59,7 @@ DESC = {
  'R9_one_a_month_stop15': 'One trade a month, on the first day the Peer-Fusion model is at least neutral. Sells at +4%, at a 15% stop, or after 60 trading days.',
  'R6_one_a_month': 'One trade a month, on the first day the Peer-Fusion model is at least neutral. Sells at +4%, or after 60 trading days if the target is not reached. No stop.',
 }
-NEW_STAGE = 20
+NEW_STAGE = 21
 KIND = {c['id']: ('Same-day' if c['holding'] == 'same day' else 'Multi-day') for c in d['methods']}
 SHORT = {'Donchian_long': 'Donchian long-only', 'Donchian_ls': 'Donchian long+short', 'R8_peer_fusion_stop5': 'L. Peer-Fusion, 5% stop',
          'R4_goal_shaped_exits': 'H. Target and stop', 'R6_one_a_month': 'J. One-a-month, no stop'}
@@ -647,7 +648,7 @@ html = f'''<!doctype html>
         <li>A rising stock helps long trades. CNQ rose about 39% over the test period, and a randomly timed 5-day purchase made +0.35% on average.</li>
         <li>Forward test. Models M, O and L were frozen on November 23, 2026. They will be scored on trades opened after that date when new price data is added. Nothing about them may be changed.</li>
         <li>Goal 4. No model reaches level 1 on monthly profit in every year. Only two years of any model keep its rule: U&rsquo;s 2025 and Z&rsquo;s 2026. The usual cause is a month in which two buys are stopped at 15% each.</li>
-        <li>Run without passing the training test. Models O, T, U, V, Y and Z did not pass their training-years test and were run once on the test years at the owner&rsquo;s request; they are marked as such. Every stage, including the many designs tested on the training years and never run, is in the <a href="project-03-research-phase.html">research phase summary</a>.</li>
+        <li>Run without passing the training test. Models O, T, U, V, Y, Z and AA did not pass their training-years test and were run once on the test years at the owner&rsquo;s request; they are marked as such. Every stage, including the many designs tested on the training years and never run, is in the <a href="project-03-research-phase.html">research phase summary</a>.</li>
         <li>2026 has 11 months of data. Its months are judged on the same fractions (8/12, 10/12, 12/12).</li>
       </ul>
     </div>
