@@ -1096,3 +1096,14 @@ nothing was run on 2024-2026.*
   signal (rank correlation 0.33 with the next 20 sessions, 0.32 with model R)
   made only +0.2-0.8% a trade as an entry for a +2.5-3% target; combined with
   model R it added trades but not months of +5%.
+
+## 28. Model AM addition (2026-12-02)
+
+- **Measure how far winners dip before tightening a stop.** 16 of model Z's 53
+  winning buys fell more than 5% below entry before reaching +3%. A 10% stop
+  shared by two buys (about 5% each) sold them at a loss: win rate fell from
+  94.6% to 66-86%.
+- **Check the code by reproducing the reference.** With a 30% budget the pooled
+  stop never binds, and AM matched model Z trade for trade.
+- **Exact ties need a tolerance.** Two +2.5% exits sum to 4.99999..., which a
+  ">= 5" test misses.
