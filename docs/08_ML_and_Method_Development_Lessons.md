@@ -1107,3 +1107,11 @@ nothing was run on 2024-2026.*
   stop never binds, and AM matched model Z trade for trade.
 - **Exact ties need a tolerance.** Two +2.5% exits sum to 4.99999..., which a
   ">= 5" test misses.
+
+## 29. Model AN addition (2026-12-02)
+
+- **Split the result by position in the sequence.** In the best chain setting the
+  first buys won 18 of 18 (+3.11%), while buys made at once after a +3% win lost
+  -1.13% (72% winners). The total hid two different trades.
+- **CNQ tends to pull back after a quick +3% rise.** Buying at that moment is
+  buying the top of a short swing.
