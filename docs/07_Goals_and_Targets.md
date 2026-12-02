@@ -308,6 +308,18 @@ with or without the test years): 43 trades, +0.78%, 80.5% winners (WR3), S
 -9.7%). Rank 6 of 34; Top 10 now M, Z, U, T, Y, AA; E, O, P, Rule OR Model.
 `docs/19` Section 4.
 
+**Runs 29-31 (Stage 25b, 2026-12-02).** At the owner's request, three settings
+that did not pass the gate were run once each on 2024-2026, after exact
+reproduction and a leak check (ATR20, regime age and all 108 inputs identical on
+2020-2023 with or without the test years). AB (model Z with a target of 1.25 x
+the 20-day range): 54 trades, +1.29%, 90.7% winners, S 7/8/9, months of +5%
+7/6/9, losing 1/2/0; rank 3 of 37. AC (many trades a month, open stops capped at
+10%, +5% lock): 81 trades, +0.73%, 63.0%, S 4/4/4; rank 13, keeps 5%. AD (AB with
+volatility-scaled stakes, scored per $1,000 of stake): +1.18%, 90.7%, months of
++5% 7/8/9, bootstrap chance of a passing year 0.40 (Z 0.35), but its worst trade
+is -18.9% of $1,000, so it breaks the 15% limit and is not ranked. Ranking now M,
+Z, AB, U, T, Y; 37 models; 31 runs. `docs/23`.
+
 **Goal 4 eased to -10% (owner, 2026-12-02).** Re-scored from the saved trade
 lists, no model re-run: no model reaches GM1 and the ranking is unchanged (M, U,
 T, O, P). The closest year is T's 2025 (10 months of +5%, one losing month of

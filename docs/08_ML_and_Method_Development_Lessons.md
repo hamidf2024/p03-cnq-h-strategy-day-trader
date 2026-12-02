@@ -998,3 +998,18 @@ nothing was run on 2024-2026.*
   WR and S (0.83) on the training years, but fewer months of +5% in calm years.
 - **Report PBO with the effect sizes.** PBO was low (0.01) only because the 24
   settings differ by a lot, not because any of them beats the reference.
+
+## 20. Stage 25b addition (checks, capped engine, sized stakes, runs 29-31, 2026-12-02)
+
+- **Look at the neighbours before believing a peak.** The 1.25 x ATR target had a
+  0.55 chance of a passing training year; 1.125 x and 1.375 x had 0.39 and 0.28.
+  On 2024-2026 it made +1.29% a trade against +1.38% for the fixed +3% it was
+  meant to improve. A setting whose neighbours are much worse is fitted noise.
+- **A risk cap is a seat belt, not an engine.** Capping open stops at 10% with a
+  floor guard cut the worst months from about -30% to about -12%, but the daily
+  entries still made only +0.7% a trade at a 63% win rate.
+- **Scaling the stake changes the months, not the edge, and can break a limit.**
+  Volatility-scaled stakes gave the best bootstrap chance of a passing test year
+  (0.40), but calm-month stakes of up to $2,000 turned a 15% stop into -18.9% of
+  $1,000. Score sized trades per $1,000 of stake and check the loss limit on
+  that basis.
