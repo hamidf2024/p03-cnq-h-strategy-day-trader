@@ -1013,3 +1013,15 @@ nothing was run on 2024-2026.*
   (0.40), but calm-month stakes of up to $2,000 turned a 15% stop into -18.9% of
   $1,000. Score sized trades per $1,000 of stake and check the loss limit on
   that basis.
+
+## 21. Stage 26 addition (EIA oil-event engine, 2026-12-02)
+
+- **Check a scheduled event against the tape before using it.** The EIA release
+  time (Wednesday 10:30, Thursday 11:00 after a Monday holiday) was confirmed by
+  USO's volume spike (3.4x the prior bars, >2x in 75% of 179 weeks).
+- **Always run a placebo day.** The oil surprise's correlation with CNQ's next 1-5
+  days was 0.02 / 0.02 / -0.01 on release days and 0.08 / 0.04 / -0.04 on
+  Tuesdays: the event adds nothing. CNQ does not catch up with oil after the
+  report; it has already moved within 30 minutes.
+- **Rare, edgeless trades look safe.** Months were shallow only because there were
+  one or two small trades in them.
