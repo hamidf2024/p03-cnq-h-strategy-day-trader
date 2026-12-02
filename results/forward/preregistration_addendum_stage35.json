@@ -1,0 +1,58 @@
+{
+ "registered_on": "2026-12-02 22:13:07.963446+00:00",
+ "stage": 35,
+ "forward_start": "2026-11-23",
+ "minimum_horizon_months": 12,
+ "original_registration": {
+  "file": "preregistration.json",
+  "registered_on": "2026-12-02 19:32:04.451481+00:00",
+  "sha256": "9c5afdb33a161d508dbbd918d2237298f7047bd9c2c226d2055b1cee550b1941"
+ },
+ "added_models": [
+  {
+   "id": "AB25_vol_target_campaign",
+   "artefact": "stage25b_frozen_manifest.json",
+   "sha256": "5fc832fbcc8ad690055ad3ebc42fd482fc31f3af74043d69faabc684b3a5fc0d",
+   "base_artefacts": {
+    "stage20_frozen_Z20.pkl": "fed0ae5fd9768282ffb5a01896f57e505de98f44c27facbe8fcb8683cd262e0f",
+    "stage21_frozen_AA21.pkl": "7a84d6d02ce98ae3f738fe5edd5b40518235291230f25f71a9a113d652f7398a"
+   }
+  },
+  {
+   "id": "AC25_capped_daily",
+   "artefact": "stage25b_frozen_manifest.json",
+   "sha256": "5fc832fbcc8ad690055ad3ebc42fd482fc31f3af74043d69faabc684b3a5fc0d",
+   "base_artefacts": {
+    "stage20_frozen_Z20.pkl": "fed0ae5fd9768282ffb5a01896f57e505de98f44c27facbe8fcb8683cd262e0f",
+    "stage21_frozen_AA21.pkl": "7a84d6d02ce98ae3f738fe5edd5b40518235291230f25f71a9a113d652f7398a"
+   }
+  },
+  {
+   "id": "AD25_vol_sized",
+   "artefact": "stage25b_frozen_manifest.json",
+   "sha256": "5fc832fbcc8ad690055ad3ebc42fd482fc31f3af74043d69faabc684b3a5fc0d",
+   "base_artefacts": {
+    "stage20_frozen_Z20.pkl": "fed0ae5fd9768282ffb5a01896f57e505de98f44c27facbe8fcb8683cd262e0f",
+    "stage21_frozen_AA21.pkl": "7a84d6d02ce98ae3f738fe5edd5b40518235291230f25f71a9a113d652f7398a"
+   }
+  }
+ ],
+ "final_frozen_set": [
+  "R9_one_a_month_stop15",
+  "R8_peer_fusion_stop5",
+  "R13_two_buys_stop15",
+  "T15_wavelet_campaign",
+  "U15_meta_label_campaign",
+  "V16_sector_anchor",
+  "Y20_lstm_campaign",
+  "Z20_regime_age_campaign",
+  "AA21_guarded_pyramid",
+  "AB25_vol_target_campaign",
+  "AC25_capped_daily",
+  "AD25_vol_sized"
+ ],
+ "note": "Frozen in Stage 25b before any trade opened on or after the forward start had been scored. Stages 26-33 produced no model that passed its gate, so none is added. AD25 is scored per $1,000 of stake and breaks the 15% loss limit; it is followed but not ranked.",
+ "goals": "G >= 1% per trade; WR >= 50%; S 8 of 12 months with average trade > 1%; GM 8 of 12 months summing to >= 5% with at most two losing months, each >= -10% (owner rules as of 2026-12-02)",
+ "reporting": "monthly per model: trades, G, WR, month total, month average; cumulative: bootstrap P(year passes all four) with gate_f.p_year_passes, binomial 90% interval of the share of months meeting S and GM, losing months; open trades listed separately",
+ "rule": "no model may be changed, re-selected or re-tuned on forward data; a model whose forward win rate falls below its break-even win rate after 24 closed trades is flagged as falsified"
+}
