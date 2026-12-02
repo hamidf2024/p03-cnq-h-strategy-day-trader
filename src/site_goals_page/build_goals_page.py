@@ -53,6 +53,9 @@ DESC = {
  'AB25_vol_target_campaign': 'Stage 25. Model Z unchanged except the exit: the target is 1.25 times CNQ’s average daily range over the last 20 sessions (clipped to 1.5–6%, about 3.5% on average) instead of a fixed +3%; 15% stop; 60 trading days. Run once at the owner’s request without passing the training test.',
  'AC25_capped_daily': 'Stage 25. Buys $1,000 at the close on each day the average of three forecasts (models R, Y and T) ranks in its top 40% while CNQ’s price regime is at least 20 sessions old; +3% target, 3% stop, 10 trading days. Open stops may add up to at most 10%, no new trade once the month is up 5%, and none that could take the month below −10%. Run once at the owner’s request without passing the training test.',
  'AD25_vol_sized': 'Stage 25. Model AB’s trades with the stake scaled to volatility: $1,000 times the past year’s median daily range divided by the current one (0.5 to 2 times), so a stop costs about the same in calm and wild months. Scored per $1,000 of stake; its largest loss (−18.9% of $1,000) breaks the 15% limit, so it is scored but not ranked. Run once at the owner’s request without passing the training test.',
+ 'AE28_triple_barrier_campaign': 'Stage 28. Model Z’s campaign driven by a different forecast: trees trained on whether a buy reaches +3% before falling 15% within 60 sessions (the trade’s own outcome), overlapping examples down-weighted; settled-regime filter; +3% target, 15% stop, 60 trading days. Run once at the owner’s request without passing the training test.',
+ 'AF30_oilvol_filter_campaign': 'Stage 30. Model Z with an oil-volatility filter: when the oil fund USO’s 20-day volatility is in its worst 20% of the past year, the month’s buy waits for the next allowed day. Run once at the owner’s request without passing the training test.',
+ 'AG32_semivar_filter_campaign': 'Stage 32. Model Z with a tail filter: a month’s buy is skipped when CNQ’s recent downside swings (20-day downside semi-deviation) are in their worst 20% of the past year. Run once at the owner’s request without passing the training test.',
  'Y20_lstm_campaign': 'Stage 20. A deep-learning (LSTM) network reads the last 60 days of 20 daily inputs for CNQ and five peer oil stocks and forecasts the next 5 sessions. Each month, the first day the forecast ranks in its top half: buys at that close and at 10:00 the next day. Sells each at +3%, at a 15% stop, or after 60 trading days. Run once at the owner’s request without passing the training test.',
  'Z20_regime_age_campaign': 'Stage 20. Model R’s month-ahead forecast, traded only when CNQ’s current price regime (found by Bayesian change-point detection on its daily moves) has lasted at least 20 sessions. Each month, the first such day the forecast ranks in its top half: buys at that close and at 10:00 the next day; sells at +3%, a 15% stop, or after 60 trading days. Run once at the owner’s request without passing the training test.',
  'V16_sector_anchor': 'Stage 16. Buys $1,000 of CNQ and sells short a matching amount of the sector fund XLE (amount from a Kalman filter) when CNQ has fallen behind its sector over 20 sessions; the reverse when it has run ahead. Closes at +2% or −2% on the combined result, or after 10 trading days. Profit is shown as a % of the $1,000 CNQ leg. Run once at the owner’s request without passing the training test.',
@@ -100,8 +103,11 @@ def usd(v, nd=0, sign=True):
     return (MIN if v < -0.5 * 10 ** -nd else ('+' if sign and v > 0 else '')) + s
 
 
+NEW_STAGES = {28, 30, 32}
+
+
 def NEWTAG(c):
-    return ' <span class="tag newtag">New</span>' if c['stage'] == NEW_STAGE else ''
+    return ' <span class="tag newtag">New</span>' if c['stage'] in NEW_STAGES else ''
 
 
 def meter(kind, value, lv, compact=False):
@@ -703,8 +709,8 @@ html = f'''<!doctype html>
         <li>The test years have now been looked at {LOOKS} times by different models. Each extra look makes a lucky result more likely, so the newest results need confirming on data after November 2026.</li>
         <li>A rising stock helps long trades. CNQ rose about 39% over the test period, and a randomly timed 5-day purchase made +0.35% on average.</li>
         <li>Forward test. Twelve frozen models (M, L, O, T, U, V, Y, Z, AA, AB, AC and AD) were pre-registered on December 2, 2026. They will be scored on trades opened on or after November 23, 2026 as new price data is added, for at least 12 months. Nothing about them may be changed.</li>
-        <li>Goal 4. No model reaches level 1 on monthly profit in every year. Only three years of any ranked model keep its rule: U&rsquo;s 2025, and Z&rsquo;s and AB&rsquo;s 2026. The usual cause is a month in which two buys are stopped at 15% each.</li>
-        <li>Run without passing the training test. Models O, T, U, V, Y, Z, AA, AB, AC and AD did not pass their training-years test and were run once on the test years at the owner&rsquo;s request; they are marked as such. Every stage, including the many designs tested on the training years and never run, is in the <a href="project-03-research-phase.html">research phase summary</a>.</li>
+        <li>Goal 4. No model reaches level 1 on monthly profit in every year. Only five years of any ranked model keep its rule: U&rsquo;s 2025, and Z&rsquo;s, AB&rsquo;s, AE&rsquo;s and AG&rsquo;s 2026. The usual cause is a month in which two buys are stopped at 15% each.</li>
+        <li>Run without passing the training test. Models O, T, U, V, Y, Z, AA, AB, AC, AD, AE, AF and AG did not pass their training-years test and were run once on the test years at the owner&rsquo;s request; they are marked as such. Every stage, including the many designs tested on the training years and never run, is in the <a href="project-03-research-phase.html">research phase summary</a>.</li>
         <li>2026 has 11 months of data. Its months are judged on the same fractions (8/12, 10/12, 12/12).</li>
       </ul>
     </div>
