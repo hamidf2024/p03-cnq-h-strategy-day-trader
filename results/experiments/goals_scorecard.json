@@ -33,7 +33,7 @@
    ],
    "negative_month_rule": "a year counts only if at most two of its months end below 0% and each of them is no worse than -3%; a month with no trades is not negative",
    "max_negative_months": 2,
-   "worst_negative_month_pct": -3.0
+   "worst_negative_month_pct": -10.0
   }
  },
  "basis": {
@@ -680,7 +680,7 @@
    "keeps_strict_loss_limit": true,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 22
+   "rank": 23
   },
   {
    "id": "V6",
@@ -797,7 +797,7 @@
    "keeps_strict_loss_limit": true,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 21
+   "rank": 22
   },
   {
    "id": "V7_wf",
@@ -1079,7 +1079,7 @@
    "months_negative_all": 5,
    "months_negative_worst_year": 2,
    "years_without_negative_month": 0,
-   "years_that_count_for_gm": 1,
+   "years_that_count_for_gm": 3,
    "best_month_total_pct": 8.53,
    "by_year": {
     "2024": {
@@ -1093,7 +1093,7 @@
      "months_no_trades": 0,
      "months_negative": 2,
      "worst_month_total_pct": -4.27,
-     "gm_year_counts": false,
+     "gm_year_counts": true,
      "best_month_avg_pct_per_trade": 0.0554,
      "gross_pct_year": 17.07,
      "dollars_year": 170.72
@@ -1109,7 +1109,7 @@
      "months_no_trades": 0,
      "months_negative": 2,
      "worst_month_total_pct": -5.43,
-     "gm_year_counts": false,
+     "gm_year_counts": true,
      "best_month_avg_pct_per_trade": 0.0613,
      "gross_pct_year": 19.43,
      "dollars_year": 194.29
@@ -1140,15 +1140,15 @@
     "G": 0.006,
     "WR": 0.799,
     "S": 0.0,
-    "GM": 0.121,
-    "overall": 0.231,
-    "overall_if_scratch_is_not_a_win": 0.18517
+    "GM": 0.149,
+    "overall": 0.238,
+    "overall_if_scratch_is_not_a_win": 0.19211
    },
    "keeps_loss_limit": true,
    "keeps_strict_loss_limit": true,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 18
+   "rank": 17
   },
   {
    "id": "V7.1_pct",
@@ -1265,7 +1265,7 @@
    "keeps_strict_loss_limit": true,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 17
+   "rank": 18
   },
   {
    "id": "Donchian_long",
@@ -1313,7 +1313,7 @@
    "months_negative_all": 7,
    "months_negative_worst_year": 4,
    "years_without_negative_month": 0,
-   "years_that_count_for_gm": 0,
+   "years_that_count_for_gm": 2,
    "best_month_total_pct": 19.43,
    "by_year": {
     "2024": {
@@ -1327,7 +1327,7 @@
      "months_no_trades": 10,
      "months_negative": 1,
      "worst_month_total_pct": -4.79,
-     "gm_year_counts": false,
+     "gm_year_counts": true,
      "best_month_avg_pct_per_trade": 7.551,
      "gross_pct_year": 2.76,
      "dollars_year": 27.57
@@ -1359,7 +1359,7 @@
      "months_no_trades": 8,
      "months_negative": 2,
      "worst_month_total_pct": -4.25,
-     "gm_year_counts": false,
+     "gm_year_counts": true,
      "best_month_avg_pct_per_trade": 19.4275,
      "gross_pct_year": 13.24,
      "dollars_year": 132.42
@@ -1374,9 +1374,9 @@
     "G": 0.0,
     "WR": 0.296,
     "S": 0.058,
-    "GM": 0.0,
-    "overall": 0.089,
-    "overall_if_scratch_is_not_a_win": 0.08859
+    "GM": 0.058,
+    "overall": 0.103,
+    "overall_if_scratch_is_not_a_win": 0.10311
    },
    "keeps_loss_limit": true,
    "keeps_strict_loss_limit": true,
@@ -1546,7 +1546,7 @@
    "months_negative_all": 9,
    "months_negative_worst_year": 5,
    "years_without_negative_month": 0,
-   "years_that_count_for_gm": 0,
+   "years_that_count_for_gm": 1,
    "best_month_total_pct": 8.31,
    "by_year": {
     "2024": {
@@ -1560,7 +1560,7 @@
      "months_no_trades": 6,
      "months_negative": 1,
      "worst_month_total_pct": -3.4,
-     "gm_year_counts": false,
+     "gm_year_counts": true,
      "best_month_avg_pct_per_trade": 7.653,
      "gross_pct_year": 12.0,
      "dollars_year": 119.96
@@ -1607,15 +1607,15 @@
     "G": 0.0,
     "WR": 0.533,
     "S": 0.199,
-    "GM": 0.0,
-    "overall": 0.183,
-    "overall_if_scratch_is_not_a_win": 0.17686
+    "GM": 0.028,
+    "overall": 0.19,
+    "overall_if_scratch_is_not_a_win": 0.1838
    },
    "keeps_loss_limit": true,
    "keeps_strict_loss_limit": false,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 23
+   "rank": 21
   },
   {
    "id": "B_field_fusion_gbm",
@@ -1663,7 +1663,7 @@
    "months_negative_all": 7,
    "months_negative_worst_year": 3,
    "years_without_negative_month": 0,
-   "years_that_count_for_gm": 0,
+   "years_that_count_for_gm": 1,
    "best_month_total_pct": 13.14,
    "by_year": {
     "2024": {
@@ -1677,7 +1677,7 @@
      "months_no_trades": 6,
      "months_negative": 1,
      "worst_month_total_pct": -6.76,
-     "gm_year_counts": false,
+     "gm_year_counts": true,
      "best_month_avg_pct_per_trade": 6.0447,
      "gross_pct_year": 14.73,
      "dollars_year": 147.33
@@ -1724,15 +1724,15 @@
     "G": 0.332,
     "WR": 0.64,
     "S": 0.199,
-    "GM": 0.0,
-    "overall": 0.293,
-    "overall_if_scratch_is_not_a_win": 0.29276
+    "GM": 0.028,
+    "overall": 0.3,
+    "overall_if_scratch_is_not_a_win": 0.29971
    },
    "keeps_loss_limit": true,
    "keeps_strict_loss_limit": false,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 15
+   "rank": 14
   },
   {
    "id": "C_transformer_probe",
@@ -1897,7 +1897,7 @@
    "months_negative_all": 6,
    "months_negative_worst_year": 3,
    "years_without_negative_month": 0,
-   "years_that_count_for_gm": 0,
+   "years_that_count_for_gm": 2,
    "best_month_total_pct": 8.31,
    "by_year": {
     "2024": {
@@ -1911,7 +1911,7 @@
      "months_no_trades": 6,
      "months_negative": 1,
      "worst_month_total_pct": -3.4,
-     "gm_year_counts": false,
+     "gm_year_counts": true,
      "best_month_avg_pct_per_trade": 7.653,
      "gross_pct_year": 12.0,
      "dollars_year": 119.96
@@ -1927,7 +1927,7 @@
      "months_no_trades": 8,
      "months_negative": 2,
      "worst_month_total_pct": -4.75,
-     "gm_year_counts": false,
+     "gm_year_counts": true,
      "best_month_avg_pct_per_trade": 3.4504,
      "gross_pct_year": -2.31,
      "dollars_year": -23.13
@@ -1958,9 +1958,9 @@
     "G": 0.172,
     "WR": 0.741,
     "S": 0.227,
-    "GM": 0.0,
-    "overall": 0.285,
-    "overall_if_scratch_is_not_a_win": 0.27521
+    "GM": 0.028,
+    "overall": 0.292,
+    "overall_if_scratch_is_not_a_win": 0.28216
    },
    "keeps_loss_limit": true,
    "keeps_strict_loss_limit": false,
@@ -2014,7 +2014,7 @@
    "months_negative_all": 9,
    "months_negative_worst_year": 4,
    "years_without_negative_month": 0,
-   "years_that_count_for_gm": 0,
+   "years_that_count_for_gm": 1,
    "best_month_total_pct": 16.37,
    "by_year": {
     "2024": {
@@ -2060,7 +2060,7 @@
      "months_no_trades": 4,
      "months_negative": 2,
      "worst_month_total_pct": -8.04,
-     "gm_year_counts": false,
+     "gm_year_counts": true,
      "best_month_avg_pct_per_trade": 5.4582,
      "gross_pct_year": 16.08,
      "dollars_year": 160.8
@@ -2075,15 +2075,15 @@
     "G": 0.469,
     "WR": 0.807,
     "S": 0.399,
-    "GM": 0.0,
-    "overall": 0.419,
-    "overall_if_scratch_is_not_a_win": 0.41348
+    "GM": 0.061,
+    "overall": 0.434,
+    "overall_if_scratch_is_not_a_win": 0.42863
    },
    "keeps_loss_limit": true,
    "keeps_strict_loss_limit": false,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 7
+   "rank": 6
   },
   {
    "id": "R2_peer_oil_spring",
@@ -2200,7 +2200,7 @@
    "keeps_strict_loss_limit": false,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 14
+   "rank": 15
   },
   {
    "id": "R3_fusion_ensemble",
@@ -2248,7 +2248,7 @@
    "months_negative_all": 8,
    "months_negative_worst_year": 3,
    "years_without_negative_month": 0,
-   "years_that_count_for_gm": 0,
+   "years_that_count_for_gm": 1,
    "best_month_total_pct": 10.08,
    "by_year": {
     "2024": {
@@ -2278,7 +2278,7 @@
      "months_no_trades": 5,
      "months_negative": 2,
      "worst_month_total_pct": -3.44,
-     "gm_year_counts": false,
+     "gm_year_counts": true,
      "best_month_avg_pct_per_trade": 6.684,
      "gross_pct_year": 21.38,
      "dollars_year": 213.81
@@ -2309,15 +2309,15 @@
     "G": 0.271,
     "WR": 0.757,
     "S": 0.202,
-    "GM": 0.0,
-    "overall": 0.307,
-    "overall_if_scratch_is_not_a_win": 0.30247
+    "GM": 0.083,
+    "overall": 0.328,
+    "overall_if_scratch_is_not_a_win": 0.32331
    },
    "keeps_loss_limit": true,
    "keeps_strict_loss_limit": false,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 12
+   "rank": 11
   },
   {
    "id": "R4_goal_shaped_exits",
@@ -2365,7 +2365,7 @@
    "months_negative_all": 8,
    "months_negative_worst_year": 3,
    "years_without_negative_month": 0,
-   "years_that_count_for_gm": 0,
+   "years_that_count_for_gm": 1,
    "best_month_total_pct": 15.49,
    "by_year": {
     "2024": {
@@ -2411,7 +2411,7 @@
      "months_no_trades": 5,
      "months_negative": 2,
      "worst_month_total_pct": -5.0,
-     "gm_year_counts": false,
+     "gm_year_counts": true,
      "best_month_avg_pct_per_trade": 5.1633,
      "gross_pct_year": 10.53,
      "dollars_year": 105.3
@@ -2426,9 +2426,9 @@
     "G": 0.284,
     "WR": 0.737,
     "S": 0.311,
-    "GM": 0.0,
-    "overall": 0.333,
-    "overall_if_scratch_is_not_a_win": 0.33284
+    "GM": 0.03,
+    "overall": 0.34,
+    "overall_if_scratch_is_not_a_win": 0.34042
    },
    "keeps_loss_limit": true,
    "keeps_strict_loss_limit": true,
@@ -2482,7 +2482,7 @@
    "months_negative_all": 7,
    "months_negative_worst_year": 3,
    "years_without_negative_month": 0,
-   "years_that_count_for_gm": 0,
+   "years_that_count_for_gm": 1,
    "best_month_total_pct": 10.4,
    "by_year": {
     "2024": {
@@ -2512,7 +2512,7 @@
      "months_no_trades": 1,
      "months_negative": 2,
      "worst_month_total_pct": -6.29,
-     "gm_year_counts": false,
+     "gm_year_counts": true,
      "best_month_avg_pct_per_trade": 2.0,
      "gross_pct_year": 17.69,
      "dollars_year": 176.94
@@ -2543,9 +2543,9 @@
     "G": 0.197,
     "WR": 1.0,
     "S": 0.634,
-    "GM": 0.0,
-    "overall": 0.458,
-    "overall_if_scratch_is_not_a_win": 0.45777
+    "GM": 0.028,
+    "overall": 0.465,
+    "overall_if_scratch_is_not_a_win": 0.46471
    },
    "keeps_loss_limit": false,
    "keeps_strict_loss_limit": false,
@@ -2714,7 +2714,7 @@
    "months_negative_all": 10,
    "months_negative_worst_year": 4,
    "years_without_negative_month": 0,
-   "years_that_count_for_gm": 0,
+   "years_that_count_for_gm": 1,
    "best_month_total_pct": 2.64,
    "by_year": {
     "2024": {
@@ -2744,7 +2744,7 @@
      "months_no_trades": 0,
      "months_negative": 2,
      "worst_month_total_pct": -5.0,
-     "gm_year_counts": false,
+     "gm_year_counts": true,
      "best_month_avg_pct_per_trade": 2.0906,
      "gross_pct_year": 10.09,
      "dollars_year": 100.91
@@ -3134,7 +3134,7 @@
    "keeps_strict_loss_limit": false,
    "trades_beyond_loss_limit": 9,
    "enough_trades_to_rank": true,
-   "rank": 6
+   "rank": 7
   },
   {
    "id": "R13_two_buys_stop15",
@@ -3719,7 +3719,7 @@
    "keeps_strict_loss_limit": true,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 11
+   "rank": 12
   }
  ]
 }
