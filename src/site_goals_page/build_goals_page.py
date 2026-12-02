@@ -69,6 +69,18 @@ def nm(c): return SHORT.get(c['id'], c['name'])
 ORDER = sorted(d['methods'], key=lambda c: (c.get('rank', 99), -c['progress']['overall']))
 TOP10 = [(M[t['id']], t) for t in d['top10']]      # owner, 2026-12-02: places 1-6 by overall rank, 7-10 the best on G, WR, S, GM not already listed
 TOP5 = [c for c, _ in TOP10]
+# owner, 2026-12-02: mark which goal(s) each of places 1-6 leads, among all ranked models (ties: every leader is marked)
+_RANKED = [c for c in d['methods'] if c.get('rank')]
+_BEST_KEYS = {'G': ('Best on profit per trade', lambda c: (c['gross_pct_per_trade'],)),
+              'WR': ('Best on win rate', lambda c: (c['win_rate'],)),
+              'S': ('Best on steady months', lambda c: (c['months_above_1pct_worst_year_per_12'], c['progress']['S'])),
+              'GM': ('Best on monthly profit', lambda c: (c['progress']['GM'], c['months_total_5pct_worst_year_per_12']))}
+BEST_ON = {}
+for _g, (_lbl, _k) in _BEST_KEYS.items():
+    _top = max(_k(c) for c in _RANKED)
+    for c in _RANKED:
+        if _k(c) == _top:
+            BEST_ON.setdefault(c['id'], []).append((_g, _lbl))
 STRICT5 = [M[i]['name'] for i in d['top5_if_scratch_is_not_a_win']]
 
 G_MAX, WR_MAX, S_MAX = 3.5, 100.0, 12.0
@@ -184,7 +196,7 @@ goals_html = (
 def top_row(c, t):
     g, wr = c['gross_pct_per_trade'], c['win_rate']
     why = (f'<span class="why goalpick">{E(t["reason"].split(" (")[0])} &middot; overall rank {c["rank"]}</span>' if t.get('goal')
-           else f'<span class="why">Overall rank {c["rank"]}</span>')
+           else f'<span class="why">Overall rank {c["rank"]}</span>' + ''.join(f'<span class="besttag">{lbl}</span>' for _, lbl in BEST_ON.get(c['id'], [])))
     return f'''<li class="card toprow{' goalrow' if t.get('goal') else ''}">
       <div class="rank" aria-label="Place {t['place']}">{t['place']}</div>
       <div class="tw"><h3>{E(c['name'])}{NEWTAG(c)}</h3><div class="meta"><span class="kind">{KIND[c['id']]}</span><span>{c['trades']:,} trades</span>{why}</div><p>{E(DESC[c['id']])}</p></div>
@@ -564,7 +576,7 @@ html = f'''<!doctype html>
 
   <section id="top10">
     <h2>Top 10 models</h2>
-    <p class="sub">Places 1 to 6 are the six highest-ranked models; places 7 to 10 are the best model on each goal (profit per trade, win rate, steady months, monthly profit) among those not already listed. Ranked by overall progress: how far a model is toward the top level of each goal (3% per trade, 75% win rate, and 12 of 12 months on each of the two month goals), averaged over the four. For goal 4 a year counts as zero unless it has at most two losing months of no more than 10% each. Only models inside the 15% loss limit are ranked; the table shows which also keep 5%. The marks on each bar are levels 1, 2 and 3.</p>
+    <p class="sub">Places 1 to 6 are the six highest-ranked models, each tagged with any goal on which it is the best of all ranked models; places 7 to 10 are the best model on each goal (profit per trade, win rate, steady months, monthly profit) among those not already listed. Ranked by overall progress: how far a model is toward the top level of each goal (3% per trade, 75% win rate, and 12 of 12 months on each of the two month goals), averaged over the four. For goal 4 a year counts as zero unless it has at most two losing months of no more than 10% each. Only models inside the 15% loss limit are ranked; the table shows which also keep 5%. The marks on each bar are levels 1, 2 and 3.</p>
     <ol class="top5">{top_html}</ol>
     <div class="note2">
       <h3>Four things to know before relying on this ranking</h3>
