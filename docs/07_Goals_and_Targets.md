@@ -295,6 +295,14 @@ trades, +0.80%, 85.0% (WR3, S1 with 9/8/8), months of +5% 8/8/8 but a losing
 month below -10% every year. Ranking now M, Z, U, T, Y; 33 models, 27 runs; no
 model is level 1 on all four goals. `docs/18` Section 9.
 
+**Model AA, guarded pyramid (Stage 21, 2026-12-02).** Built from the strengths of
+M, Z, R/Y/T, O and V: one campaign a month on the average rank of three forecasts,
+optional regime-age filter, a second buy only once the first is up (whose stop then
+moves to its entry), stops of at most 9.5%. On the training years 50 of 72 settings
+kept every month within -10%, but none reached 8 months of +5% with at most two
+losing months (best weakest year: 6 months of +5%); 0 of 120 settings (with AA2)
+pass the gate. Not run. `docs/19`.
+
 **Goal 4 eased to -10% (owner, 2026-12-02).** Re-scored from the saved trade
 lists, no model re-run: no model reaches GM1 and the ranking is unchanged (M, U,
 T, O, P). The closest year is T's 2025 (10 months of +5%, one losing month of

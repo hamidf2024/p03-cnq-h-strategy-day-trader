@@ -940,3 +940,17 @@ nothing was run on 2024-2026.*
   The LSTM kept its steady months (9 / 8 / 8) but its profit per trade fell to
   +0.80%. Simple filters built on an existing forecast degrade less than a new
   deep network chosen among many settings.
+
+## 17. Stage 21 addition (model AA, guarded pyramid, 2026-12-02)
+
+- **The losing-month floor can be built in.** Buying the second $1,000 only
+  after the first trade is up, and then moving the first trade's stop to its
+  entry, caps a month's loss at about one stop. With stops of 9.5% or less,
+  50 of 72 settings kept every training-year month within -10% (earlier
+  designs: about -30%).
+- **But the cap moves the problem, it does not remove it.** Smaller stops are
+  hit more often, so losing months rose to two to four a year. A +5% month
+  then needs both trades to reach their target, and the second is only bought
+  on strength, so at most 6 such months came in the weakest year.
+- **Adding campaigns inside a month that is already up makes it worse.** A
+  later stopped trade often turned a winning month into a losing one (AA2).

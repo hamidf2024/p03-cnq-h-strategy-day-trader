@@ -1,0 +1,2784 @@
+{
+ "cutoff": "2023-12-29",
+ "family_size": 48,
+ "reference_M_design_G": 1.709,
+ "forecast_rank_corr_CNQ": {
+  "R": {
+   "R": 1.0,
+   "LSTM": 0.3,
+   "WAV": 0.66
+  },
+  "LSTM": {
+   "R": 0.3,
+   "LSTM": 1.0,
+   "WAV": 0.23
+  },
+  "WAV": {
+   "R": 0.66,
+   "LSTM": 0.23,
+   "WAV": 1.0
+  }
+ },
+ "forecast_ic20_CNQ": {
+  "R": 0.137,
+  "LSTM": 0.273,
+  "WAV": 0.185
+ },
+ "consensus_ic20_CNQ": 0.233,
+ "settings": {
+  "{\"T\": 2.5, \"a\": 1.5, \"q\": 0.5, \"regime\": true, \"repeat\": 3, \"s\": 5.0}": {
+   "n": 86,
+   "second_buys": 38,
+   "G": 0.309,
+   "WR": 61.6,
+   "stops": 21,
+   "S": [
+    2,
+    2,
+    3
+   ],
+   "GM5": [
+    2,
+    2,
+    2
+   ],
+   "losing_months": [
+    6,
+    5,
+    4
+   ],
+   "worst_month": [
+    -5.0,
+    -7.61,
+    -5.83
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.085,
+    0.35,
+    0.509
+   ],
+   "worst_trade": -7.61,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": -0.1,
+    "2022": -0.49,
+    "2023": 0.64
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 2.5, \"a\": 2.5, \"q\": 0.5, \"regime\": true, \"repeat\": 3, \"s\": 5.0}": {
+   "n": 83,
+   "second_buys": 35,
+   "G": 0.716,
+   "WR": 75.9,
+   "stops": 20,
+   "S": [
+    3,
+    5,
+    3
+   ],
+   "GM5": [
+    3,
+    5,
+    2
+   ],
+   "losing_months": [
+    5,
+    3,
+    5
+   ],
+   "worst_month": [
+    -5.0,
+    -7.61,
+    -5.83
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.491,
+    0.965,
+    0.619
+   ],
+   "worst_trade": -7.61,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": 0.19,
+    "2022": 0.69,
+    "2023": 0.79
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 2.5, \"a\": 1.5, \"q\": 0.5, \"regime\": true, \"repeat\": 3, \"s\": 7.0}": {
+   "n": 96,
+   "second_buys": 43,
+   "G": 0.485,
+   "WR": 68.8,
+   "stops": 17,
+   "S": [
+    2,
+    5,
+    4
+   ],
+   "GM5": [
+    2,
+    4,
+    2
+   ],
+   "losing_months": [
+    7,
+    4,
+    5
+   ],
+   "worst_month": [
+    -7.0,
+    -7.61,
+    -4.54
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    -0.4,
+    1.16,
+    0.484
+   ],
+   "worst_trade": -8.85,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": -0.31,
+    "2022": -0.01,
+    "2023": 0.75
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 2.5, \"a\": 2.5, \"q\": 0.5, \"regime\": true, \"repeat\": 3, \"s\": 7.0}": {
+   "n": 82,
+   "second_buys": 35,
+   "G": 0.534,
+   "WR": 79.3,
+   "stops": 17,
+   "S": [
+    3,
+    3,
+    5
+   ],
+   "GM5": [
+    3,
+    2,
+    3
+   ],
+   "losing_months": [
+    6,
+    3,
+    4
+   ],
+   "worst_month": [
+    -7.0,
+    -8.4,
+    -5.12
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.063,
+    0.523,
+    1.0
+   ],
+   "worst_trade": -8.9,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": 0.38,
+    "2022": 0.54,
+    "2023": 0.79
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 2.5, \"a\": 1.5, \"q\": 0.5, \"regime\": true, \"repeat\": 3, \"s\": 9.5}": {
+   "n": 96,
+   "second_buys": 44,
+   "G": 0.736,
+   "WR": 74.0,
+   "stops": 11,
+   "S": [
+    4,
+    6,
+    6
+   ],
+   "GM5": [
+    2,
+    5,
+    3
+   ],
+   "losing_months": [
+    5,
+    3,
+    3
+   ],
+   "worst_month": [
+    -12.33,
+    -9.5,
+    -7.63
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    -0.188,
+    1.361,
+    0.894
+   ],
+   "worst_trade": -12.84,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": 0.12,
+    "2022": 0.35,
+    "2023": 1.32
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 2.5, \"a\": 2.5, \"q\": 0.5, \"regime\": true, \"repeat\": 3, \"s\": 9.5}": {
+   "n": 82,
+   "second_buys": 36,
+   "G": 0.819,
+   "WR": 85.4,
+   "stops": 12,
+   "S": [
+    6,
+    4,
+    5
+   ],
+   "GM5": [
+    4,
+    3,
+    3
+   ],
+   "losing_months": [
+    3,
+    4,
+    4
+   ],
+   "worst_month": [
+    -9.5,
+    -9.5,
+    -7.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    1.075,
+    0.79,
+    0.599
+   ],
+   "worst_trade": -10.13,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": 0.96,
+    "2022": 0.52,
+    "2023": 0.96
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"a\": 1.5, \"q\": 0.5, \"regime\": true, \"repeat\": 3, \"s\": 5.0}": {
+   "n": 85,
+   "second_buys": 39,
+   "G": 0.256,
+   "WR": 52.9,
+   "stops": 22,
+   "S": [
+    3,
+    2,
+    3
+   ],
+   "GM5": [
+    3,
+    2,
+    2
+   ],
+   "losing_months": [
+    6,
+    5,
+    6
+   ],
+   "worst_month": [
+    -5.0,
+    -7.61,
+    -5.83
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.021,
+    0.556,
+    0.186
+   ],
+   "worst_trade": -7.61,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": -0.27,
+    "2022": 0.13,
+    "2023": 0.37
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"a\": 2.5, \"q\": 0.5, \"regime\": true, \"repeat\": 3, \"s\": 5.0}": {
+   "n": 82,
+   "second_buys": 35,
+   "G": 0.888,
+   "WR": 69.5,
+   "stops": 20,
+   "S": [
+    3,
+    5,
+    3
+   ],
+   "GM5": [
+    3,
+    5,
+    3
+   ],
+   "losing_months": [
+    6,
+    3,
+    5
+   ],
+   "worst_month": [
+    -5.0,
+    -7.61,
+    -5.83
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.704,
+    1.194,
+    0.655
+   ],
+   "worst_trade": -7.61,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": 0.13,
+    "2022": 0.75,
+    "2023": 0.95
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"a\": 1.5, \"q\": 0.5, \"regime\": true, \"repeat\": 3, \"s\": 7.0}": {
+   "n": 89,
+   "second_buys": 41,
+   "G": 0.386,
+   "WR": 60.7,
+   "stops": 18,
+   "S": [
+    1,
+    4,
+    5
+   ],
+   "GM5": [
+    2,
+    4,
+    4
+   ],
+   "losing_months": [
+    7,
+    4,
+    4
+   ],
+   "worst_month": [
+    -7.0,
+    -7.61,
+    -7.37
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    -0.703,
+    0.976,
+    0.757
+   ],
+   "worst_trade": -8.85,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": -0.8,
+    "2022": 0.22,
+    "2023": 0.48
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"a\": 2.5, \"q\": 0.5, \"regime\": true, \"repeat\": 3, \"s\": 7.0}": {
+   "n": 81,
+   "second_buys": 35,
+   "G": 0.884,
+   "WR": 75.3,
+   "stops": 16,
+   "S": [
+    4,
+    3,
+    5
+   ],
+   "GM5": [
+    4,
+    3,
+    5
+   ],
+   "losing_months": [
+    5,
+    4,
+    4
+   ],
+   "worst_month": [
+    -7.0,
+    -7.61,
+    -7.37
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.837,
+    0.759,
+    1.114
+   ],
+   "worst_trade": -8.9,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": 0.9,
+    "2022": 0.6,
+    "2023": 0.44
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"a\": 1.5, \"q\": 0.5, \"regime\": true, \"repeat\": 3, \"s\": 9.5}": {
+   "n": 89,
+   "second_buys": 42,
+   "G": 0.528,
+   "WR": 65.2,
+   "stops": 13,
+   "S": [
+    3,
+    5,
+    6
+   ],
+   "GM5": [
+    2,
+    5,
+    4
+   ],
+   "losing_months": [
+    5,
+    3,
+    3
+   ],
+   "worst_month": [
+    -12.33,
+    -9.5,
+    -9.87
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    -0.512,
+    1.173,
+    0.833
+   ],
+   "worst_trade": -12.84,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": -0.39,
+    "2022": 0.32,
+    "2023": 1.12
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"a\": 2.5, \"q\": 0.5, \"regime\": true, \"repeat\": 3, \"s\": 9.5}": {
+   "n": 80,
+   "second_buys": 35,
+   "G": 1.053,
+   "WR": 80.0,
+   "stops": 12,
+   "S": [
+    6,
+    4,
+    5
+   ],
+   "GM5": [
+    4,
+    4,
+    5
+   ],
+   "losing_months": [
+    3,
+    3,
+    4
+   ],
+   "worst_month": [
+    -9.5,
+    -9.5,
+    -9.87
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    1.4,
+    1.05,
+    0.679
+   ],
+   "worst_trade": -10.13,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": 1.54,
+    "2022": 0.95,
+    "2023": 0.58
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 2.5, \"a\": 1.5, \"q\": 0.5, \"regime\": false, \"repeat\": 3, \"s\": 5.0}": {
+   "n": 95,
+   "second_buys": 42,
+   "G": 0.362,
+   "WR": 64.2,
+   "stops": 24,
+   "S": [
+    3,
+    3,
+    3
+   ],
+   "GM5": [
+    2,
+    3,
+    2
+   ],
+   "losing_months": [
+    6,
+    6,
+    4
+   ],
+   "worst_month": [
+    -5.0,
+    -6.21,
+    -5.83
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.256,
+    0.409,
+    0.436
+   ],
+   "worst_trade": -6.21,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": 0.03,
+    "2022": -0.03,
+    "2023": 0.22
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 2.5, \"a\": 2.5, \"q\": 0.5, \"regime\": false, \"repeat\": 3, \"s\": 5.0}": {
+   "n": 90,
+   "second_buys": 38,
+   "G": 0.29,
+   "WR": 70.0,
+   "stops": 27,
+   "S": [
+    3,
+    2,
+    3
+   ],
+   "GM5": [
+    2,
+    2,
+    3
+   ],
+   "losing_months": [
+    5,
+    6,
+    5
+   ],
+   "worst_month": [
+    -5.0,
+    -6.21,
+    -5.83
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.368,
+    0.025,
+    0.599
+   ],
+   "worst_trade": -6.21,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": 0.07,
+    "2022": 0.25,
+    "2023": 0.28
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 2.5, \"a\": 1.5, \"q\": 0.5, \"regime\": false, \"repeat\": 3, \"s\": 7.0}": {
+   "n": 100,
+   "second_buys": 45,
+   "G": 0.407,
+   "WR": 69.0,
+   "stops": 19,
+   "S": [
+    3,
+    5,
+    4
+   ],
+   "GM5": [
+    2,
+    4,
+    2
+   ],
+   "losing_months": [
+    6,
+    6,
+    5
+   ],
+   "worst_month": [
+    -7.0,
+    -7.16,
+    -4.5
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    -0.048,
+    0.741,
+    0.487
+   ],
+   "worst_trade": -8.85,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": -0.01,
+    "2022": 0.09,
+    "2023": 0.35
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 2.5, \"a\": 2.5, \"q\": 0.5, \"regime\": false, \"repeat\": 3, \"s\": 7.0}": {
+   "n": 91,
+   "second_buys": 39,
+   "G": 0.523,
+   "WR": 79.1,
+   "stops": 19,
+   "S": [
+    4,
+    3,
+    5
+   ],
+   "GM5": [
+    3,
+    3,
+    4
+   ],
+   "losing_months": [
+    6,
+    5,
+    4
+   ],
+   "worst_month": [
+    -7.0,
+    -8.4,
+    -5.12
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.426,
+    0.243,
+    1.056
+   ],
+   "worst_trade": -8.9,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": 0.74,
+    "2022": 0.67,
+    "2023": 0.34
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 2.5, \"a\": 1.5, \"q\": 0.5, \"regime\": false, \"repeat\": 3, \"s\": 9.5}": {
+   "n": 104,
+   "second_buys": 48,
+   "G": 0.552,
+   "WR": 74.0,
+   "stops": 14,
+   "S": [
+    5,
+    6,
+    5
+   ],
+   "GM5": [
+    3,
+    5,
+    3
+   ],
+   "losing_months": [
+    5,
+    5,
+    4
+   ],
+   "worst_month": [
+    -12.33,
+    -9.5,
+    -7.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.129,
+    0.937,
+    0.503
+   ],
+   "worst_trade": -12.84,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": 0.38,
+    "2022": 0.38,
+    "2023": 0.45
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 2.5, \"a\": 2.5, \"q\": 0.5, \"regime\": false, \"repeat\": 3, \"s\": 9.5}": {
+   "n": 92,
+   "second_buys": 41,
+   "G": 0.864,
+   "WR": 85.9,
+   "stops": 13,
+   "S": [
+    7,
+    5,
+    5
+   ],
+   "GM5": [
+    4,
+    4,
+    4
+   ],
+   "losing_months": [
+    3,
+    5,
+    4
+   ],
+   "worst_month": [
+    -9.5,
+    -9.5,
+    -7.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    1.286,
+    0.674,
+    0.664
+   ],
+   "worst_trade": -10.56,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": 1.17,
+    "2022": 0.47,
+    "2023": 0.4
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"a\": 1.5, \"q\": 0.5, \"regime\": false, \"repeat\": 3, \"s\": 5.0}": {
+   "n": 92,
+   "second_buys": 41,
+   "G": 0.236,
+   "WR": 55.4,
+   "stops": 26,
+   "S": [
+    4,
+    3,
+    3
+   ],
+   "GM5": [
+    4,
+    3,
+    3
+   ],
+   "losing_months": [
+    6,
+    7,
+    6
+   ],
+   "worst_month": [
+    -5.0,
+    -6.21,
+    -5.83
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.202,
+    0.288,
+    0.207
+   ],
+   "worst_trade": -6.71,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": -0.39,
+    "2022": 0.19,
+    "2023": 0.22
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"a\": 2.5, \"q\": 0.5, \"regime\": false, \"repeat\": 3, \"s\": 5.0}": {
+   "n": 91,
+   "second_buys": 39,
+   "G": 0.492,
+   "WR": 64.8,
+   "stops": 27,
+   "S": [
+    3,
+    4,
+    3
+   ],
+   "GM5": [
+    3,
+    4,
+    3
+   ],
+   "losing_months": [
+    7,
+    6,
+    5
+   ],
+   "worst_month": [
+    -5.0,
+    -6.21,
+    -5.83
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.489,
+    0.414,
+    0.638
+   ],
+   "worst_trade": -6.21,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": -0.09,
+    "2022": 0.38,
+    "2023": 0.38
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"a\": 1.5, \"q\": 0.5, \"regime\": false, \"repeat\": 3, \"s\": 7.0}": {
+   "n": 93,
+   "second_buys": 42,
+   "G": 0.579,
+   "WR": 63.4,
+   "stops": 18,
+   "S": [
+    3,
+    5,
+    5
+   ],
+   "GM5": [
+    4,
+    5,
+    5
+   ],
+   "losing_months": [
+    6,
+    6,
+    4
+   ],
+   "worst_month": [
+    -7.0,
+    -7.16,
+    -7.37
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.024,
+    0.85,
+    0.864
+   ],
+   "worst_trade": -8.85,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": -0.06,
+    "2022": 0.36,
+    "2023": 0.22
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"a\": 2.5, \"q\": 0.5, \"regime\": false, \"repeat\": 3, \"s\": 7.0}": {
+   "n": 90,
+   "second_buys": 39,
+   "G": 0.853,
+   "WR": 75.6,
+   "stops": 18,
+   "S": [
+    5,
+    5,
+    5
+   ],
+   "GM5": [
+    5,
+    5,
+    5
+   ],
+   "losing_months": [
+    5,
+    6,
+    4
+   ],
+   "worst_month": [
+    -7.0,
+    -7.22,
+    -7.37
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    1.032,
+    0.506,
+    1.2
+   ],
+   "worst_trade": -8.9,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": 1.09,
+    "2022": 0.62,
+    "2023": 0.14
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"a\": 1.5, \"q\": 0.5, \"regime\": false, \"repeat\": 3, \"s\": 9.5}": {
+   "n": 96,
+   "second_buys": 45,
+   "G": 0.505,
+   "WR": 66.7,
+   "stops": 15,
+   "S": [
+    4,
+    6,
+    5
+   ],
+   "GM5": [
+    3,
+    6,
+    5
+   ],
+   "losing_months": [
+    5,
+    5,
+    4
+   ],
+   "worst_month": [
+    -12.33,
+    -9.5,
+    -9.87
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    -0.154,
+    1.077,
+    0.479
+   ],
+   "worst_trade": -12.84,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": -0.02,
+    "2022": 0.38,
+    "2023": 0.31
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"a\": 2.5, \"q\": 0.5, \"regime\": false, \"repeat\": 3, \"s\": 9.5}": {
+   "n": 90,
+   "second_buys": 40,
+   "G": 1.064,
+   "WR": 80.0,
+   "stops": 13,
+   "S": [
+    7,
+    5,
+    5
+   ],
+   "GM5": [
+    5,
+    6,
+    5
+   ],
+   "losing_months": [
+    3,
+    5,
+    4
+   ],
+   "worst_month": [
+    -9.5,
+    -9.5,
+    -9.87
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    1.518,
+    0.898,
+    0.765
+   ],
+   "worst_trade": -10.56,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": 1.66,
+    "2022": 0.81,
+    "2023": 0.18
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 2.5, \"a\": 1.5, \"q\": 0.6, \"regime\": true, \"repeat\": 3, \"s\": 5.0}": {
+   "n": 68,
+   "second_buys": 28,
+   "G": -0.19,
+   "WR": 54.4,
+   "stops": 20,
+   "S": [
+    1,
+    2,
+    3
+   ],
+   "GM5": [
+    0,
+    2,
+    2
+   ],
+   "losing_months": [
+    6,
+    5,
+    3
+   ],
+   "worst_month": [
+    -5.03,
+    -5.0,
+    -5.83
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    -0.976,
+    -0.462,
+    0.644
+   ],
+   "worst_trade": -7.49,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": -1.16,
+    "2022": -1.3,
+    "2023": 0.78
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 2.5, \"a\": 2.5, \"q\": 0.6, \"regime\": true, \"repeat\": 3, \"s\": 5.0}": {
+   "n": 66,
+   "second_buys": 27,
+   "G": 0.495,
+   "WR": 72.7,
+   "stops": 18,
+   "S": [
+    3,
+    3,
+    3
+   ],
+   "GM5": [
+    1,
+    3,
+    2
+   ],
+   "losing_months": [
+    4,
+    4,
+    4
+   ],
+   "worst_month": [
+    -5.0,
+    -5.0,
+    -5.83
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.028,
+    0.57,
+    0.788
+   ],
+   "worst_trade": -5.88,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": -0.27,
+    "2022": 0.3,
+    "2023": 0.96
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 2.5, \"a\": 1.5, \"q\": 0.6, \"regime\": true, \"repeat\": 3, \"s\": 7.0}": {
+   "n": 75,
+   "second_buys": 33,
+   "G": 0.253,
+   "WR": 65.3,
+   "stops": 14,
+   "S": [
+    1,
+    5,
+    4
+   ],
+   "GM5": [
+    0,
+    4,
+    2
+   ],
+   "losing_months": [
+    6,
+    3,
+    4
+   ],
+   "worst_month": [
+    -7.5,
+    -7.0,
+    -4.54
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    -1.404,
+    0.857,
+    0.687
+   ],
+   "worst_trade": -10.35,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": -1.31,
+    "2022": -0.31,
+    "2023": 0.95
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 2.5, \"a\": 2.5, \"q\": 0.6, \"regime\": true, \"repeat\": 3, \"s\": 7.0}": {
+   "n": 66,
+   "second_buys": 29,
+   "G": 0.748,
+   "WR": 81.8,
+   "stops": 12,
+   "S": [
+    2,
+    5,
+    5
+   ],
+   "GM5": [
+    0,
+    4,
+    3
+   ],
+   "losing_months": [
+    5,
+    2,
+    3
+   ],
+   "worst_month": [
+    -7.0,
+    -7.0,
+    -5.12
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    -1.036,
+    1.185,
+    1.282
+   ],
+   "worst_trade": -10.35,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": -0.72,
+    "2022": 1.2,
+    "2023": 1.07
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 2.5, \"a\": 1.5, \"q\": 0.6, \"regime\": true, \"repeat\": 3, \"s\": 9.5}": {
+   "n": 76,
+   "second_buys": 34,
+   "G": 0.608,
+   "WR": 71.1,
+   "stops": 9,
+   "S": [
+    3,
+    6,
+    6
+   ],
+   "GM5": [
+    1,
+    5,
+    3
+   ],
+   "losing_months": [
+    4,
+    2,
+    2
+   ],
+   "worst_month": [
+    -12.33,
+    -9.5,
+    -7.63
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    -1.024,
+    1.09,
+    1.22
+   ],
+   "worst_trade": -11.03,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": -0.72,
+    "2022": 0.08,
+    "2023": 1.65
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 2.5, \"a\": 2.5, \"q\": 0.6, \"regime\": true, \"repeat\": 3, \"s\": 9.5}": {
+   "n": 66,
+   "second_buys": 29,
+   "G": 0.687,
+   "WR": 84.8,
+   "stops": 10,
+   "S": [
+    3,
+    6,
+    5
+   ],
+   "GM5": [
+    0,
+    5,
+    3
+   ],
+   "losing_months": [
+    4,
+    3,
+    3
+   ],
+   "worst_month": [
+    -12.18,
+    -9.5,
+    -7.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    -1.119,
+    1.346,
+    0.956
+   ],
+   "worst_trade": -12.18,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": -1.23,
+    "2022": 1.08,
+    "2023": 1.32
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"a\": 1.5, \"q\": 0.6, \"regime\": true, \"repeat\": 3, \"s\": 5.0}": {
+   "n": 66,
+   "second_buys": 29,
+   "G": -0.035,
+   "WR": 50.0,
+   "stops": 19,
+   "S": [
+    1,
+    2,
+    3
+   ],
+   "GM5": [
+    0,
+    2,
+    2
+   ],
+   "losing_months": [
+    6,
+    5,
+    5
+   ],
+   "worst_month": [
+    -5.03,
+    -5.0,
+    -5.83
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    -0.962,
+    0.125,
+    0.584
+   ],
+   "worst_trade": -7.49,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": -1.26,
+    "2022": -0.3,
+    "2023": 0.76
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"a\": 2.5, \"q\": 0.6, \"regime\": true, \"repeat\": 3, \"s\": 5.0}": {
+   "n": 65,
+   "second_buys": 26,
+   "G": 0.68,
+   "WR": 66.2,
+   "stops": 18,
+   "S": [
+    3,
+    3,
+    3
+   ],
+   "GM5": [
+    2,
+    3,
+    3
+   ],
+   "losing_months": [
+    4,
+    4,
+    4
+   ],
+   "worst_month": [
+    -5.0,
+    -5.0,
+    -5.83
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.598,
+    0.326,
+    1.175
+   ],
+   "worst_trade": -5.88,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": 0.02,
+    "2022": -0.12,
+    "2023": 1.47
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"a\": 1.5, \"q\": 0.6, \"regime\": true, \"repeat\": 3, \"s\": 7.0}": {
+   "n": 71,
+   "second_buys": 33,
+   "G": 0.536,
+   "WR": 62.0,
+   "stops": 13,
+   "S": [
+    1,
+    5,
+    5
+   ],
+   "GM5": [
+    0,
+    5,
+    4
+   ],
+   "losing_months": [
+    6,
+    3,
+    3
+   ],
+   "worst_month": [
+    -7.5,
+    -7.0,
+    -7.04
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    -1.485,
+    1.096,
+    1.274
+   ],
+   "worst_trade": -10.35,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": -1.58,
+    "2022": 0.34,
+    "2023": 1.0
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"a\": 2.5, \"q\": 0.6, \"regime\": true, \"repeat\": 3, \"s\": 7.0}": {
+   "n": 63,
+   "second_buys": 27,
+   "G": 0.887,
+   "WR": 74.6,
+   "stops": 12,
+   "S": [
+    3,
+    4,
+    5
+   ],
+   "GM5": [
+    2,
+    4,
+    5
+   ],
+   "losing_months": [
+    4,
+    4,
+    3
+   ],
+   "worst_month": [
+    -7.0,
+    -7.0,
+    -7.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.164,
+    0.559,
+    1.698
+   ],
+   "worst_trade": -10.35,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": 0.22,
+    "2022": 0.4,
+    "2023": 1.03
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"a\": 1.5, \"q\": 0.6, \"regime\": true, \"repeat\": 3, \"s\": 9.5}": {
+   "n": 72,
+   "second_buys": 34,
+   "G": 0.779,
+   "WR": 66.7,
+   "stops": 9,
+   "S": [
+    3,
+    6,
+    6
+   ],
+   "GM5": [
+    1,
+    6,
+    4
+   ],
+   "losing_months": [
+    4,
+    2,
+    2
+   ],
+   "worst_month": [
+    -12.33,
+    -9.5,
+    -7.13
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    -1.014,
+    1.311,
+    1.465
+   ],
+   "worst_trade": -11.03,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": -0.89,
+    "2022": 0.45,
+    "2023": 1.76
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"a\": 2.5, \"q\": 0.6, \"regime\": true, \"repeat\": 3, \"s\": 9.5}": {
+   "n": 63,
+   "second_buys": 27,
+   "G": 0.864,
+   "WR": 77.8,
+   "stops": 10,
+   "S": [
+    4,
+    5,
+    5
+   ],
+   "GM5": [
+    2,
+    5,
+    5
+   ],
+   "losing_months": [
+    3,
+    3,
+    3
+   ],
+   "worst_month": [
+    -12.18,
+    -9.5,
+    -9.5
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.228,
+    0.758,
+    1.372
+   ],
+   "worst_trade": -12.18,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": 0.37,
+    "2022": 0.66,
+    "2023": 1.27
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 2.5, \"a\": 1.5, \"q\": 0.6, \"regime\": false, \"repeat\": 3, \"s\": 5.0}": {
+   "n": 79,
+   "second_buys": 33,
+   "G": -0.03,
+   "WR": 59.5,
+   "stops": 23,
+   "S": [
+    2,
+    2,
+    4
+   ],
+   "GM5": [
+    0,
+    2,
+    3
+   ],
+   "losing_months": [
+    6,
+    6,
+    2
+   ],
+   "worst_month": [
+    -5.03,
+    -5.0,
+    -5.83
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    -0.546,
+    -0.535,
+    0.849
+   ],
+   "worst_trade": -7.49,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": -0.78,
+    "2022": -0.97,
+    "2023": 0.64
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 2.5, \"a\": 2.5, \"q\": 0.6, \"regime\": false, \"repeat\": 3, \"s\": 5.0}": {
+   "n": 71,
+   "second_buys": 29,
+   "G": 0.095,
+   "WR": 67.6,
+   "stops": 23,
+   "S": [
+    3,
+    1,
+    3
+   ],
+   "GM5": [
+    1,
+    1,
+    3
+   ],
+   "losing_months": [
+    5,
+    6,
+    4
+   ],
+   "worst_month": [
+    -5.0,
+    -5.0,
+    -5.83
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.024,
+    -0.448,
+    0.853
+   ],
+   "worst_trade": -5.88,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": -0.28,
+    "2022": -0.22,
+    "2023": 0.54
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 2.5, \"a\": 1.5, \"q\": 0.6, \"regime\": false, \"repeat\": 3, \"s\": 7.0}": {
+   "n": 80,
+   "second_buys": 35,
+   "G": 0.073,
+   "WR": 65.0,
+   "stops": 17,
+   "S": [
+    2,
+    4,
+    4
+   ],
+   "GM5": [
+    0,
+    4,
+    2
+   ],
+   "losing_months": [
+    6,
+    6,
+    3
+   ],
+   "worst_month": [
+    -7.0,
+    -7.16,
+    -4.5
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    -0.694,
+    -0.098,
+    0.826
+   ],
+   "worst_trade": -10.35,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": -0.66,
+    "2022": -0.75,
+    "2023": 0.69
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 2.5, \"a\": 2.5, \"q\": 0.6, \"regime\": false, \"repeat\": 3, \"s\": 7.0}": {
+   "n": 73,
+   "second_buys": 31,
+   "G": 0.526,
+   "WR": 79.5,
+   "stops": 15,
+   "S": [
+    3,
+    4,
+    5
+   ],
+   "GM5": [
+    1,
+    5,
+    4
+   ],
+   "losing_months": [
+    5,
+    5,
+    3
+   ],
+   "worst_month": [
+    -7.0,
+    -7.16,
+    -5.12
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    -0.228,
+    0.362,
+    1.344
+   ],
+   "worst_trade": -10.35,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": 0.09,
+    "2022": 0.79,
+    "2023": 0.62
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 2.5, \"a\": 1.5, \"q\": 0.6, \"regime\": false, \"repeat\": 3, \"s\": 9.5}": {
+   "n": 85,
+   "second_buys": 38,
+   "G": 0.402,
+   "WR": 71.8,
+   "stops": 12,
+   "S": [
+    4,
+    5,
+    6
+   ],
+   "GM5": [
+    2,
+    5,
+    4
+   ],
+   "losing_months": [
+    4,
+    5,
+    2
+   ],
+   "worst_month": [
+    -12.33,
+    -11.11,
+    -7.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    -0.411,
+    0.142,
+    1.344
+   ],
+   "worst_trade": -11.11,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": -0.16,
+    "2022": -0.42,
+    "2023": 1.29
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 2.5, \"a\": 2.5, \"q\": 0.6, \"regime\": false, \"repeat\": 3, \"s\": 9.5}": {
+   "n": 74,
+   "second_buys": 32,
+   "G": 0.69,
+   "WR": 85.1,
+   "stops": 11,
+   "S": [
+    4,
+    6,
+    6
+   ],
+   "GM5": [
+    1,
+    6,
+    4
+   ],
+   "losing_months": [
+    4,
+    5,
+    2
+   ],
+   "worst_month": [
+    -12.18,
+    -11.11,
+    -7.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    -0.292,
+    0.628,
+    1.548
+   ],
+   "worst_trade": -12.18,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": -0.4,
+    "2022": 0.43,
+    "2023": 1.28
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"a\": 1.5, \"q\": 0.6, \"regime\": false, \"repeat\": 3, \"s\": 5.0}": {
+   "n": 77,
+   "second_buys": 33,
+   "G": -0.076,
+   "WR": 51.9,
+   "stops": 24,
+   "S": [
+    2,
+    2,
+    3
+   ],
+   "GM5": [
+    1,
+    2,
+    3
+   ],
+   "losing_months": [
+    6,
+    7,
+    5
+   ],
+   "worst_month": [
+    -5.03,
+    -5.0,
+    -5.83
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    -0.585,
+    -0.263,
+    0.552
+   ],
+   "worst_trade": -7.49,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": -1.17,
+    "2022": -0.36,
+    "2023": 0.57
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"a\": 2.5, \"q\": 0.6, \"regime\": false, \"repeat\": 3, \"s\": 5.0}": {
+   "n": 71,
+   "second_buys": 29,
+   "G": 0.395,
+   "WR": 63.4,
+   "stops": 22,
+   "S": [
+    3,
+    2,
+    3
+   ],
+   "GM5": [
+    3,
+    2,
+    3
+   ],
+   "losing_months": [
+    5,
+    7,
+    4
+   ],
+   "worst_month": [
+    -5.0,
+    -5.0,
+    -5.83
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.398,
+    -0.246,
+    1.266
+   ],
+   "worst_trade": -5.88,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": -0.18,
+    "2022": -0.28,
+    "2023": 1.01
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"a\": 1.5, \"q\": 0.6, \"regime\": false, \"repeat\": 3, \"s\": 7.0}": {
+   "n": 76,
+   "second_buys": 34,
+   "G": 0.616,
+   "WR": 63.2,
+   "stops": 14,
+   "S": [
+    3,
+    5,
+    5
+   ],
+   "GM5": [
+    2,
+    5,
+    5
+   ],
+   "losing_months": [
+    5,
+    6,
+    3
+   ],
+   "worst_month": [
+    -7.0,
+    -7.16,
+    -4.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    -0.241,
+    0.528,
+    1.377
+   ],
+   "worst_trade": -10.35,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": -0.33,
+    "2022": 0.04,
+    "2023": 0.73
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"a\": 2.5, \"q\": 0.6, \"regime\": false, \"repeat\": 3, \"s\": 7.0}": {
+   "n": 70,
+   "second_buys": 29,
+   "G": 0.642,
+   "WR": 72.9,
+   "stops": 15,
+   "S": [
+    4,
+    4,
+    5
+   ],
+   "GM5": [
+    4,
+    4,
+    5
+   ],
+   "losing_months": [
+    4,
+    7,
+    3
+   ],
+   "worst_month": [
+    -7.0,
+    -7.16,
+    -4.62
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.628,
+    -0.257,
+    1.785
+   ],
+   "worst_trade": -10.35,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": 0.69,
+    "2022": -0.14,
+    "2023": 0.72
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"a\": 1.5, \"q\": 0.6, \"regime\": false, \"repeat\": 3, \"s\": 9.5}": {
+   "n": 80,
+   "second_buys": 37,
+   "G": 0.699,
+   "WR": 67.5,
+   "stops": 11,
+   "S": [
+    4,
+    6,
+    6
+   ],
+   "GM5": [
+    3,
+    6,
+    6
+   ],
+   "losing_months": [
+    4,
+    5,
+    2
+   ],
+   "worst_month": [
+    -12.33,
+    -11.11,
+    -6.5
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    -0.397,
+    0.709,
+    1.571
+   ],
+   "worst_trade": -11.11,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": -0.26,
+    "2022": 0.01,
+    "2023": 1.4
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"a\": 2.5, \"q\": 0.6, \"regime\": false, \"repeat\": 3, \"s\": 9.5}": {
+   "n": 71,
+   "second_buys": 30,
+   "G": 0.824,
+   "WR": 77.5,
+   "stops": 11,
+   "S": [
+    5,
+    5,
+    6
+   ],
+   "GM5": [
+    4,
+    5,
+    6
+   ],
+   "losing_months": [
+    3,
+    6,
+    2
+   ],
+   "worst_month": [
+    -12.18,
+    -11.11,
+    -6.5
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.678,
+    0.009,
+    2.002
+   ],
+   "worst_trade": -12.18,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": 0.82,
+    "2022": -0.08,
+    "2023": 1.41
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  }
+ },
+ "summary": {
+  "passes": 0,
+  "gate_A": 0,
+  "level1_all_four": 0,
+  "most_years_all_four": 0,
+  "settings_with_3_years": 0,
+  "settings_with_2_years": 0,
+  "worst_month_min_over_settings": -12.33
+ },
+ "closest": [
+  {
+   "cfg": {
+    "T": 3.0,
+    "a": 2.5,
+    "q": 0.5,
+    "regime": false,
+    "repeat": 3,
+    "s": 9.5
+   },
+   "n": 90,
+   "second_buys": 40,
+   "G": 1.064,
+   "WR": 80.0,
+   "stops": 13,
+   "S": [
+    7,
+    5,
+    5
+   ],
+   "GM5": [
+    5,
+    6,
+    5
+   ],
+   "losing_months": [
+    3,
+    5,
+    4
+   ],
+   "worst_month": [
+    -9.5,
+    -9.5,
+    -9.87
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    1.518,
+    0.898,
+    0.765
+   ],
+   "worst_trade": -10.56,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": 1.66,
+    "2022": 0.81,
+    "2023": 0.18
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": false
+   },
+   "passes": false
+  },
+  {
+   "cfg": {
+    "T": 3.0,
+    "a": 2.5,
+    "q": 0.5,
+    "regime": true,
+    "repeat": 3,
+    "s": 9.5
+   },
+   "n": 80,
+   "second_buys": 35,
+   "G": 1.053,
+   "WR": 80.0,
+   "stops": 12,
+   "S": [
+    6,
+    4,
+    5
+   ],
+   "GM5": [
+    4,
+    4,
+    5
+   ],
+   "losing_months": [
+    3,
+    3,
+    4
+   ],
+   "worst_month": [
+    -9.5,
+    -9.5,
+    -9.87
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    1.4,
+    1.05,
+    0.679
+   ],
+   "worst_trade": -10.13,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": 1.54,
+    "2022": 0.95,
+    "2023": 0.58
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": false
+   },
+   "passes": false
+  },
+  {
+   "cfg": {
+    "T": 3.0,
+    "a": 2.5,
+    "q": 0.5,
+    "regime": true,
+    "repeat": 3,
+    "s": 5.0
+   },
+   "n": 82,
+   "second_buys": 35,
+   "G": 0.888,
+   "WR": 69.5,
+   "stops": 20,
+   "S": [
+    3,
+    5,
+    3
+   ],
+   "GM5": [
+    3,
+    5,
+    3
+   ],
+   "losing_months": [
+    6,
+    3,
+    5
+   ],
+   "worst_month": [
+    -5.0,
+    -7.61,
+    -5.83
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.704,
+    1.194,
+    0.655
+   ],
+   "worst_trade": -7.61,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": 0.13,
+    "2022": 0.75,
+    "2023": 0.95
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": false
+   },
+   "passes": false
+  },
+  {
+   "cfg": {
+    "T": 3.0,
+    "a": 2.5,
+    "q": 0.6,
+    "regime": true,
+    "repeat": 3,
+    "s": 7.0
+   },
+   "n": 63,
+   "second_buys": 27,
+   "G": 0.887,
+   "WR": 74.6,
+   "stops": 12,
+   "S": [
+    3,
+    4,
+    5
+   ],
+   "GM5": [
+    2,
+    4,
+    5
+   ],
+   "losing_months": [
+    4,
+    4,
+    3
+   ],
+   "worst_month": [
+    -7.0,
+    -7.0,
+    -7.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.164,
+    0.559,
+    1.698
+   ],
+   "worst_trade": -10.35,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": 0.22,
+    "2022": 0.4,
+    "2023": 1.03
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": false
+   },
+   "passes": false
+  },
+  {
+   "cfg": {
+    "T": 3.0,
+    "a": 2.5,
+    "q": 0.5,
+    "regime": true,
+    "repeat": 3,
+    "s": 7.0
+   },
+   "n": 81,
+   "second_buys": 35,
+   "G": 0.884,
+   "WR": 75.3,
+   "stops": 16,
+   "S": [
+    4,
+    3,
+    5
+   ],
+   "GM5": [
+    4,
+    3,
+    5
+   ],
+   "losing_months": [
+    5,
+    4,
+    4
+   ],
+   "worst_month": [
+    -7.0,
+    -7.61,
+    -7.37
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.837,
+    0.759,
+    1.114
+   ],
+   "worst_trade": -8.9,
+   "years_all_four": 0,
+   "level1_all_four": false,
+   "excess_vs_every_day": {
+    "2021": 0.9,
+    "2022": 0.6,
+    "2023": 0.44
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": false
+   },
+   "passes": false
+  }
+ ]
+}
