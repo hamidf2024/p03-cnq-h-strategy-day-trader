@@ -101,7 +101,8 @@ MAX_LOSS_PCT = 15.0           # a method is ranked, and its levels count, inside
 STRICT_LOSS_PCT = 5.0
 # methods that carry a stop at the level or tighter by design (a gap through the stop can still exceed it)
 STOP_AT_STRICT = {'R4_goal_shaped_exits', 'R7_one_a_month_stop5', 'R8_peer_fusion_stop5'}
-STOP_AT_LIMIT = STOP_AT_STRICT | {'R9_one_a_month_stop15', 'R10_monthly_campaign_four_goals', 'R13_two_buys_stop15', 'R14_dip_campaign'}
+STOP_AT_LIMIT = STOP_AT_STRICT | {'R9_one_a_month_stop15', 'R10_monthly_campaign_four_goals', 'R13_two_buys_stop15', 'R14_dip_campaign',
+                                  'T15_wavelet_campaign', 'U15_meta_label_campaign'}
 
 META = {   # id: (display name, family, holding, stage, how the settings were chosen)
     'V1': ('V1', 'Intraday zone rule', 'same day', 1, 'original hand-set rules'),
@@ -133,6 +134,9 @@ META = {   # id: (display name, family, holding, stage, how the settings were ch
     'R10_monthly_campaign_four_goals': ('N. Two-a-month campaign', 'Swing ML model', 'up to 60 days', 13, 'walk-forward on 2020-2023'),
     'R13_two_buys_stop15': ('O. One-a-month, two buys', 'Swing ML model', 'up to 60 days', 13, 'selected on 2020-2023; run without passing the training gate'),
     'R14_dip_campaign': ('P. Dip-timed campaign', 'Swing price rule', 'up to 60 days', 13, 'selected on 2020-2023'),
+    # Stage 15 (research-list methods). Trade list: stage15_blind_trades_LOCAL_ONLY.csv. Both run at the owner's request without passing the gate.
+    'T15_wavelet_campaign': ('T. Wavelet-feature campaign', 'Swing ML model', 'up to 60 days', 15, 'walk-forward on 2020-2023; run without passing the training gate'),
+    'U15_meta_label_campaign': ('U. Meta-labelled campaign', 'Swing ML model', 'up to 60 days', 15, 'walk-forward on 2020-2023; run without passing the training gate'),
 }
 
 
