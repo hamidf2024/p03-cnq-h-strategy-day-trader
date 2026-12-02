@@ -549,8 +549,8 @@ html = f'''<!doctype html>
     <div class="eyebrow">Project 3 &middot; CNQ 5-Minute Zone Day Trading</div>
     <h1>{n_models} trading models, scored against four goals</h1>
     <p class="lede">Every model and method built in this project for trading Canadian Natural Resources (CNQ) is scored here on the same four goals. Scores use January 2024 to November 2026, years the models were not trained on. Dollar figures assume $1,000 invested in each trade.</p>
-    <p style="margin-top:14px">{HERO_TAG} <span class="tag muted">Research only, hypothetical backtests</span> <span class="tag muted">Updated Nov 23, 2026</span></p>
-    <nav class="toc" aria-label="On this page"><a href="#goals">The goals</a><a href="#top5">Top 5</a><a href="#all">All {n_models} models</a><a href="#months">Steady months</a><a href="#gm-months">Monthly profit</a>{'<a href="#stops">Stop size</a>' if STOP_SECTION else ''}{'<a href="#stage14">New data</a>' if S14_SECTION else ''}<a href="#money">$1,000 per trade</a><a href="#measure">How it is measured</a><a href="project-03-research.html">Research record</a></nav>
+    <p style="margin-top:14px">{HERO_TAG} <a class="tag" href="project-03-research-phase.html" style="text-decoration:none">Research phase summary &rarr;</a> <span class="tag muted">Research only, hypothetical backtests</span> <span class="tag muted">Updated Nov 23, 2026</span></p>
+    <nav class="toc" aria-label="On this page"><a href="#goals">The goals</a><a href="#top5">Top 5</a><a href="#all">All {n_models} models</a><a href="#months">Steady months</a><a href="#gm-months">Monthly profit</a>{'<a href="#stops">Stop size</a>' if STOP_SECTION else ''}{'<a href="#stage14">New data</a>' if S14_SECTION else ''}<a href="#money">$1,000 per trade</a><a href="#measure">How it is measured</a><a href="project-03-research-phase.html">Research phase</a><a href="project-03-research.html">Research record</a></nav>
   </section>
 
   <section id="goals">
@@ -657,11 +657,18 @@ html = f'''<!doctype html>
         <li>Model P, run once and not level 1. P passed a stricter training-years test by a wide margin (95.6% of its trades won there) and was then run once on the test years, the twenty-first such run. There 80% won, which is below the 83% it needs to break even with a +3% target and a 15% stop. Waiting for a dip added nothing on the test years.</li>
         <li>Forward test. Models M, O and L, and one arrangement that puts M&rsquo;s and O&rsquo;s buys together, were frozen on November 23, 2026. They will be scored on trades opened after that date when new price data is added. Nothing about them may be changed in the meantime.</li>
         <li>Goal 4 as it now stands. Before building another model, 8,627 designs with many trades a month were tried on the 2021 to 2023 training years, choosing and scoring on the same years (the most favourable test). None reached level 1 on all four goals, and none kept goal 4 for two years, either under the earlier rule (one losing month of no more than 2%) or under the current one (two losing months of no more than 3% each): their losing months were far larger, often a whole stopped trade. Holding CNQ had three months below &minus;2% in each of those years. No model was run on the test years.</li>
+        <li>Hedged trades. Buying CNQ while selling short the oil-sector fund halves the swings of each trade but also removes most of the profit. In 3,882 hedged and unhedged designs on the training years, the ones that kept their losing months small traded too little for eight months of +5%. None reached level 1 on all four goals.</li>
         <li>Model R, not run. A campaign timed by a month-ahead forecast that uses the new data did better on the training years than the same campaign with the old forecast, but no setting passed all five checks, so it was not run on the test years.</li>
         <li>Model Q, not run. A version that sells short when the trend is down was tested on the training years. None of its 24 settings passed, and most did worse than always buying, so it was not run on the test years.</li>
         <li>2026 has 11 months of data. Its months are judged on the same fractions (8/12, 10/12, 12/12).</li>
       </ul>
     </div>
+    <a class="card research-link" href="project-03-research-phase.html">
+      <div class="eyebrow">Research phase</div>
+      <h3>The research phase on one page</h3>
+      <p>Every stage and every method tested (rules, gradient-boosted trees, transformers, physics and engineering models), what was learned, where the four goals stand and what comes next.</p>
+      <span class="research-cta">Open the research phase summary &rarr;</span>
+    </a>
     <a class="card research-link" href="project-03-research.html">
       <div class="eyebrow">Research record</div>
       <h3>How each model was built and tested, stage by stage</h3>
