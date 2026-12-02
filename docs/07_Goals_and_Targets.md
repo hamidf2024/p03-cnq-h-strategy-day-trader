@@ -373,6 +373,14 @@ steady months); 10 Rule OR Model (best on monthly profit: three years that keep
 the losing-month rule, with 0 / 1 / 4 months of +5%). (The Top five as first
 set on 2026-11-23 was M, E, K, L, H.)
 
+**Best-on-goal tags (owner, 2026-12-02).** On the scoreboard each of places 1-6
+carries a tag for every goal on which it is the best of all ranked models (G:
+profit per trade; WR: win rate; S: steady months in the worst year; GM: goal-4
+progress, then months of +5% in the worst year; ties tag every leader). As of
+2026-12-02: M is best on profit per trade and steady months; Z is best on win
+rate and monthly profit (its 2026 is one of only two years of any model that
+meet goal 4).
+
 **Other cautions.** Every same-day model loses money after the 1 cent cost.
 Nineteen walk-forward models have now been run on 2024-2026.
 
