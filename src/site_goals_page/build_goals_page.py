@@ -527,6 +527,46 @@ n_profit = sum(c['profitable_after_1c'] for c in d['methods'])
 rom = M['RuleOrModel']; bgbm = M['B_field_fusion_gbm']; pctm = M['V7.1_pct']
 top_names = ', '.join(c['name'] for c in TOP5)
 
+
+# Stage 22-24 (2026-12-02): how sure can we be? (validation layer, forward test, month accounting)
+_v22 = f'{SRC}/stage22_validation.json'; _v24 = f'{SRC}/stage24_accounting.json'
+VALID_SECTION = ''
+if os.path.exists(_v22):
+    _v = json.load(open(_v22)); _fam = _v['family']; _ref = _v['gate_f_reference']
+    def _vr(r):
+        p = r['bootstrap_year']['p_all_four']; best = r['name'] == _ref['model']
+        return (f'<tr{" class=\'stop-best\'" if best else ""}><td class="num">{r["rank"]}</td><td>{E(r["name"])}</td><td class="num">{r["deflated_all_trials"]["sr_annual"]:.2f}</td>'
+                f'<td class="num">{r["deflated_all_trials"]["dsr"]:.2f}</td><td class="num">{r["deflated_34_models"]["dsr"]:.2f}</td>'
+                f'<td class="num {"pos" if best else ""}">{p:.2f}</td><td class="num">{r["bootstrap_year"]["p_g_wr_s"]:.2f}</td></tr>')
+    _rows = ''.join(_vr(r) for r in _v['models'][:10])
+    _s24 = ''
+    if os.path.exists(_v24):
+        _a = json.load(open(_v24)); _b = _a['closest'][0]; _zr = _a['references']['Z setting']
+        _s24 = (f'<li><strong>Managing the month (Stage 24, training years).</strong> A +5% monthly profit lock and partial profit taking were tested in '
+                f'{len(_a["family"])} settings on an engine that buys on many days. None passed: the best made {pct(_b["G"], 2, True)} a trade, and its chance of a passing year was '
+                f'{_b["p_year"]["p_all_four"]:.2f}, against {_zr["p_year"]["p_all_four"]:.2f} for model Z&rsquo;s setting on the same months. The profit lock alone cut about one losing month in three years.</li>')
+    VALID_SECTION = f"""
+  <section id="validation">
+    <h2>How sure can we be?</h2>
+    <p class="sub">Added December 2, 2026 (Stages 22&ndash;24). The project has tried about {_v['trials_total']:,} configurations. With that many tries, some will look good by luck, so every ranked model was checked again on its 2024&ndash;2026 months.</p>
+    <div class="card" style="padding:6px 0 0"><div class="table-scroll"><table>
+      <thead><tr><th class="num">Rank</th><th>Model</th><th class="num">Sharpe ratio (a year)</th><th class="num">Deflated, all {_v['trials_total']:,} tries</th><th class="num">Deflated, {_v['models_run_on_test_years']} test models</th><th class="num">Chance a year passes all four goals</th><th class="num">Chance a year passes G, WR and S</th></tr></thead>
+      <tbody>{_rows}</tbody>
+    </table></div></div>
+    <div class="note2">
+      <ul>
+        <li><strong>Not distinguishable from luck.</strong> The deflated Sharpe ratio is the chance that a model&rsquo;s true Sharpe ratio beats the best that pure chance would give after that many tries; 0.95 is the usual bar. Every model is far below it.</li>
+        <li><strong>Chance of a passing year.</strong> Twelve-month years are drawn at random from each model&rsquo;s own months, in blocks of about three months (4,000 draws). {E(_ref['model'])} has the best chance of a year meeting level 1 on all four goals ({_ref['p_all_four']:.2f}); it is now the bar a new model must beat.</li>
+        <li><strong>Overfitting across models.</strong> Across the {_fam['pbo_mean']['configurations']} ranked models, the model that is best on one half of the months is below the median on the other half in {_fam['pbo_mean']['pbo']:.0%} of splits. White&rsquo;s reality check gives the best model ({E(_fam['reality_check']['best'])}) p = {_fam['reality_check']['p_value']:.2f}.</li>
+        <li><strong>New gate (Gate F).</strong> A new model now also needs a better chance of a passing year than the best existing one, an overfitting probability of at most 0.05 across its settings, and a deflated Sharpe ratio of at least 0.95.</li>
+        <li><strong>Forward test (Stage 23).</strong> Nine frozen models (M, L, O, T, U, V, Y, Z, AA) are pre-registered. Only trades opened on or after November 23, 2026 count, and at least 12 months are needed before any result counts. This is now the only clean confirmation left.</li>
+        {_s24}
+      </ul>
+      <p style="margin:8px 0 0;font-size:14px">Full write-up: <a href="https://github.com/hamidf2024/p03-cnq-h-strategy-day-trader/blob/main/docs/21_Stages22_24_Validation_Forward_Accounting.md">docs/21</a>.</p>
+    </div>
+  </section>
+"""
+
 CSS = open(f'{HERE}/page.css').read()
 JS = open(f'{HERE}/page.js').read()
 
@@ -557,7 +597,7 @@ html = f'''<!doctype html>
     <h1>{n_models} trading models, scored against four goals</h1>
     <p class="lede">Every model and method built in this project for trading Canadian Natural Resources (CNQ) is scored here on the same four goals. Scores use January 2024 to November 2026, years the models were not trained on. Dollar figures assume $1,000 invested in each trade.</p>
     <p style="margin-top:14px">{HERO_TAG} <a class="tag" href="project-03-research-phase.html" style="text-decoration:none">Research phase summary &rarr;</a> <span class="tag muted">Research only, hypothetical backtests</span> <span class="tag muted">Updated Dec 2, 2026</span></p>
-    <nav class="toc" aria-label="On this page"><a href="#goals">The goals</a><a href="#top10">Top 10</a><a href="#all">All {n_models} models</a><a href="#months">Steady months</a><a href="#gm-months">Monthly profit</a>{'<a href="#stops">Stop size</a>' if STOP_SECTION else ''}{'<a href="#stage14">New data</a>' if S14_SECTION else ''}<a href="#money">$1,000 per trade</a><a href="#measure">How it is measured</a><a href="project-03-research-phase.html">Research phase</a><a href="project-03-research.html">Research record</a></nav>
+    <nav class="toc" aria-label="On this page"><a href="#goals">The goals</a><a href="#top10">Top 10</a>{'<a href="#validation">How sure</a>' if VALID_SECTION else ''}<a href="#all">All {n_models} models</a><a href="#months">Steady months</a><a href="#gm-months">Monthly profit</a>{'<a href="#stops">Stop size</a>' if STOP_SECTION else ''}{'<a href="#stage14">New data</a>' if S14_SECTION else ''}<a href="#money">$1,000 per trade</a><a href="#measure">How it is measured</a><a href="project-03-research-phase.html">Research phase</a><a href="project-03-research.html">Research record</a></nav>
   </section>
 
   <section id="goals">
@@ -589,6 +629,7 @@ html = f'''<!doctype html>
     </div>
   </section>
 
+{VALID_SECTION}
   <section id="all">
     <h2>All {n_models} models against the goals</h2>
     <p class="sub">One row per model. Each bar runs toward the top level; the three marks are levels 1, 2 and 3.</p>
@@ -658,7 +699,7 @@ html = f'''<!doctype html>
         <li>Few trades for the multi-day models. {E(gbest['name'])} has {gbest['trades']} trades in almost three years. Its average of {pct(gbest['gross_pct_per_trade'])} per trade has a likely range of {pct(gbest['gross_pct_per_trade_ci95'][0], 1, True)} to {pct(gbest['gross_pct_per_trade_ci95'][1], 1, True)}.</li>
         <li>The test years have now been looked at {LOOKS} times by different models. Each extra look makes a lucky result more likely, so the newest results need confirming on data after November 2026.</li>
         <li>A rising stock helps long trades. CNQ rose about 39% over the test period, and a randomly timed 5-day purchase made +0.35% on average.</li>
-        <li>Forward test. Models M, O and L were frozen on November 23, 2026. They will be scored on trades opened after that date when new price data is added. Nothing about them may be changed.</li>
+        <li>Forward test. Nine frozen models (M, L, O, T, U, V, Y, Z and AA) were pre-registered on December 2, 2026. They will be scored on trades opened on or after November 23, 2026 as new price data is added, for at least 12 months. Nothing about them may be changed.</li>
         <li>Goal 4. No model reaches level 1 on monthly profit in every year. Only two years of any model keep its rule: U&rsquo;s 2025 and Z&rsquo;s 2026. The usual cause is a month in which two buys are stopped at 15% each.</li>
         <li>Run without passing the training test. Models O, T, U, V, Y, Z and AA did not pass their training-years test and were run once on the test years at the owner&rsquo;s request; they are marked as such. Every stage, including the many designs tested on the training years and never run, is in the <a href="project-03-research-phase.html">research phase summary</a>.</li>
         <li>2026 has 11 months of data. Its months are judged on the same fractions (8/12, 10/12, 12/12).</li>
