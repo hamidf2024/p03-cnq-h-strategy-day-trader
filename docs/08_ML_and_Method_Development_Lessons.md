@@ -848,3 +848,21 @@ nothing was run on 2024-2026.*
   8/10/8) gave +1.48%, 82.8%, S 5/10/7 on 2024-2026; meta-labelling went from
   +2.18% to +1.56%. Expect roughly half the per-trade edge to survive a pick
   made from many settings, and judge a candidate by its margin, not its peak.
+
+## 13. Stage 16 additions (model V, sector-anchored hedged reversion, 2026-12-02)
+
+- **Hedge the part you are not betting on, not the part you are.** Hedging a
+  forecast of CNQ's own direction removed the profit (Stage 14); betting on
+  the gap between CNQ and XLE and hedging the sector kept the edge and, for
+  the first time, kept every training year's losing months within -3%.
+- **Small losing months and many good months are separate problems.** Once
+  the hedge controlled the size of losses, the binding limit became how often
+  the signal fires (17 of 34 months had a trade). Checking more often in the
+  day added trades on the same days, which brought the deep months back.
+- **Test the mechanism on the peers before believing it.** The same engine
+  lost or broke even on all five peers; the CNQ result rests on 64 trades.
+- **Translate a goal into the statistics it demands.** Goal 4 needs a monthly
+  mean-to-spread ratio of about 1.5 (annual Sharpe about 5); the best tested
+  models reach about 0.3. Compute this before designing, so the size of the
+  gap is known.
+
