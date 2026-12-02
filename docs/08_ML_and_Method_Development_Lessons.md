@@ -1069,3 +1069,12 @@ nothing was run on 2024-2026.*
 - **Freeze before looking.** The Stage 25b models were added to the forward test
   by an addendum written before any forward trade was scored, without changing
   the original pre-registration.
+
+## 25. Runs 32-34 addition (best of Stages 28, 30, 32 on 2024-2026, 2026-12-02)
+
+- **A different forecast is not a better one.** The triple-barrier campaign (AE)
+  had 10 months of +5% in 2024 against Z's 7, then lost money in 2025; overall
+  +1.00% against Z's +1.38%.
+- **Filters that failed on the training years failed the same way on new data.**
+  The oil-volatility and downside-swing filters again removed good months and
+  kept the -30% months (+0.53% and +0.76% a trade).

@@ -320,6 +320,12 @@ volatility-scaled stakes, scored per $1,000 of stake): +1.18%, 90.7%, months of
 is -18.9% of $1,000, so it breaks the 15% limit and is not ranked. Ranking now M,
 Z, AB, U, T, Y; 37 models; 31 runs. `docs/23`.
 
+**Runs 32-34 (2026-12-02).** At the owner's request, the best model of Stages 28, 30 and 32 was run once each on
+2024-2026 without passing the gate (leak check clean, exact reproduction). AE (Z's campaign on the triple-barrier
+forecast): 62 trades, +1.00%, 88.7% winners, S 10/8/9 (S1), months of +5% 10/8/9, losing 1/3/0; rank 4 of 40.
+AF (oil-volatility filter): 50 trades, +0.53%, 86.0%; rank 11. AG (downside-swing filter): 40 trades, +0.76%,
+87.5%; rank 9. All trail model Z. Ranking now M, Z, AB, AE, U, T; 40 models; 34 runs. `docs/30`.
+
 **Goal 4 eased to -10% (owner, 2026-12-02).** Re-scored from the saved trade
 lists, no model re-run: no model reaches GM1 and the ranking is unchanged (M, U,
 T, O, P). The closest year is T's 2025 (10 months of +5%, one losing month of
