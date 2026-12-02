@@ -1,0 +1,806 @@
+{
+ "R H20": {
+  "method": "R_reference_H20",
+  "horizon": 20,
+  "ic": {
+   "CNQ": {
+    "2021": 0.252,
+    "2022": 0.101,
+    "2023": 0.255,
+    "all": 0.166
+   },
+   "all six": {
+    "2021": 0.231,
+    "2022": 0.049,
+    "2023": 0.146,
+    "all": 0.109
+   }
+  },
+  "summary": {
+   "settings": 40,
+   "passes": 0,
+   "gate_A": 0,
+   "level1_three_goals": 4,
+   "level1_four_goals": 0,
+   "beats_reference": 20,
+   "best_G": 1.709,
+   "fewest_losing_months_worst_year": 1,
+   "best_F1_G": 1.709,
+   "best_F2_G": 0.13,
+   "most_training_years_with_all_four_goals": 1
+  },
+  "best": [
+   {
+    "cfg": {
+     "T": 4.0,
+     "buys": "close+next1000",
+     "fam": "F1",
+     "hold": 60,
+     "q": 0.5,
+     "stop": 15.0
+    },
+    "n": 60,
+    "G": 1.709,
+    "WR": 86.7,
+    "stops": 7,
+    "worst_trade": -16.72,
+    "S": [
+     8,
+     9,
+     7
+    ],
+    "GM5": [
+     8,
+     9,
+     7
+    ],
+    "losing_months": [
+     1,
+     2,
+     3
+    ],
+    "worst_month": [
+     -30.0,
+     -30.09,
+     -11.0
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "G_by_year": [
+     1.908,
+     1.561,
+     1.692
+    ],
+    "level1_three_goals": true,
+    "level1_four_goals": false,
+    "excess_vs_every_day": {
+     "2021": 0.25,
+     "2022": 0.85,
+     "2023": 0.14
+    },
+    "break_even_wr": 78.9,
+    "reference_G": 1.709,
+    "gate": {
+     "A": false,
+     "B": true,
+     "E": false
+    },
+    "passes": false,
+    "years_all_four": 0
+   },
+   {
+    "cfg": {
+     "T": 3.0,
+     "buys": "close+next1000",
+     "fam": "F1",
+     "hold": 60,
+     "q": 0.5,
+     "stop": 15.0
+    },
+    "n": 60,
+    "G": 1.584,
+    "WR": 91.7,
+    "stops": 5,
+    "worst_trade": -16.72,
+    "S": [
+     8,
+     9,
+     10
+    ],
+    "GM5": [
+     8,
+     9,
+     10
+    ],
+    "losing_months": [
+     1,
+     2,
+     0
+    ],
+    "worst_month": [
+     -30.0,
+     -30.09,
+     6.0
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "G_by_year": [
+     1.1,
+     0.584,
+     3.119
+    ],
+    "level1_three_goals": true,
+    "level1_four_goals": false,
+    "excess_vs_every_day": {
+     "2021": -0.12,
+     "2022": 0.02,
+     "2023": 1.94
+    },
+    "break_even_wr": 83.3,
+    "reference_G": 1.584,
+    "gate": {
+     "A": false,
+     "B": false,
+     "E": false
+    },
+    "passes": false,
+    "years_all_four": 1
+   },
+   {
+    "cfg": {
+     "T": 3.0,
+     "buys": "next1000+next1300",
+     "fam": "F1",
+     "hold": 60,
+     "q": 0.5,
+     "stop": 15.0
+    },
+    "n": 60,
+    "G": 1.577,
+    "WR": 91.7,
+    "stops": 5,
+    "worst_trade": -16.5,
+    "S": [
+     8,
+     10,
+     9
+    ],
+    "GM5": [
+     8,
+     10,
+     9
+    ],
+    "losing_months": [
+     1,
+     1,
+     1
+    ],
+    "worst_month": [
+     -30.0,
+     -31.5,
+     -12.0
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "G_by_year": [
+     1.119,
+     1.382,
+     2.204
+    ],
+    "level1_three_goals": true,
+    "level1_four_goals": false,
+    "excess_vs_every_day": {
+     "2021": -0.07,
+     "2022": 0.96,
+     "2023": 1.03
+    },
+    "break_even_wr": 83.3,
+    "reference_G": 1.577,
+    "gate": {
+     "A": false,
+     "B": false,
+     "E": true
+    },
+    "passes": false,
+    "years_all_four": 0
+   }
+  ],
+  "closest_to_goal4": [
+   {
+    "cfg": {
+     "T": 3.0,
+     "buys": "close+next1000",
+     "fam": "F1",
+     "hold": 60,
+     "q": 0.5,
+     "stop": 15.0
+    },
+    "n": 60,
+    "G": 1.584,
+    "WR": 91.7,
+    "stops": 5,
+    "worst_trade": -16.72,
+    "S": [
+     8,
+     9,
+     10
+    ],
+    "GM5": [
+     8,
+     9,
+     10
+    ],
+    "losing_months": [
+     1,
+     2,
+     0
+    ],
+    "worst_month": [
+     -30.0,
+     -30.09,
+     6.0
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "G_by_year": [
+     1.1,
+     0.584,
+     3.119
+    ],
+    "level1_three_goals": true,
+    "level1_four_goals": false,
+    "excess_vs_every_day": {
+     "2021": -0.12,
+     "2022": 0.02,
+     "2023": 1.94
+    },
+    "break_even_wr": 83.3,
+    "reference_G": 1.584,
+    "gate": {
+     "A": false,
+     "B": false,
+     "E": false
+    },
+    "passes": false,
+    "years_all_four": 1
+   },
+   {
+    "cfg": {
+     "T": 3.0,
+     "buys": "close+next1000",
+     "fam": "F1",
+     "hold": 60,
+     "q": 0.7,
+     "stop": 15.0
+    },
+    "n": 50,
+    "G": 1.271,
+    "WR": 90.0,
+    "stops": 5,
+    "worst_trade": -16.72,
+    "S": [
+     6,
+     6,
+     10
+    ],
+    "GM5": [
+     6,
+     6,
+     10
+    ],
+    "losing_months": [
+     1,
+     2,
+     0
+    ],
+    "worst_month": [
+     -30.0,
+     -30.09,
+     6.0
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "G_by_year": [
+     0.527,
+     -0.28,
+     3.032
+    ],
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "excess_vs_every_day": {
+     "2021": -0.7,
+     "2022": -0.84,
+     "2023": 1.85
+    },
+    "break_even_wr": 83.3,
+    "reference_G": 1.271,
+    "gate": {
+     "A": false,
+     "B": false,
+     "E": true
+    },
+    "passes": false,
+    "years_all_four": 1
+   },
+   {
+    "cfg": {
+     "T": 4.0,
+     "buys": "close+next1000",
+     "fam": "F1",
+     "hold": 60,
+     "q": 0.5,
+     "stop": 15.0
+    },
+    "n": 60,
+    "G": 1.709,
+    "WR": 86.7,
+    "stops": 7,
+    "worst_trade": -16.72,
+    "S": [
+     8,
+     9,
+     7
+    ],
+    "GM5": [
+     8,
+     9,
+     7
+    ],
+    "losing_months": [
+     1,
+     2,
+     3
+    ],
+    "worst_month": [
+     -30.0,
+     -30.09,
+     -11.0
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "G_by_year": [
+     1.908,
+     1.561,
+     1.692
+    ],
+    "level1_three_goals": true,
+    "level1_four_goals": false,
+    "excess_vs_every_day": {
+     "2021": 0.25,
+     "2022": 0.85,
+     "2023": 0.14
+    },
+    "break_even_wr": 78.9,
+    "reference_G": 1.709,
+    "gate": {
+     "A": false,
+     "B": true,
+     "E": false
+    },
+    "passes": false,
+    "years_all_four": 0
+   }
+  ],
+  "passes": []
+ },
+ "R H5": {
+  "method": "R_reference_H5",
+  "horizon": 5,
+  "ic": {
+   "CNQ": {
+    "2021": 0.021,
+    "2022": -0.015,
+    "2023": 0.295,
+    "all": 0.067
+   },
+   "all six": {
+    "2021": -0.024,
+    "2022": -0.037,
+    "2023": 0.173,
+    "all": 0.029
+   }
+  },
+  "summary": {
+   "settings": 40,
+   "passes": 0,
+   "gate_A": 0,
+   "level1_three_goals": 3,
+   "level1_four_goals": 0,
+   "beats_reference": 25,
+   "best_G": 1.71,
+   "fewest_losing_months_worst_year": 2,
+   "best_F1_G": 1.71,
+   "best_F2_G": 0.13,
+   "most_training_years_with_all_four_goals": 1
+  },
+  "best": [
+   {
+    "cfg": {
+     "T": 4.0,
+     "buys": "close+next1000",
+     "fam": "F1",
+     "hold": 60,
+     "q": 0.5,
+     "stop": 15.0
+    },
+    "n": 62,
+    "G": 1.71,
+    "WR": 87.1,
+    "stops": 7,
+    "worst_trade": -16.72,
+    "S": [
+     8,
+     9,
+     8
+    ],
+    "GM5": [
+     8,
+     9,
+     8
+    ],
+    "losing_months": [
+     2,
+     2,
+     0
+    ],
+    "worst_month": [
+     -32.74,
+     -30.01,
+     1.64
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "G_by_year": [
+     0.078,
+     1.381,
+     3.963
+    ],
+    "level1_three_goals": true,
+    "level1_four_goals": false,
+    "excess_vs_every_day": {
+     "2021": -1.58,
+     "2022": 0.67,
+     "2023": 2.41
+    },
+    "break_even_wr": 78.9,
+    "reference_G": 1.709,
+    "gate": {
+     "A": false,
+     "B": false,
+     "E": true
+    },
+    "passes": false,
+    "years_all_four": 1
+   },
+   {
+    "cfg": {
+     "T": 4.0,
+     "buys": "next1000+next1300",
+     "fam": "F1",
+     "hold": 60,
+     "q": 0.5,
+     "stop": 15.0
+    },
+    "n": 62,
+    "G": 1.44,
+    "WR": 82.3,
+    "stops": 7,
+    "worst_trade": -16.91,
+    "S": [
+     8,
+     9,
+     8
+    ],
+    "GM5": [
+     8,
+     8,
+     8
+    ],
+    "losing_months": [
+     2,
+     3,
+     1
+    ],
+    "worst_month": [
+     -33.5,
+     -30.01,
+     -1.37
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "G_by_year": [
+     0.025,
+     0.967,
+     3.641
+    ],
+    "level1_three_goals": true,
+    "level1_four_goals": false,
+    "excess_vs_every_day": {
+     "2021": -1.49,
+     "2022": 0.41,
+     "2023": 2.06
+    },
+    "break_even_wr": 78.9,
+    "reference_G": 1.446,
+    "gate": {
+     "A": false,
+     "B": false,
+     "E": false
+    },
+    "passes": false,
+    "years_all_four": 1
+   },
+   {
+    "cfg": {
+     "T": 3.0,
+     "buys": "next1000+next1300",
+     "fam": "F1",
+     "hold": 60,
+     "q": 0.5,
+     "stop": 15.0
+    },
+    "n": 62,
+    "G": 1.093,
+    "WR": 87.1,
+    "stops": 6,
+    "worst_trade": -16.91,
+    "S": [
+     8,
+     10,
+     8
+    ],
+    "GM5": [
+     8,
+     10,
+     8
+    ],
+    "losing_months": [
+     2,
+     1,
+     1
+    ],
+    "worst_month": [
+     -33.5,
+     -30.01,
+     -1.37
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "G_by_year": [
+     -0.753,
+     1.508,
+     2.59
+    ],
+    "level1_three_goals": true,
+    "level1_four_goals": false,
+    "excess_vs_every_day": {
+     "2021": -1.94,
+     "2022": 1.09,
+     "2023": 1.42
+    },
+    "break_even_wr": 83.3,
+    "reference_G": 1.577,
+    "gate": {
+     "A": false,
+     "B": false,
+     "E": false
+    },
+    "passes": false,
+    "years_all_four": 1
+   }
+  ],
+  "closest_to_goal4": [
+   {
+    "cfg": {
+     "T": 4.0,
+     "buys": "close+next1000",
+     "fam": "F1",
+     "hold": 60,
+     "q": 0.5,
+     "stop": 15.0
+    },
+    "n": 62,
+    "G": 1.71,
+    "WR": 87.1,
+    "stops": 7,
+    "worst_trade": -16.72,
+    "S": [
+     8,
+     9,
+     8
+    ],
+    "GM5": [
+     8,
+     9,
+     8
+    ],
+    "losing_months": [
+     2,
+     2,
+     0
+    ],
+    "worst_month": [
+     -32.74,
+     -30.01,
+     1.64
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "G_by_year": [
+     0.078,
+     1.381,
+     3.963
+    ],
+    "level1_three_goals": true,
+    "level1_four_goals": false,
+    "excess_vs_every_day": {
+     "2021": -1.58,
+     "2022": 0.67,
+     "2023": 2.41
+    },
+    "break_even_wr": 78.9,
+    "reference_G": 1.709,
+    "gate": {
+     "A": false,
+     "B": false,
+     "E": true
+    },
+    "passes": false,
+    "years_all_four": 1
+   },
+   {
+    "cfg": {
+     "T": 4.0,
+     "buys": "next1000+next1300",
+     "fam": "F1",
+     "hold": 60,
+     "q": 0.5,
+     "stop": 15.0
+    },
+    "n": 62,
+    "G": 1.44,
+    "WR": 82.3,
+    "stops": 7,
+    "worst_trade": -16.91,
+    "S": [
+     8,
+     9,
+     8
+    ],
+    "GM5": [
+     8,
+     8,
+     8
+    ],
+    "losing_months": [
+     2,
+     3,
+     1
+    ],
+    "worst_month": [
+     -33.5,
+     -30.01,
+     -1.37
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "G_by_year": [
+     0.025,
+     0.967,
+     3.641
+    ],
+    "level1_three_goals": true,
+    "level1_four_goals": false,
+    "excess_vs_every_day": {
+     "2021": -1.49,
+     "2022": 0.41,
+     "2023": 2.06
+    },
+    "break_even_wr": 78.9,
+    "reference_G": 1.446,
+    "gate": {
+     "A": false,
+     "B": false,
+     "E": false
+    },
+    "passes": false,
+    "years_all_four": 1
+   },
+   {
+    "cfg": {
+     "T": 3.0,
+     "buys": "next1000+next1300",
+     "fam": "F1",
+     "hold": 60,
+     "q": 0.5,
+     "stop": 15.0
+    },
+    "n": 62,
+    "G": 1.093,
+    "WR": 87.1,
+    "stops": 6,
+    "worst_trade": -16.91,
+    "S": [
+     8,
+     10,
+     8
+    ],
+    "GM5": [
+     8,
+     10,
+     8
+    ],
+    "losing_months": [
+     2,
+     1,
+     1
+    ],
+    "worst_month": [
+     -33.5,
+     -30.01,
+     -1.37
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "G_by_year": [
+     -0.753,
+     1.508,
+     2.59
+    ],
+    "level1_three_goals": true,
+    "level1_four_goals": false,
+    "excess_vs_every_day": {
+     "2021": -1.94,
+     "2022": 1.09,
+     "2023": 1.42
+    },
+    "break_even_wr": 83.3,
+    "reference_G": 1.577,
+    "gate": {
+     "A": false,
+     "B": false,
+     "E": false
+    },
+    "passes": false,
+    "years_all_four": 1
+   }
+  ],
+  "passes": []
+ }
+}

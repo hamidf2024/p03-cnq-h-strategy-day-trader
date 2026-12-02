@@ -1,0 +1,116 @@
+{
+ "frozen_on": "2026-12-02 17:06:48.385469",
+ "cutoff": "2023-12-29",
+ "artefacts": {
+  "Y20_lstm_campaign": "stage20_frozen_Y20.pkl",
+  "Z20_regime_age_campaign": "stage20_frozen_Z20.pkl"
+ },
+ "sha256": {
+  "Y20_lstm_campaign": "231124aeae058f407b2ff418fe085716a57c5135201b68194e45792de1f42e14",
+  "Z20_regime_age_campaign": "fed0ae5fd9768282ffb5a01896f57e505de98f44c27facbe8fcb8683cd262e0f"
+ },
+ "gate_passed": false,
+ "note": "run at the owner's request without passing the Stage 20 gate",
+ "training_results": {
+  "Y20": {
+   "n": 58,
+   "G": 2.005,
+   "WR": 93.1,
+   "stops": 3,
+   "worst_trade": -16.72,
+   "S": [
+    9,
+    9,
+    7
+   ],
+   "GM5": [
+    9,
+    9,
+    7
+   ],
+   "losing_months": [
+    0,
+    2,
+    0
+   ],
+   "worst_month": [
+    6.0,
+    -30.0,
+    1.24
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    3.05,
+    0.684,
+    2.575
+   ],
+   "level1_three_goals": true,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 1.83,
+    "2022": 0.12,
+    "2023": 1.39
+   },
+   "break_even_wr": 83.3,
+   "gate": {
+    "A": false,
+    "B": true
+   },
+   "passes": false
+  },
+  "Z20": {
+   "n": 56,
+   "G": 2.129,
+   "WR": 94.6,
+   "stops": 3,
+   "worst_trade": -15.28,
+   "S": [
+    7,
+    9,
+    10
+   ],
+   "GM5": [
+    7,
+    9,
+    10
+   ],
+   "losing_months": [
+    2,
+    0,
+    0
+   ],
+   "worst_month": [
+    -30.0,
+    6.0,
+    6.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.009,
+    3.147,
+    3.119
+   ],
+   "level1_three_goals": true,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": -1.21,
+    "2022": 2.58,
+    "2023": 1.94
+   },
+   "break_even_wr": 83.3,
+   "gate": {
+    "A": false,
+    "B": false
+   },
+   "passes": false
+  }
+ }
+}

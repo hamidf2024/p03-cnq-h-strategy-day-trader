@@ -1,0 +1,1010 @@
+{
+ "cutoff": "2023-12-29",
+ "question": "does more training data help?",
+ "learning_curve": [
+  {
+   "ic": 0.051,
+   "ci90": [
+    -0.067,
+    0.326
+   ],
+   "top_fifth_excess_pct": 0.78,
+   "n_days": 249,
+   "fold": 2022,
+   "H": 5,
+   "learner": "gbm",
+   "scope": "all six",
+   "train_rows": 611,
+   "train_months": 5.6,
+   "train_from": "2021-07-06",
+   "first_available": "2020-10-20",
+   "window": "6 months"
+  },
+  {
+   "ic": 0.058,
+   "ci90": [
+    -0.044,
+    0.28
+   ],
+   "top_fifth_excess_pct": 0.29,
+   "n_days": 249,
+   "fold": 2022,
+   "H": 5,
+   "learner": "gbm",
+   "scope": "all six",
+   "train_rows": 885,
+   "train_months": 8.6,
+   "train_from": "2021-04-05",
+   "first_available": "2020-10-20",
+   "window": "9 months"
+  },
+  {
+   "ic": 0.027,
+   "ci90": [
+    -0.073,
+    0.175
+   ],
+   "top_fifth_excess_pct": -0.14,
+   "n_days": 249,
+   "fold": 2022,
+   "H": 5,
+   "learner": "gbm",
+   "scope": "all six",
+   "train_rows": 1257,
+   "train_months": 11.6,
+   "train_from": "2021-01-04",
+   "first_available": "2020-10-20",
+   "window": "12 months"
+  },
+  {
+   "ic": -0.015,
+   "ci90": [
+    -0.114,
+    0.161
+   ],
+   "top_fifth_excess_pct": -0.43,
+   "n_days": 249,
+   "fold": 2022,
+   "H": 5,
+   "learner": "gbm",
+   "scope": "all six",
+   "train_rows": 1563,
+   "train_months": 14.1,
+   "train_from": "2020-10-20",
+   "first_available": "2020-10-20",
+   "window": "all"
+  },
+  {
+   "ic": 0.052,
+   "ci90": [
+    -0.09,
+    0.287
+   ],
+   "top_fifth_excess_pct": 1.0,
+   "n_days": 249,
+   "fold": 2022,
+   "H": 5,
+   "learner": "ridge",
+   "scope": "all six",
+   "train_rows": 611,
+   "train_months": 5.6,
+   "train_from": "2021-07-06",
+   "first_available": "2020-10-20",
+   "window": "6 months"
+  },
+  {
+   "ic": 0.072,
+   "ci90": [
+    -0.066,
+    0.32
+   ],
+   "top_fifth_excess_pct": 0.64,
+   "n_days": 249,
+   "fold": 2022,
+   "H": 5,
+   "learner": "ridge",
+   "scope": "all six",
+   "train_rows": 885,
+   "train_months": 8.6,
+   "train_from": "2021-04-05",
+   "first_available": "2020-10-20",
+   "window": "9 months"
+  },
+  {
+   "ic": 0.033,
+   "ci90": [
+    -0.118,
+    0.256
+   ],
+   "top_fifth_excess_pct": 1.36,
+   "n_days": 249,
+   "fold": 2022,
+   "H": 5,
+   "learner": "ridge",
+   "scope": "all six",
+   "train_rows": 1257,
+   "train_months": 11.6,
+   "train_from": "2021-01-04",
+   "first_available": "2020-10-20",
+   "window": "12 months"
+  },
+  {
+   "ic": 0.118,
+   "ci90": [
+    -0.052,
+    0.344
+   ],
+   "top_fifth_excess_pct": 3.62,
+   "n_days": 249,
+   "fold": 2022,
+   "H": 5,
+   "learner": "ridge",
+   "scope": "all six",
+   "train_rows": 1563,
+   "train_months": 14.1,
+   "train_from": "2020-10-20",
+   "first_available": "2020-10-20",
+   "window": "all"
+  },
+  {
+   "ic": 0.231,
+   "ci90": [
+    0.126,
+    0.505
+   ],
+   "top_fifth_excess_pct": 3.78,
+   "n_days": 249,
+   "fold": 2022,
+   "H": 20,
+   "learner": "gbm",
+   "scope": "all six",
+   "train_rows": 521,
+   "train_months": 4.9,
+   "train_from": "2021-07-06",
+   "first_available": "2020-10-20",
+   "window": "6 months"
+  },
+  {
+   "ic": -0.021,
+   "ci90": [
+    -0.194,
+    0.261
+   ],
+   "top_fifth_excess_pct": -0.73,
+   "n_days": 249,
+   "fold": 2022,
+   "H": 20,
+   "learner": "gbm",
+   "scope": "all six",
+   "train_rows": 800,
+   "train_months": 7.9,
+   "train_from": "2021-04-05",
+   "first_available": "2020-10-20",
+   "window": "9 months"
+  },
+  {
+   "ic": -0.038,
+   "ci90": [
+    -0.22,
+    0.273
+   ],
+   "top_fifth_excess_pct": 1.08,
+   "n_days": 249,
+   "fold": 2022,
+   "H": 20,
+   "learner": "gbm",
+   "scope": "all six",
+   "train_rows": 1167,
+   "train_months": 10.9,
+   "train_from": "2021-01-04",
+   "first_available": "2020-10-20",
+   "window": "12 months"
+  },
+  {
+   "ic": 0.101,
+   "ci90": [
+    -0.118,
+    0.42
+   ],
+   "top_fifth_excess_pct": 1.48,
+   "n_days": 249,
+   "fold": 2022,
+   "H": 20,
+   "learner": "gbm",
+   "scope": "all six",
+   "train_rows": 1473,
+   "train_months": 13.4,
+   "train_from": "2020-10-20",
+   "first_available": "2020-10-20",
+   "window": "all"
+  },
+  {
+   "ic": -0.159,
+   "ci90": [
+    -0.341,
+    0.074
+   ],
+   "top_fifth_excess_pct": -3.96,
+   "n_days": 249,
+   "fold": 2022,
+   "H": 20,
+   "learner": "ridge",
+   "scope": "all six",
+   "train_rows": 521,
+   "train_months": 4.9,
+   "train_from": "2021-07-06",
+   "first_available": "2020-10-20",
+   "window": "6 months"
+  },
+  {
+   "ic": -0.137,
+   "ci90": [
+    -0.298,
+    0.075
+   ],
+   "top_fifth_excess_pct": -1.48,
+   "n_days": 249,
+   "fold": 2022,
+   "H": 20,
+   "learner": "ridge",
+   "scope": "all six",
+   "train_rows": 800,
+   "train_months": 7.9,
+   "train_from": "2021-04-05",
+   "first_available": "2020-10-20",
+   "window": "9 months"
+  },
+  {
+   "ic": -0.252,
+   "ci90": [
+    -0.371,
+    -0.026
+   ],
+   "top_fifth_excess_pct": -2.43,
+   "n_days": 249,
+   "fold": 2022,
+   "H": 20,
+   "learner": "ridge",
+   "scope": "all six",
+   "train_rows": 1167,
+   "train_months": 10.9,
+   "train_from": "2021-01-04",
+   "first_available": "2020-10-20",
+   "window": "12 months"
+  },
+  {
+   "ic": -0.109,
+   "ci90": [
+    -0.289,
+    0.185
+   ],
+   "top_fifth_excess_pct": 1.37,
+   "n_days": 249,
+   "fold": 2022,
+   "H": 20,
+   "learner": "ridge",
+   "scope": "all six",
+   "train_rows": 1473,
+   "train_months": 13.4,
+   "train_from": "2020-10-20",
+   "first_available": "2020-10-20",
+   "window": "all"
+  },
+  {
+   "ic": 0.249,
+   "ci90": [
+    0.112,
+    0.389
+   ],
+   "top_fifth_excess_pct": 1.54,
+   "n_days": 245,
+   "fold": 2023,
+   "H": 5,
+   "learner": "gbm",
+   "scope": "all six",
+   "train_rows": 726,
+   "train_months": 5.6,
+   "train_from": "2022-07-05",
+   "first_available": "2020-10-20",
+   "window": "6 months"
+  },
+  {
+   "ic": 0.364,
+   "ci90": [
+    0.226,
+    0.502
+   ],
+   "top_fifth_excess_pct": 2.17,
+   "n_days": 245,
+   "fold": 2023,
+   "H": 5,
+   "learner": "gbm",
+   "scope": "all six",
+   "train_rows": 1356,
+   "train_months": 11.6,
+   "train_from": "2022-01-03",
+   "first_available": "2020-10-20",
+   "window": "12 months"
+  },
+  {
+   "ic": 0.187,
+   "ci90": [
+    0.054,
+    0.301
+   ],
+   "top_fifth_excess_pct": 0.77,
+   "n_days": 245,
+   "fold": 2023,
+   "H": 5,
+   "learner": "gbm",
+   "scope": "all six",
+   "train_rows": 1997,
+   "train_months": 17.6,
+   "train_from": "2021-07-06",
+   "first_available": "2020-10-20",
+   "window": "18 months"
+  },
+  {
+   "ic": 0.209,
+   "ci90": [
+    0.088,
+    0.37
+   ],
+   "top_fifth_excess_pct": 1.14,
+   "n_days": 245,
+   "fold": 2023,
+   "H": 5,
+   "learner": "gbm",
+   "scope": "all six",
+   "train_rows": 2643,
+   "train_months": 23.6,
+   "train_from": "2021-01-04",
+   "first_available": "2020-10-20",
+   "window": "24 months"
+  },
+  {
+   "ic": 0.295,
+   "ci90": [
+    0.153,
+    0.424
+   ],
+   "top_fifth_excess_pct": 1.56,
+   "n_days": 245,
+   "fold": 2023,
+   "H": 5,
+   "learner": "gbm",
+   "scope": "all six",
+   "train_rows": 2949,
+   "train_months": 26.1,
+   "train_from": "2020-10-20",
+   "first_available": "2020-10-20",
+   "window": "all"
+  },
+  {
+   "ic": 0.182,
+   "ci90": [
+    0.058,
+    0.304
+   ],
+   "top_fifth_excess_pct": 0.56,
+   "n_days": 245,
+   "fold": 2023,
+   "H": 5,
+   "learner": "ridge",
+   "scope": "all six",
+   "train_rows": 726,
+   "train_months": 5.6,
+   "train_from": "2022-07-05",
+   "first_available": "2020-10-20",
+   "window": "6 months"
+  },
+  {
+   "ic": 0.339,
+   "ci90": [
+    0.153,
+    0.445
+   ],
+   "top_fifth_excess_pct": 2.5,
+   "n_days": 245,
+   "fold": 2023,
+   "H": 5,
+   "learner": "ridge",
+   "scope": "all six",
+   "train_rows": 1356,
+   "train_months": 11.6,
+   "train_from": "2022-01-03",
+   "first_available": "2020-10-20",
+   "window": "12 months"
+  },
+  {
+   "ic": 0.182,
+   "ci90": [
+    0.058,
+    0.283
+   ],
+   "top_fifth_excess_pct": 1.21,
+   "n_days": 245,
+   "fold": 2023,
+   "H": 5,
+   "learner": "ridge",
+   "scope": "all six",
+   "train_rows": 1997,
+   "train_months": 17.6,
+   "train_from": "2021-07-06",
+   "first_available": "2020-10-20",
+   "window": "18 months"
+  },
+  {
+   "ic": 0.161,
+   "ci90": [
+    0.004,
+    0.28
+   ],
+   "top_fifth_excess_pct": 0.85,
+   "n_days": 245,
+   "fold": 2023,
+   "H": 5,
+   "learner": "ridge",
+   "scope": "all six",
+   "train_rows": 2643,
+   "train_months": 23.6,
+   "train_from": "2021-01-04",
+   "first_available": "2020-10-20",
+   "window": "24 months"
+  },
+  {
+   "ic": 0.169,
+   "ci90": [
+    0.02,
+    0.284
+   ],
+   "top_fifth_excess_pct": 0.58,
+   "n_days": 245,
+   "fold": 2023,
+   "H": 5,
+   "learner": "ridge",
+   "scope": "all six",
+   "train_rows": 2949,
+   "train_months": 26.1,
+   "train_from": "2020-10-20",
+   "first_available": "2020-10-20",
+   "window": "all"
+  },
+  {
+   "ic": 0.032,
+   "ci90": [
+    -0.231,
+    0.342
+   ],
+   "top_fifth_excess_pct": 2.2,
+   "n_days": 230,
+   "fold": 2023,
+   "H": 20,
+   "learner": "gbm",
+   "scope": "all six",
+   "train_rows": 636,
+   "train_months": 4.9,
+   "train_from": "2022-07-05",
+   "first_available": "2020-10-20",
+   "window": "6 months"
+  },
+  {
+   "ic": 0.136,
+   "ci90": [
+    -0.124,
+    0.369
+   ],
+   "top_fifth_excess_pct": 2.24,
+   "n_days": 230,
+   "fold": 2023,
+   "H": 20,
+   "learner": "gbm",
+   "scope": "all six",
+   "train_rows": 1266,
+   "train_months": 10.9,
+   "train_from": "2022-01-03",
+   "first_available": "2020-10-20",
+   "window": "12 months"
+  },
+  {
+   "ic": 0.187,
+   "ci90": [
+    -0.032,
+    0.4
+   ],
+   "top_fifth_excess_pct": 1.32,
+   "n_days": 230,
+   "fold": 2023,
+   "H": 20,
+   "learner": "gbm",
+   "scope": "all six",
+   "train_rows": 1907,
+   "train_months": 16.9,
+   "train_from": "2021-07-06",
+   "first_available": "2020-10-20",
+   "window": "18 months"
+  },
+  {
+   "ic": 0.194,
+   "ci90": [
+    -0.071,
+    0.462
+   ],
+   "top_fifth_excess_pct": 0.06,
+   "n_days": 230,
+   "fold": 2023,
+   "H": 20,
+   "learner": "gbm",
+   "scope": "all six",
+   "train_rows": 2553,
+   "train_months": 22.9,
+   "train_from": "2021-01-04",
+   "first_available": "2020-10-20",
+   "window": "24 months"
+  },
+  {
+   "ic": 0.255,
+   "ci90": [
+    0.005,
+    0.466
+   ],
+   "top_fifth_excess_pct": 1.87,
+   "n_days": 230,
+   "fold": 2023,
+   "H": 20,
+   "learner": "gbm",
+   "scope": "all six",
+   "train_rows": 2859,
+   "train_months": 25.4,
+   "train_from": "2020-10-20",
+   "first_available": "2020-10-20",
+   "window": "all"
+  },
+  {
+   "ic": 0.139,
+   "ci90": [
+    -0.165,
+    0.487
+   ],
+   "top_fifth_excess_pct": 0.97,
+   "n_days": 230,
+   "fold": 2023,
+   "H": 20,
+   "learner": "ridge",
+   "scope": "all six",
+   "train_rows": 636,
+   "train_months": 4.9,
+   "train_from": "2022-07-05",
+   "first_available": "2020-10-20",
+   "window": "6 months"
+  },
+  {
+   "ic": 0.273,
+   "ci90": [
+    0.037,
+    0.5
+   ],
+   "top_fifth_excess_pct": 2.34,
+   "n_days": 230,
+   "fold": 2023,
+   "H": 20,
+   "learner": "ridge",
+   "scope": "all six",
+   "train_rows": 1266,
+   "train_months": 10.9,
+   "train_from": "2022-01-03",
+   "first_available": "2020-10-20",
+   "window": "12 months"
+  },
+  {
+   "ic": 0.282,
+   "ci90": [
+    -0.029,
+    0.499
+   ],
+   "top_fifth_excess_pct": 0.15,
+   "n_days": 230,
+   "fold": 2023,
+   "H": 20,
+   "learner": "ridge",
+   "scope": "all six",
+   "train_rows": 1907,
+   "train_months": 16.9,
+   "train_from": "2021-07-06",
+   "first_available": "2020-10-20",
+   "window": "18 months"
+  },
+  {
+   "ic": 0.243,
+   "ci90": [
+    -0.078,
+    0.459
+   ],
+   "top_fifth_excess_pct": -0.38,
+   "n_days": 230,
+   "fold": 2023,
+   "H": 20,
+   "learner": "ridge",
+   "scope": "all six",
+   "train_rows": 2553,
+   "train_months": 22.9,
+   "train_from": "2021-01-04",
+   "first_available": "2020-10-20",
+   "window": "24 months"
+  },
+  {
+   "ic": 0.28,
+   "ci90": [
+    -0.001,
+    0.492
+   ],
+   "top_fifth_excess_pct": 0.9,
+   "n_days": 230,
+   "fold": 2023,
+   "H": 20,
+   "learner": "ridge",
+   "scope": "all six",
+   "train_rows": 2859,
+   "train_months": 25.4,
+   "train_from": "2020-10-20",
+   "first_available": "2020-10-20",
+   "window": "all"
+  }
+ ],
+ "old_vs_recent": [
+  {
+   "ic": 0.364,
+   "ci90": [
+    0.232,
+    0.495
+   ],
+   "top_fifth_excess_pct": 2.17,
+   "n_days": 245,
+   "fold": 2023,
+   "H": 5,
+   "learner": "gbm",
+   "scope": "all six",
+   "train_rows": 1356,
+   "train_months": 11.6,
+   "train_from": "2022-01-03",
+   "first_available": "2020-10-20",
+   "training": "recent 12 months only"
+  },
+  {
+   "ic": 0.285,
+   "ci90": [
+    0.137,
+    0.376
+   ],
+   "top_fifth_excess_pct": 1.58,
+   "n_days": 245,
+   "fold": 2023,
+   "H": 5,
+   "learner": "gbm",
+   "scope": "all six",
+   "train_rows": 1593,
+   "train_months": 14.4,
+   "train_from": "2020-10-20",
+   "first_available": "2020-10-20",
+   "training": "older rows only (before those 12 months)"
+  },
+  {
+   "ic": 0.295,
+   "ci90": [
+    0.169,
+    0.417
+   ],
+   "top_fifth_excess_pct": 1.56,
+   "n_days": 245,
+   "fold": 2023,
+   "H": 5,
+   "learner": "gbm",
+   "scope": "all six",
+   "train_rows": 2949,
+   "train_months": 26.1,
+   "train_from": "2020-10-20",
+   "first_available": "2020-10-20",
+   "training": "both (all history)"
+  },
+  {
+   "ic": 0.339,
+   "ci90": [
+    0.16,
+    0.442
+   ],
+   "top_fifth_excess_pct": 2.5,
+   "n_days": 245,
+   "fold": 2023,
+   "H": 5,
+   "learner": "ridge",
+   "scope": "all six",
+   "train_rows": 1356,
+   "train_months": 11.6,
+   "train_from": "2022-01-03",
+   "first_available": "2020-10-20",
+   "training": "recent 12 months only"
+  },
+  {
+   "ic": 0.29,
+   "ci90": [
+    0.112,
+    0.407
+   ],
+   "top_fifth_excess_pct": 1.11,
+   "n_days": 245,
+   "fold": 2023,
+   "H": 5,
+   "learner": "ridge",
+   "scope": "all six",
+   "train_rows": 1593,
+   "train_months": 14.4,
+   "train_from": "2020-10-20",
+   "first_available": "2020-10-20",
+   "training": "older rows only (before those 12 months)"
+  },
+  {
+   "ic": 0.169,
+   "ci90": [
+    0.027,
+    0.283
+   ],
+   "top_fifth_excess_pct": 0.58,
+   "n_days": 245,
+   "fold": 2023,
+   "H": 5,
+   "learner": "ridge",
+   "scope": "all six",
+   "train_rows": 2949,
+   "train_months": 26.1,
+   "train_from": "2020-10-20",
+   "first_available": "2020-10-20",
+   "training": "both (all history)"
+  },
+  {
+   "ic": 0.136,
+   "ci90": [
+    -0.101,
+    0.361
+   ],
+   "top_fifth_excess_pct": 2.24,
+   "n_days": 230,
+   "fold": 2023,
+   "H": 20,
+   "learner": "gbm",
+   "scope": "all six",
+   "train_rows": 1266,
+   "train_months": 10.9,
+   "train_from": "2022-01-03",
+   "first_available": "2020-10-20",
+   "training": "recent 12 months only"
+  },
+  {
+   "ic": 0.242,
+   "ci90": [
+    0.081,
+    0.409
+   ],
+   "top_fifth_excess_pct": 0.2,
+   "n_days": 230,
+   "fold": 2023,
+   "H": 20,
+   "learner": "gbm",
+   "scope": "all six",
+   "train_rows": 1593,
+   "train_months": 14.4,
+   "train_from": "2020-10-20",
+   "first_available": "2020-10-20",
+   "training": "older rows only (before those 12 months)"
+  },
+  {
+   "ic": 0.255,
+   "ci90": [
+    0.036,
+    0.471
+   ],
+   "top_fifth_excess_pct": 1.87,
+   "n_days": 230,
+   "fold": 2023,
+   "H": 20,
+   "learner": "gbm",
+   "scope": "all six",
+   "train_rows": 2859,
+   "train_months": 25.4,
+   "train_from": "2020-10-20",
+   "first_available": "2020-10-20",
+   "training": "both (all history)"
+  },
+  {
+   "ic": 0.273,
+   "ci90": [
+    0.073,
+    0.521
+   ],
+   "top_fifth_excess_pct": 2.34,
+   "n_days": 230,
+   "fold": 2023,
+   "H": 20,
+   "learner": "ridge",
+   "scope": "all six",
+   "train_rows": 1266,
+   "train_months": 10.9,
+   "train_from": "2022-01-03",
+   "first_available": "2020-10-20",
+   "training": "recent 12 months only"
+  },
+  {
+   "ic": 0.414,
+   "ci90": [
+    0.219,
+    0.583
+   ],
+   "top_fifth_excess_pct": 5.83,
+   "n_days": 230,
+   "fold": 2023,
+   "H": 20,
+   "learner": "ridge",
+   "scope": "all six",
+   "train_rows": 1593,
+   "train_months": 14.4,
+   "train_from": "2020-10-20",
+   "first_available": "2020-10-20",
+   "training": "older rows only (before those 12 months)"
+  },
+  {
+   "ic": 0.28,
+   "ci90": [
+    -0.023,
+    0.468
+   ],
+   "top_fifth_excess_pct": 0.9,
+   "n_days": 230,
+   "fold": 2023,
+   "H": 20,
+   "learner": "ridge",
+   "scope": "all six",
+   "train_rows": 2859,
+   "train_months": 25.4,
+   "train_from": "2020-10-20",
+   "first_available": "2020-10-20",
+   "training": "both (all history)"
+  }
+ ],
+ "breadth": [
+  {
+   "ic": -0.023,
+   "ci90": [
+    -0.161,
+    0.14
+   ],
+   "top_fifth_excess_pct": 0.31,
+   "n_days": 249,
+   "fold": 2022,
+   "H": 5,
+   "learner": "gbm",
+   "scope": "CNQ",
+   "train_rows": 253,
+   "train_months": 14.1,
+   "train_from": "2020-10-20",
+   "first_available": "2020-10-20"
+  },
+  {
+   "ic": -0.015,
+   "ci90": [
+    -0.1,
+    0.145
+   ],
+   "top_fifth_excess_pct": -0.43,
+   "n_days": 249,
+   "fold": 2022,
+   "H": 5,
+   "learner": "gbm",
+   "scope": "all six",
+   "train_rows": 1563,
+   "train_months": 14.1,
+   "train_from": "2020-10-20",
+   "first_available": "2020-10-20"
+  },
+  {
+   "ic": 0.212,
+   "ci90": [
+    -0.061,
+    0.534
+   ],
+   "top_fifth_excess_pct": 0.9,
+   "n_days": 249,
+   "fold": 2022,
+   "H": 20,
+   "learner": "gbm",
+   "scope": "CNQ",
+   "train_rows": 238,
+   "train_months": 13.4,
+   "train_from": "2020-10-20",
+   "first_available": "2020-10-20"
+  },
+  {
+   "ic": 0.101,
+   "ci90": [
+    -0.106,
+    0.385
+   ],
+   "top_fifth_excess_pct": 1.48,
+   "n_days": 249,
+   "fold": 2022,
+   "H": 20,
+   "learner": "gbm",
+   "scope": "all six",
+   "train_rows": 1473,
+   "train_months": 13.4,
+   "train_from": "2020-10-20",
+   "first_available": "2020-10-20"
+  },
+  {
+   "ic": 0.377,
+   "ci90": [
+    0.295,
+    0.468
+   ],
+   "top_fifth_excess_pct": 2.45,
+   "n_days": 245,
+   "fold": 2023,
+   "H": 5,
+   "learner": "gbm",
+   "scope": "CNQ",
+   "train_rows": 480,
+   "train_months": 26.1,
+   "train_from": "2020-10-20",
+   "first_available": "2020-10-20"
+  },
+  {
+   "ic": 0.295,
+   "ci90": [
+    0.167,
+    0.405
+   ],
+   "top_fifth_excess_pct": 1.56,
+   "n_days": 245,
+   "fold": 2023,
+   "H": 5,
+   "learner": "gbm",
+   "scope": "all six",
+   "train_rows": 2949,
+   "train_months": 26.1,
+   "train_from": "2020-10-20",
+   "first_available": "2020-10-20"
+  },
+  {
+   "ic": 0.422,
+   "ci90": [
+    0.119,
+    0.602
+   ],
+   "top_fifth_excess_pct": 4.94,
+   "n_days": 230,
+   "fold": 2023,
+   "H": 20,
+   "learner": "gbm",
+   "scope": "CNQ",
+   "train_rows": 465,
+   "train_months": 25.4,
+   "train_from": "2020-10-20",
+   "first_available": "2020-10-20"
+  },
+  {
+   "ic": 0.255,
+   "ci90": [
+    -0.005,
+    0.466
+   ],
+   "top_fifth_excess_pct": 1.87,
+   "n_days": 230,
+   "fold": 2023,
+   "H": 20,
+   "learner": "gbm",
+   "scope": "all six",
+   "train_rows": 2859,
+   "train_months": 25.4,
+   "train_from": "2020-10-20",
+   "first_available": "2020-10-20"
+  }
+ ]
+}

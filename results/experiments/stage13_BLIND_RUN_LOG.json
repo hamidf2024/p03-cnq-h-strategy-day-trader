@@ -174,5 +174,33 @@
   "result_sha256": "1cc38cb42e91084f64f956e05837e487b12c6a7590fe6e0eb3c04c282a14ed72",
   "gate_passed": false,
   "note": "run at the owner's request (2026-12-02) without passing the gate"
+ },
+ "Y20_lstm_campaign": {
+  "frozen_artefact": "stage20_frozen_Y20.pkl",
+  "frozen_sha256": "231124aeae058f407b2ff418fe085716a57c5135201b68194e45792de1f42e14",
+  "ran_on": "2026-12-02 17:07:26.470730",
+  "blind_window": [
+   "2024-01-01",
+   "2026-11-18"
+  ],
+  "blind_look_number": 16,
+  "project_test_run_number": 26,
+  "result_sha256": "23e500d4d8fce5f202490252a28d757687f990c6a52d52cb4ec1316d29242656",
+  "gate_passed": false,
+  "note": "run at the owner's request (2026-12-02) without passing the Stage 20 gate"
+ },
+ "Z20_regime_age_campaign": {
+  "frozen_artefact": "stage20_frozen_Z20.pkl",
+  "frozen_sha256": "fed0ae5fd9768282ffb5a01896f57e505de98f44c27facbe8fcb8683cd262e0f",
+  "ran_on": "2026-12-02 17:07:26.568573",
+  "blind_window": [
+   "2024-01-01",
+   "2026-11-18"
+  ],
+  "blind_look_number": 17,
+  "project_test_run_number": 27,
+  "result_sha256": "7fe166e553497a171efda8db9aeb0ab7b007de674ab570939464893295cdeeef",
+  "gate_passed": false,
+  "note": "run at the owner's request (2026-12-02) without passing the Stage 20 gate"
  }
 }
