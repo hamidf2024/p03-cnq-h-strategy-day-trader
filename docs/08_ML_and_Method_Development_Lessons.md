@@ -1122,3 +1122,9 @@ nothing was run on 2024-2026.*
   after a win lifted second buys from -1.13% to +0.57% a trade, but the first buy
   on a strong day (+3.09%, 22 of 22) remains the only high-quality trade, about 0.7
   a month.
+
+## 31. Model AP addition (2026-12-02)
+
+- **Test the explanation, not only the strategy.** Buying every fresh forecast
+  crossing showed the edge is not freshness: crossings on the month's first strong
+  day made +1.9% to +3.3% a trade, other fresh crossings -1.1% to +0.9%.
