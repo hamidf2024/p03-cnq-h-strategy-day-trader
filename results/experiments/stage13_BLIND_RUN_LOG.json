@@ -216,5 +216,47 @@
   "result_sha256": "60bbc187b69d18a69b3a57d7525af7556a76c7e7f6d8cb6939f84987b82da9bb",
   "gate_passed": false,
   "note": "run at the owner's request (2026-12-02) without passing the Stage 21 gate"
+ },
+ "AB25_vol_target_campaign": {
+  "frozen_manifest": "stage25b_frozen_manifest.json",
+  "frozen_sha256": "5fc832fbcc8ad690055ad3ebc42fd482fc31f3af74043d69faabc684b3a5fc0d",
+  "ran_on": "2026-12-02 20:28:09.721603",
+  "blind_window": [
+   "2024-01-01",
+   "2026-11-18"
+  ],
+  "blind_look_number": 19,
+  "project_test_run_number": 29,
+  "result_sha256": "d1bac32ddaff33bfeff2c513160236fc9e92afad770d1aab82d27358df0c62c0",
+  "gate_passed": false,
+  "note": "run at the owner's request (2026-12-02: 'and test on unseen years') without passing the gate"
+ },
+ "AC25_capped_daily": {
+  "frozen_manifest": "stage25b_frozen_manifest.json",
+  "frozen_sha256": "5fc832fbcc8ad690055ad3ebc42fd482fc31f3af74043d69faabc684b3a5fc0d",
+  "ran_on": "2026-12-02 20:28:11.907841",
+  "blind_window": [
+   "2024-01-01",
+   "2026-11-18"
+  ],
+  "blind_look_number": 20,
+  "project_test_run_number": 30,
+  "result_sha256": "1baab6641da90405f6bdc2908f75471d4b4ccfe40ef8383c3a5fd017d8b1a0e6",
+  "gate_passed": false,
+  "note": "run at the owner's request (2026-12-02: 'and test on unseen years') without passing the gate"
+ },
+ "AD25_vol_sized": {
+  "frozen_manifest": "stage25b_frozen_manifest.json",
+  "frozen_sha256": "5fc832fbcc8ad690055ad3ebc42fd482fc31f3af74043d69faabc684b3a5fc0d",
+  "ran_on": "2026-12-02 20:28:14.506432",
+  "blind_window": [
+   "2024-01-01",
+   "2026-11-18"
+  ],
+  "blind_look_number": 21,
+  "project_test_run_number": 31,
+  "result_sha256": "1e1cbf0dcf1dda1fc0079fb126e4e72262d33362ee119d0934a831a8b0ce9311",
+  "gate_passed": false,
+  "note": "run at the owner's request (2026-12-02: 'and test on unseen years') without passing the gate"
  }
 }

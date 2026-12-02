@@ -1,0 +1,252 @@
+{
+ "frozen_on": "2026-12-02 20:22:29.248939+00:00",
+ "cutoff": "2023-12-29",
+ "gate_passed": false,
+ "note": "run at the owner's request (2026-12-02: 'and test on unseen years') without passing the gate",
+ "models": {
+  "AB25_vol_target_campaign": {
+   "base_artefact": "stage20_frozen_Z20.pkl",
+   "base_sha256": "fed0ae5fd9768282ffb5a01896f57e505de98f44c27facbe8fcb8683cd262e0f",
+   "exit": {
+    "target": "atr1.25",
+    "stop": "fix15",
+    "be": false,
+    "decay": false
+   },
+   "training": {
+    "n": 56,
+    "G": 2.618,
+    "WR": 94.6,
+    "S": [
+     7,
+     9,
+     10
+    ],
+    "GM5": [
+     7,
+     9,
+     8
+    ],
+    "losing_months": [
+     2,
+     0,
+     0
+    ],
+    "worst_month": [
+     -30.0,
+     7.18,
+     4.48
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "G_by_year": [
+     0.527,
+     4.349,
+     2.941
+    ],
+    "years_all_four": 2,
+    "p_year": {
+     "p_all_four": 0.5483,
+     "p_g_wr_s": 0.8297,
+     "p_each": {
+      "G": 0.8488,
+      "WR": 1.0,
+      "S": 0.9415,
+      "GM": 0.5482
+     }
+    },
+    "dsr": {
+     "sr_monthly": 0.5983,
+     "sr_annual": 2.072,
+     "skew": -3.3,
+     "kurtosis": 14.684,
+     "psr_above_zero": 0.948,
+     "sr_benchmark_from_trials": 0.7654,
+     "dsr": 0.3249,
+     "months": 32,
+     "trials": 20113
+    },
+    "l1_years": 2,
+    "G_ci95_by_year": {
+     "2021": [
+      -2.74,
+      3.58
+     ],
+     "2022": [
+      3.96,
+      4.81
+     ],
+     "2023": [
+      2.74,
+      3.15
+     ]
+    },
+    "G_ci95": [
+     1.31,
+     3.6
+    ]
+   }
+  },
+  "AC25_capped_daily": {
+   "base_artefact": "stage21_frozen_AA21.pkl",
+   "base_sha256": "7a84d6d02ce98ae3f738fe5edd5b40518235291230f25f71a9a113d652f7398a",
+   "setting": {
+    "score": "CONS",
+    "T": 3.0,
+    "s": 3.0,
+    "cap": "stops10",
+    "lock": true,
+    "scale": false
+   },
+   "training": {
+    "n": 113,
+    "G": 0.655,
+    "WR": 61.1,
+    "S": [
+     4,
+     4,
+     5
+    ],
+    "GM5": [
+     4,
+     4,
+     5
+    ],
+    "losing_months": [
+     2,
+     3,
+     2
+    ],
+    "worst_month": [
+     -12.33,
+     -11.58,
+     -6.0
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "G_by_year": [
+     0.388,
+     0.421,
+     1.212
+    ],
+    "years_all_four": 0,
+    "p_year": {
+     "p_all_four": 0.0123,
+     "p_g_wr_s": 0.0382,
+     "p_each": {
+      "G": 0.2532,
+      "WR": 0.9335,
+      "S": 0.0402,
+      "GM": 0.0148
+     }
+    },
+    "dsr": {
+     "sr_monthly": 0.3071,
+     "sr_annual": 1.064,
+     "skew": -0.283,
+     "kurtosis": 2.394,
+     "psr_above_zero": 0.9469,
+     "sr_benchmark_from_trials": 0.7654,
+     "dsr": 0.008,
+     "months": 32,
+     "trials": 20113
+    },
+    "l1_years": 0,
+    "per_month": 3.53,
+    "gate": {
+     "A": false
+    },
+    "cfg": {
+     "score": "CONS",
+     "T": 3.0,
+     "s": 3.0,
+     "cap": "stops10",
+     "lock": true,
+     "scale": false
+    }
+   }
+  },
+  "AD25_vol_sized": {
+   "engine": "AB",
+   "cap": [
+    0.5,
+    2.0
+   ],
+   "ac_setting": null,
+   "training": {
+    "n": 56,
+    "G": 2.659,
+    "WR": 94.6,
+    "S": [
+     7,
+     9,
+     10
+    ],
+    "GM5": [
+     7,
+     9,
+     10
+    ],
+    "losing_months": [
+     2,
+     0,
+     0
+    ],
+    "worst_month": [
+     -39.41,
+     7.16,
+     6.33
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "G_by_year": [
+     0.1,
+     3.967,
+     3.787
+    ],
+    "years_all_four": 2,
+    "p_year": {
+     "p_all_four": 0.5617,
+     "p_g_wr_s": 0.766,
+     "p_each": {
+      "G": 0.781,
+      "WR": 1.0,
+      "S": 0.9415,
+      "GM": 0.5618
+     }
+    },
+    "dsr": {
+     "sr_monthly": 0.4963,
+     "sr_annual": 1.719,
+     "skew": -3.713,
+     "kurtosis": 17.003,
+     "psr_above_zero": 0.9211,
+     "sr_benchmark_from_trials": 0.7654,
+     "dsr": 0.2219,
+     "months": 32,
+     "trials": 20113
+    },
+    "l1_years": 2,
+    "engine": "AB",
+    "cap": [
+     0.5,
+     2.0
+    ],
+    "mean_size": 1.14,
+    "G_per_trade_unsized": 2.618,
+    "gate": {
+     "A": false
+    }
+   }
+  }
+ }
+}

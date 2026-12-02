@@ -109,11 +109,26 @@
    "stage": "Stage 21",
    "what": "model AA and AA2",
    "configurations": 120
+  },
+  {
+   "stage": "Stage 24",
+   "what": "month accounting",
+   "configurations": 24
+  },
+  {
+   "stage": "Stage 25",
+   "what": "adaptive exits",
+   "configurations": 24
+  },
+  {
+   "stage": "Stage 25b",
+   "what": "checks, capped engine, sizing",
+   "configurations": 35
   }
  ],
- "trials_total": 20030,
- "models_run_on_test_years": 34,
- "variance_of_monthly_sharpe_across_models": 0.0361,
+ "trials_total": 20113,
+ "models_run_on_test_years": 37,
+ "variance_of_monthly_sharpe_across_models": 0.0338,
  "purging": "Out-of-fold forecasts are purged: stage13_peer_fusion.train_rows keeps only rows whose label ends at least H+1 sessions before the fold start; folds are forward-only, so no embargo is required.",
  "models": [
   {
@@ -129,10 +144,10 @@
     "skew": -2.417,
     "kurtosis": 6.866,
     "psr_above_zero": 0.8983,
-    "sr_benchmark_from_trials": 0.765,
-    "dsr": 0.0221,
+    "sr_benchmark_from_trials": 0.7411,
+    "dsr": 0.0281,
     "months": 35,
-    "trials": 20030
+    "trials": 20113
    },
    "deflated_34_models": {
     "sr_monthly": 0.2963,
@@ -140,10 +155,10 @@
     "skew": -2.417,
     "kurtosis": 6.866,
     "psr_above_zero": 0.8983,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.3225,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.3326,
     "months": 35,
-    "trials": 34
+    "trials": 37
    },
    "bootstrap_year": {
     "p_all_four": 0.0,
@@ -169,10 +184,10 @@
     "skew": -2.901,
     "kurtosis": 10.719,
     "psr_above_zero": 0.8455,
-    "sr_benchmark_from_trials": 0.765,
-    "dsr": 0.0109,
+    "sr_benchmark_from_trials": 0.7411,
+    "dsr": 0.0143,
     "months": 35,
-    "trials": 20030
+    "trials": 20113
    },
    "deflated_34_models": {
     "sr_monthly": 0.2351,
@@ -180,10 +195,10 @@
     "skew": -2.901,
     "kurtosis": 10.719,
     "psr_above_zero": 0.8455,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.233,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.2417,
     "months": 35,
-    "trials": 34
+    "trials": 37
    },
    "bootstrap_year": {
     "p_all_four": 0.3493,
@@ -198,6 +213,46 @@
   },
   {
    "rank": 3,
+   "id": "AB25_vol_target_campaign",
+   "name": "AB. Volatility-sized target",
+   "trades": 54,
+   "G": 1.2904,
+   "WR": 90.7,
+   "deflated_all_trials": {
+    "sr_monthly": 0.2209,
+    "sr_annual": 0.765,
+    "skew": -2.913,
+    "kurtosis": 10.841,
+    "psr_above_zero": 0.834,
+    "sr_benchmark_from_trials": 0.7411,
+    "dsr": 0.0112,
+    "months": 35,
+    "trials": 20113
+   },
+   "deflated_34_models": {
+    "sr_monthly": 0.2209,
+    "sr_annual": 0.765,
+    "skew": -2.913,
+    "kurtosis": 10.841,
+    "psr_above_zero": 0.834,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.2196,
+    "months": 35,
+    "trials": 37
+   },
+   "bootstrap_year": {
+    "p_all_four": 0.2772,
+    "p_g_wr_s": 0.4955,
+    "p_each": {
+     "G": 0.552,
+     "WR": 0.9995,
+     "S": 0.6645,
+     "GM": 0.2772
+    }
+   }
+  },
+  {
+   "rank": 4,
    "id": "U15_meta_label_campaign",
    "name": "U. Meta-labelled campaign",
    "trades": 48,
@@ -209,10 +264,10 @@
     "skew": -1.715,
     "kurtosis": 5.799,
     "psr_above_zero": 0.8922,
-    "sr_benchmark_from_trials": 0.765,
-    "dsr": 0.0091,
+    "sr_benchmark_from_trials": 0.7411,
+    "dsr": 0.0122,
     "months": 35,
-    "trials": 20030
+    "trials": 20113
    },
    "deflated_34_models": {
     "sr_monthly": 0.2631,
@@ -220,10 +275,10 @@
     "skew": -1.715,
     "kurtosis": 5.799,
     "psr_above_zero": 0.8922,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.2542,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.264,
     "months": 35,
-    "trials": 34
+    "trials": 37
    },
    "bootstrap_year": {
     "p_all_four": 0.0777,
@@ -237,7 +292,7 @@
    }
   },
   {
-   "rank": 4,
+   "rank": 5,
    "id": "T15_wavelet_campaign",
    "name": "T. Wavelet-feature campaign",
    "trades": 58,
@@ -249,10 +304,10 @@
     "skew": -1.951,
     "kurtosis": 7.141,
     "psr_above_zero": 0.8937,
-    "sr_benchmark_from_trials": 0.765,
-    "dsr": 0.0131,
+    "sr_benchmark_from_trials": 0.7411,
+    "dsr": 0.0172,
     "months": 35,
-    "trials": 20030
+    "trials": 20113
    },
    "deflated_34_models": {
     "sr_monthly": 0.2747,
@@ -260,10 +315,10 @@
     "skew": -1.951,
     "kurtosis": 7.141,
     "psr_above_zero": 0.8937,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.2794,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.2893,
     "months": 35,
-    "trials": 34
+    "trials": 37
    },
    "bootstrap_year": {
     "p_all_four": 0.1095,
@@ -277,7 +332,7 @@
    }
   },
   {
-   "rank": 5,
+   "rank": 6,
    "id": "Y20_lstm_campaign",
    "name": "Y. LSTM campaign",
    "trades": 60,
@@ -289,10 +344,10 @@
     "skew": -2.25,
     "kurtosis": 7.022,
     "psr_above_zero": 0.7587,
-    "sr_benchmark_from_trials": 0.765,
-    "dsr": 0.0008,
+    "sr_benchmark_from_trials": 0.7411,
+    "dsr": 0.0012,
     "months": 35,
-    "trials": 20030
+    "trials": 20113
    },
    "deflated_34_models": {
     "sr_monthly": 0.1395,
@@ -300,10 +355,10 @@
     "skew": -2.25,
     "kurtosis": 7.022,
     "psr_above_zero": 0.7587,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.092,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.0975,
     "months": 35,
-    "trials": 34
+    "trials": 37
    },
    "bootstrap_year": {
     "p_all_four": 0.109,
@@ -317,7 +372,7 @@
    }
   },
   {
-   "rank": 6,
+   "rank": 7,
    "id": "AA21_guarded_pyramid",
    "name": "AA. Guarded pyramid",
    "trades": 43,
@@ -329,10 +384,10 @@
     "skew": -0.792,
     "kurtosis": 2.469,
     "psr_above_zero": 0.8352,
-    "sr_benchmark_from_trials": 0.765,
-    "dsr": 0.0007,
+    "sr_benchmark_from_trials": 0.7411,
+    "dsr": 0.0012,
     "months": 35,
-    "trials": 20030
+    "trials": 20113
    },
    "deflated_34_models": {
     "sr_monthly": 0.1796,
@@ -340,10 +395,10 @@
     "skew": -0.792,
     "kurtosis": 2.469,
     "psr_above_zero": 0.8352,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.1121,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.1189,
     "months": 35,
-    "trials": 34
+    "trials": 37
    },
    "bootstrap_year": {
     "p_all_four": 0.0257,
@@ -357,7 +412,7 @@
    }
   },
   {
-   "rank": 7,
+   "rank": 8,
    "id": "R13_two_buys_stop15",
    "name": "O. One-a-month, two buys",
    "trades": 70,
@@ -369,10 +424,10 @@
     "skew": -1.529,
     "kurtosis": 3.506,
     "psr_above_zero": 0.5697,
-    "sr_benchmark_from_trials": 0.765,
+    "sr_benchmark_from_trials": 0.7411,
     "dsr": 0.0,
     "months": 35,
-    "trials": 20030
+    "trials": 20113
    },
    "deflated_34_models": {
     "sr_monthly": 0.0308,
@@ -380,10 +435,10 @@
     "skew": -1.529,
     "kurtosis": 3.506,
     "psr_above_zero": 0.5697,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.0169,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.0185,
     "months": 35,
-    "trials": 34
+    "trials": 37
    },
    "bootstrap_year": {
     "p_all_four": 0.1133,
@@ -397,7 +452,7 @@
    }
   },
   {
-   "rank": 8,
+   "rank": 9,
    "id": "R14_dip_campaign",
    "name": "P. Dip-timed campaign",
    "trades": 70,
@@ -409,10 +464,10 @@
     "skew": -1.586,
     "kurtosis": 3.829,
     "psr_above_zero": 0.4239,
-    "sr_benchmark_from_trials": 0.765,
+    "sr_benchmark_from_trials": 0.7411,
     "dsr": 0.0,
     "months": 35,
-    "trials": 20030
+    "trials": 20113
    },
    "deflated_34_models": {
     "sr_monthly": -0.0321,
@@ -420,10 +475,10 @@
     "skew": -1.586,
     "kurtosis": 3.829,
     "psr_above_zero": 0.4239,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.0046,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.0051,
     "months": 35,
-    "trials": 34
+    "trials": 37
    },
    "bootstrap_year": {
     "p_all_four": 0.1315,
@@ -437,7 +492,7 @@
    }
   },
   {
-   "rank": 9,
+   "rank": 10,
    "id": "R1_peer_fusion_gbm",
    "name": "E. Peer-Fusion GBM",
    "trades": 39,
@@ -449,10 +504,10 @@
     "skew": 0.703,
     "kurtosis": 3.908,
     "psr_above_zero": 0.9741,
-    "sr_benchmark_from_trials": 0.765,
-    "dsr": 0.0019,
+    "sr_benchmark_from_trials": 0.7411,
+    "dsr": 0.0031,
     "months": 35,
-    "trials": 20030
+    "trials": 20113
    },
    "deflated_34_models": {
     "sr_monthly": 0.3078,
@@ -460,10 +515,10 @@
     "skew": 0.703,
     "kurtosis": 3.908,
     "psr_above_zero": 0.9741,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.2727,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.2865,
     "months": 35,
-    "trials": 34
+    "trials": 37
    },
    "bootstrap_year": {
     "p_all_four": 0.0,
@@ -477,7 +532,7 @@
    }
   },
   {
-   "rank": 10,
+   "rank": 11,
    "id": "R10_monthly_campaign_four_goals",
    "name": "N. Two-a-month campaign",
    "trades": 68,
@@ -489,10 +544,10 @@
     "skew": -0.907,
     "kurtosis": 2.855,
     "psr_above_zero": 0.7393,
-    "sr_benchmark_from_trials": 0.765,
-    "dsr": 0.0002,
+    "sr_benchmark_from_trials": 0.7411,
+    "dsr": 0.0003,
     "months": 35,
-    "trials": 20030
+    "trials": 20113
    },
    "deflated_34_models": {
     "sr_monthly": 0.1159,
@@ -500,10 +555,10 @@
     "skew": -0.907,
     "kurtosis": 2.855,
     "psr_above_zero": 0.7393,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.0558,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.0599,
     "months": 35,
-    "trials": 34
+    "trials": 37
    },
    "bootstrap_year": {
     "p_all_four": 0.0843,
@@ -517,7 +572,7 @@
    }
   },
   {
-   "rank": 11,
+   "rank": 12,
    "id": "R7_one_a_month_stop5",
    "name": "K. One-a-month, 5% stop",
    "trades": 35,
@@ -529,10 +584,10 @@
     "skew": -0.946,
     "kurtosis": 1.904,
     "psr_above_zero": 0.5119,
-    "sr_benchmark_from_trials": 0.765,
+    "sr_benchmark_from_trials": 0.7411,
     "dsr": 0.0,
     "months": 35,
-    "trials": 20030
+    "trials": 20113
    },
    "deflated_34_models": {
     "sr_monthly": 0.0051,
@@ -540,10 +595,10 @@
     "skew": -0.946,
     "kurtosis": 1.904,
     "psr_above_zero": 0.5119,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.0102,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.0113,
     "months": 35,
-    "trials": 34
+    "trials": 37
    },
    "bootstrap_year": {
     "p_all_four": 0.0,
@@ -557,7 +612,47 @@
    }
   },
   {
-   "rank": 12,
+   "rank": 13,
+   "id": "AC25_capped_daily",
+   "name": "AC. Capped many-trade engine",
+   "trades": 81,
+   "G": 0.7308,
+   "WR": 63.0,
+   "deflated_all_trials": {
+    "sr_monthly": 0.243,
+    "sr_annual": 0.842,
+    "skew": 0.125,
+    "kurtosis": 2.661,
+    "psr_above_zero": 0.9223,
+    "sr_benchmark_from_trials": 0.7411,
+    "dsr": 0.0018,
+    "months": 35,
+    "trials": 20113
+   },
+   "deflated_34_models": {
+    "sr_monthly": 0.243,
+    "sr_annual": 0.842,
+    "skew": 0.125,
+    "kurtosis": 2.661,
+    "psr_above_zero": 0.9223,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.1838,
+    "months": 35,
+    "trials": 37
+   },
+   "bootstrap_year": {
+    "p_all_four": 0.0027,
+    "p_g_wr_s": 0.0165,
+    "p_each": {
+     "G": 0.3878,
+     "WR": 0.8562,
+     "S": 0.0177,
+     "GM": 0.0028
+    }
+   }
+  },
+  {
+   "rank": 14,
    "id": "R8_peer_fusion_stop5",
    "name": "L. Peer-Fusion GBM, 5% stop",
    "trades": 39,
@@ -569,10 +664,10 @@
     "skew": 0.605,
     "kurtosis": 3.403,
     "psr_above_zero": 0.9028,
-    "sr_benchmark_from_trials": 0.765,
-    "dsr": 0.0003,
+    "sr_benchmark_from_trials": 0.7411,
+    "dsr": 0.0006,
     "months": 35,
-    "trials": 20030
+    "trials": 20113
    },
    "deflated_34_models": {
     "sr_monthly": 0.211,
@@ -580,10 +675,10 @@
     "skew": 0.605,
     "kurtosis": 3.403,
     "psr_above_zero": 0.9028,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.1182,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.1263,
     "months": 35,
-    "trials": 34
+    "trials": 37
    },
    "bootstrap_year": {
     "p_all_four": 0.001,
@@ -597,7 +692,7 @@
    }
   },
   {
-   "rank": 13,
+   "rank": 15,
    "id": "R4_goal_shaped_exits",
    "name": "H. Peer-Fusion, target and stop",
    "trades": 38,
@@ -609,10 +704,10 @@
     "skew": 0.608,
     "kurtosis": 3.641,
     "psr_above_zero": 0.8664,
-    "sr_benchmark_from_trials": 0.765,
-    "dsr": 0.0002,
+    "sr_benchmark_from_trials": 0.7411,
+    "dsr": 0.0003,
     "months": 35,
-    "trials": 20030
+    "trials": 20113
    },
    "deflated_34_models": {
     "sr_monthly": 0.1816,
@@ -620,10 +715,10 @@
     "skew": 0.608,
     "kurtosis": 3.641,
     "psr_above_zero": 0.8664,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.0876,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.0941,
     "months": 35,
-    "trials": 34
+    "trials": 37
    },
    "bootstrap_year": {
     "p_all_four": 0.0192,
@@ -637,7 +732,7 @@
    }
   },
   {
-   "rank": 14,
+   "rank": 16,
    "id": "R3_fusion_ensemble",
    "name": "G. Fusion ensemble",
    "trades": 38,
@@ -649,10 +744,10 @@
     "skew": 0.309,
     "kurtosis": 3.715,
     "psr_above_zero": 0.8932,
-    "sr_benchmark_from_trials": 0.765,
-    "dsr": 0.0005,
+    "sr_benchmark_from_trials": 0.7411,
+    "dsr": 0.0008,
     "months": 35,
-    "trials": 20030
+    "trials": 20113
    },
    "deflated_34_models": {
     "sr_monthly": 0.2096,
@@ -660,10 +755,10 @@
     "skew": 0.309,
     "kurtosis": 3.715,
     "psr_above_zero": 0.8932,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.1247,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.1328,
     "months": 35,
-    "trials": 34
+    "trials": 37
    },
    "bootstrap_year": {
     "p_all_four": 0.0015,
@@ -677,7 +772,7 @@
    }
   },
   {
-   "rank": 15,
+   "rank": 17,
    "id": "V16_sector_anchor",
    "name": "V. CNQ against its sector (hedged)",
    "trades": 131,
@@ -689,10 +784,10 @@
     "skew": 0.221,
     "kurtosis": 2.967,
     "psr_above_zero": 0.9725,
-    "sr_benchmark_from_trials": 0.765,
-    "dsr": 0.0048,
+    "sr_benchmark_from_trials": 0.7411,
+    "dsr": 0.0072,
     "months": 35,
-    "trials": 20030
+    "trials": 20113
    },
    "deflated_34_models": {
     "sr_monthly": 0.3258,
@@ -700,10 +795,10 @@
     "skew": 0.221,
     "kurtosis": 2.967,
     "psr_above_zero": 0.9725,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.3235,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.3373,
     "months": 35,
-    "trials": 34
+    "trials": 37
    },
    "bootstrap_year": {
     "p_all_four": 0.0003,
@@ -717,7 +812,7 @@
    }
   },
   {
-   "rank": 16,
+   "rank": 18,
    "id": "C_transformer_probe",
    "name": "C. Transformer probe",
    "trades": 51,
@@ -729,10 +824,10 @@
     "skew": 0.416,
     "kurtosis": 4.123,
     "psr_above_zero": 0.8665,
-    "sr_benchmark_from_trials": 0.765,
-    "dsr": 0.0003,
+    "sr_benchmark_from_trials": 0.7411,
+    "dsr": 0.0004,
     "months": 35,
-    "trials": 20030
+    "trials": 20113
    },
    "deflated_34_models": {
     "sr_monthly": 0.1855,
@@ -740,10 +835,10 @@
     "skew": 0.416,
     "kurtosis": 4.123,
     "psr_above_zero": 0.8665,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.0959,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.1027,
     "months": 35,
-    "trials": 34
+    "trials": 37
    },
    "bootstrap_year": {
     "p_all_four": 0.0003,
@@ -757,7 +852,7 @@
    }
   },
   {
-   "rank": 17,
+   "rank": 19,
    "id": "B_field_fusion_gbm",
    "name": "B. Field-Fusion GBM",
    "trades": 25,
@@ -769,10 +864,10 @@
     "skew": 1.489,
     "kurtosis": 7.246,
     "psr_above_zero": 0.8954,
-    "sr_benchmark_from_trials": 0.765,
+    "sr_benchmark_from_trials": 0.7411,
     "dsr": 0.0001,
     "months": 35,
-    "trials": 20030
+    "trials": 20113
    },
    "deflated_34_models": {
     "sr_monthly": 0.1895,
@@ -780,10 +875,10 @@
     "skew": 1.489,
     "kurtosis": 7.246,
     "psr_above_zero": 0.8954,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.0779,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.0844,
     "months": 35,
-    "trials": 34
+    "trials": 37
    },
    "bootstrap_year": {
     "p_all_four": 0.0,
@@ -797,7 +892,7 @@
    }
   },
   {
-   "rank": 18,
+   "rank": 20,
    "id": "R2_peer_oil_spring",
    "name": "F. Peer-and-oil spring",
    "trades": 56,
@@ -809,10 +904,10 @@
     "skew": 0.388,
     "kurtosis": 2.709,
     "psr_above_zero": 0.8038,
-    "sr_benchmark_from_trials": 0.765,
-    "dsr": 0.0001,
+    "sr_benchmark_from_trials": 0.7411,
+    "dsr": 0.0002,
     "months": 35,
-    "trials": 20030
+    "trials": 20113
    },
    "deflated_34_models": {
     "sr_monthly": 0.1432,
@@ -820,10 +915,10 @@
     "skew": 0.388,
     "kurtosis": 2.709,
     "psr_above_zero": 0.8038,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.06,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.0647,
     "months": 35,
-    "trials": 34
+    "trials": 37
    },
    "bootstrap_year": {
     "p_all_four": 0.0003,
@@ -837,7 +932,7 @@
    }
   },
   {
-   "rank": 19,
+   "rank": 21,
    "id": "D_fusion_gate",
    "name": "D. Fusion gate",
    "trades": 19,
@@ -849,10 +944,10 @@
     "skew": 0.446,
     "kurtosis": 4.37,
     "psr_above_zero": 0.7116,
-    "sr_benchmark_from_trials": 0.765,
-    "dsr": 0.0,
+    "sr_benchmark_from_trials": 0.7411,
+    "dsr": 0.0001,
     "months": 35,
-    "trials": 20030
+    "trials": 20113
    },
    "deflated_34_models": {
     "sr_monthly": 0.094,
@@ -860,10 +955,10 @@
     "skew": 0.446,
     "kurtosis": 4.37,
     "psr_above_zero": 0.7116,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.0331,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.0361,
     "months": 35,
-    "trials": 34
+    "trials": 37
    },
    "bootstrap_year": {
     "p_all_four": 0.0,
@@ -877,7 +972,7 @@
    }
   },
   {
-   "rank": 20,
+   "rank": 22,
    "id": "RuleOrModel",
    "name": "Rule OR Model",
    "trades": 3890,
@@ -889,10 +984,10 @@
     "skew": -0.228,
     "kurtosis": 3.574,
     "psr_above_zero": 0.9994,
-    "sr_benchmark_from_trials": 0.765,
-    "dsr": 0.3268,
+    "sr_benchmark_from_trials": 0.7411,
+    "dsr": 0.3698,
     "months": 35,
-    "trials": 20030
+    "trials": 20113
    },
    "deflated_34_models": {
     "sr_monthly": 0.6726,
@@ -900,90 +995,10 @@
     "skew": -0.228,
     "kurtosis": 3.574,
     "psr_above_zero": 0.9994,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.9041,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.9093,
     "months": 35,
-    "trials": 34
-   },
-   "bootstrap_year": {
-    "p_all_four": 0.0,
-    "p_g_wr_s": 0.0,
-    "p_each": {
-     "G": 0.0,
-     "WR": 1.0,
-     "S": 0.0,
-     "GM": 0.0
-    }
-   }
-  },
-  {
-   "rank": 21,
-   "id": "V7.1_pct",
-   "name": "V7.1 percent-scaled",
-   "trades": 1411,
-   "G": 0.0205,
-   "WR": 70.2,
-   "deflated_all_trials": {
-    "sr_monthly": 0.3159,
-    "sr_annual": 1.094,
-    "skew": -0.157,
-    "kurtosis": 2.553,
-    "psr_above_zero": 0.9613,
-    "sr_benchmark_from_trials": 0.765,
-    "dsr": 0.006,
-    "months": 35,
-    "trials": 20030
-   },
-   "deflated_34_models": {
-    "sr_monthly": 0.3159,
-    "sr_annual": 1.094,
-    "skew": -0.157,
-    "kurtosis": 2.553,
-    "psr_above_zero": 0.9613,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.3121,
-    "months": 35,
-    "trials": 34
-   },
-   "bootstrap_year": {
-    "p_all_four": 0.0,
-    "p_g_wr_s": 0.0,
-    "p_each": {
-     "G": 0.0,
-     "WR": 1.0,
-     "S": 0.0,
-     "GM": 0.0
-    }
-   }
-  },
-  {
-   "rank": 22,
-   "id": "V7_wf",
-   "name": "V7",
-   "trades": 1834,
-   "G": 0.0189,
-   "WR": 59.9,
-   "deflated_all_trials": {
-    "sr_monthly": 0.5651,
-    "sr_annual": 1.958,
-    "skew": 0.069,
-    "kurtosis": 2.311,
-    "psr_above_zero": 0.9993,
-    "sr_benchmark_from_trials": 0.765,
-    "dsr": 0.1294,
-    "months": 35,
-    "trials": 20030
-   },
-   "deflated_34_models": {
-    "sr_monthly": 0.5651,
-    "sr_annual": 1.958,
-    "skew": 0.069,
-    "kurtosis": 2.311,
-    "psr_above_zero": 0.9993,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.8192,
-    "months": 35,
-    "trials": 34
+    "trials": 37
    },
    "bootstrap_year": {
     "p_all_four": 0.0,
@@ -998,32 +1013,32 @@
   },
   {
    "rank": 23,
-   "id": "V7.1_wf",
-   "name": "V7.1",
-   "trades": 1597,
-   "G": 0.0204,
-   "WR": 59.4,
+   "id": "V7.1_pct",
+   "name": "V7.1 percent-scaled",
+   "trades": 1411,
+   "G": 0.0205,
+   "WR": 70.2,
    "deflated_all_trials": {
-    "sr_monthly": 0.484,
-    "sr_annual": 1.677,
-    "skew": -0.093,
-    "kurtosis": 2.611,
-    "psr_above_zero": 0.9959,
-    "sr_benchmark_from_trials": 0.765,
-    "dsr": 0.0624,
+    "sr_monthly": 0.3159,
+    "sr_annual": 1.094,
+    "skew": -0.157,
+    "kurtosis": 2.553,
+    "psr_above_zero": 0.9613,
+    "sr_benchmark_from_trials": 0.7411,
+    "dsr": 0.0087,
     "months": 35,
-    "trials": 20030
+    "trials": 20113
    },
    "deflated_34_models": {
-    "sr_monthly": 0.484,
-    "sr_annual": 1.677,
-    "skew": -0.093,
-    "kurtosis": 2.611,
-    "psr_above_zero": 0.9959,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.6697,
+    "sr_monthly": 0.3159,
+    "sr_annual": 1.094,
+    "skew": -0.157,
+    "kurtosis": 2.553,
+    "psr_above_zero": 0.9613,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.325,
     "months": 35,
-    "trials": 34
+    "trials": 37
    },
    "bootstrap_year": {
     "p_all_four": 0.0,
@@ -1038,6 +1053,86 @@
   },
   {
    "rank": 24,
+   "id": "V7_wf",
+   "name": "V7",
+   "trades": 1834,
+   "G": 0.0189,
+   "WR": 59.9,
+   "deflated_all_trials": {
+    "sr_monthly": 0.5651,
+    "sr_annual": 1.958,
+    "skew": 0.069,
+    "kurtosis": 2.311,
+    "psr_above_zero": 0.9993,
+    "sr_benchmark_from_trials": 0.7411,
+    "dsr": 0.1602,
+    "months": 35,
+    "trials": 20113
+   },
+   "deflated_34_models": {
+    "sr_monthly": 0.5651,
+    "sr_annual": 1.958,
+    "skew": 0.069,
+    "kurtosis": 2.311,
+    "psr_above_zero": 0.9993,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.8287,
+    "months": 35,
+    "trials": 37
+   },
+   "bootstrap_year": {
+    "p_all_four": 0.0,
+    "p_g_wr_s": 0.0,
+    "p_each": {
+     "G": 0.0,
+     "WR": 1.0,
+     "S": 0.0,
+     "GM": 0.0
+    }
+   }
+  },
+  {
+   "rank": 25,
+   "id": "V7.1_wf",
+   "name": "V7.1",
+   "trades": 1597,
+   "G": 0.0204,
+   "WR": 59.4,
+   "deflated_all_trials": {
+    "sr_monthly": 0.484,
+    "sr_annual": 1.677,
+    "skew": -0.093,
+    "kurtosis": 2.611,
+    "psr_above_zero": 0.9959,
+    "sr_benchmark_from_trials": 0.7411,
+    "dsr": 0.0801,
+    "months": 35,
+    "trials": 20113
+   },
+   "deflated_34_models": {
+    "sr_monthly": 0.484,
+    "sr_annual": 1.677,
+    "skew": -0.093,
+    "kurtosis": 2.611,
+    "psr_above_zero": 0.9959,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.6825,
+    "months": 35,
+    "trials": 37
+   },
+   "bootstrap_year": {
+    "p_all_four": 0.0,
+    "p_g_wr_s": 0.0,
+    "p_each": {
+     "G": 0.0,
+     "WR": 1.0,
+     "S": 0.0,
+     "GM": 0.0
+    }
+   }
+  },
+  {
+   "rank": 26,
    "id": "A_spring_release",
    "name": "A. Spring-release",
    "trades": 21,
@@ -1049,10 +1144,10 @@
     "skew": -1.458,
     "kurtosis": 8.884,
     "psr_above_zero": 0.2611,
-    "sr_benchmark_from_trials": 0.765,
+    "sr_benchmark_from_trials": 0.7411,
     "dsr": 0.0,
     "months": 35,
-    "trials": 20030
+    "trials": 20113
    },
    "deflated_34_models": {
     "sr_monthly": -0.1025,
@@ -1060,10 +1155,10 @@
     "skew": -1.458,
     "kurtosis": 8.884,
     "psr_above_zero": 0.2611,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.0008,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.0009,
     "months": 35,
-    "trials": 34
+    "trials": 37
    },
    "bootstrap_year": {
     "p_all_four": 0.0,
@@ -1077,7 +1172,7 @@
    }
   },
   {
-   "rank": 25,
+   "rank": 27,
    "id": "V6",
    "name": "V6",
    "trades": 1794,
@@ -1089,10 +1184,10 @@
     "skew": -0.048,
     "kurtosis": 2.692,
     "psr_above_zero": 0.998,
-    "sr_benchmark_from_trials": 0.765,
-    "dsr": 0.0985,
+    "sr_benchmark_from_trials": 0.7411,
+    "dsr": 0.1232,
     "months": 35,
-    "trials": 20030
+    "trials": 20113
    },
    "deflated_34_models": {
     "sr_monthly": 0.5285,
@@ -1100,10 +1195,10 @@
     "skew": -0.048,
     "kurtosis": 2.692,
     "psr_above_zero": 0.998,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.7521,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.7632,
     "months": 35,
-    "trials": 34
+    "trials": 37
    },
    "bootstrap_year": {
     "p_all_four": 0.0,
@@ -1117,7 +1212,7 @@
    }
   },
   {
-   "rank": 26,
+   "rank": 28,
    "id": "V5",
    "name": "V5",
    "trades": 2284,
@@ -1129,10 +1224,10 @@
     "skew": 0.398,
     "kurtosis": 4.398,
     "psr_above_zero": 0.9838,
-    "sr_benchmark_from_trials": 0.765,
-    "dsr": 0.0083,
+    "sr_benchmark_from_trials": 0.7411,
+    "dsr": 0.0121,
     "months": 35,
-    "trials": 20030
+    "trials": 20113
    },
    "deflated_34_models": {
     "sr_monthly": 0.361,
@@ -1140,10 +1235,10 @@
     "skew": 0.398,
     "kurtosis": 4.398,
     "psr_above_zero": 0.9838,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.4002,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.4152,
     "months": 35,
-    "trials": 34
+    "trials": 37
    },
    "bootstrap_year": {
     "p_all_four": 0.0,
@@ -1157,7 +1252,7 @@
    }
   },
   {
-   "rank": 27,
+   "rank": 29,
    "id": "V4",
    "name": "V4",
    "trades": 2188,
@@ -1169,10 +1264,10 @@
     "skew": 0.604,
     "kurtosis": 3.187,
     "psr_above_zero": 0.9911,
-    "sr_benchmark_from_trials": 0.765,
-    "dsr": 0.0068,
+    "sr_benchmark_from_trials": 0.7411,
+    "dsr": 0.0103,
     "months": 35,
-    "trials": 20030
+    "trials": 20113
    },
    "deflated_34_models": {
     "sr_monthly": 0.3747,
@@ -1180,10 +1275,10 @@
     "skew": 0.604,
     "kurtosis": 3.187,
     "psr_above_zero": 0.9911,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.4275,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.4436,
     "months": 35,
-    "trials": 34
+    "trials": 37
    },
    "bootstrap_year": {
     "p_all_four": 0.0,
@@ -1197,7 +1292,7 @@
    }
   },
   {
-   "rank": 28,
+   "rank": 30,
    "id": "V3",
    "name": "V3",
    "trades": 2741,
@@ -1209,10 +1304,10 @@
     "skew": 0.112,
     "kurtosis": 2.96,
     "psr_above_zero": 0.9924,
-    "sr_benchmark_from_trials": 0.765,
-    "dsr": 0.026,
+    "sr_benchmark_from_trials": 0.7411,
+    "dsr": 0.0355,
     "months": 35,
-    "trials": 20030
+    "trials": 20113
    },
    "deflated_34_models": {
     "sr_monthly": 0.4251,
@@ -1220,10 +1315,10 @@
     "skew": 0.112,
     "kurtosis": 2.96,
     "psr_above_zero": 0.9924,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.549,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.5637,
     "months": 35,
-    "trials": 34
+    "trials": 37
    },
    "bootstrap_year": {
     "p_all_four": 0.0,
@@ -1237,7 +1332,7 @@
    }
   },
   {
-   "rank": 29,
+   "rank": 31,
    "id": "V2",
    "name": "V2",
    "trades": 2124,
@@ -1249,10 +1344,10 @@
     "skew": 0.331,
     "kurtosis": 2.033,
     "psr_above_zero": 0.9751,
-    "sr_benchmark_from_trials": 0.765,
-    "dsr": 0.0036,
+    "sr_benchmark_from_trials": 0.7411,
+    "dsr": 0.0055,
     "months": 35,
-    "trials": 20030
+    "trials": 20113
    },
    "deflated_34_models": {
     "sr_monthly": 0.3227,
@@ -1260,10 +1355,10 @@
     "skew": 0.331,
     "kurtosis": 2.033,
     "psr_above_zero": 0.9751,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.3114,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.3255,
     "months": 35,
-    "trials": 34
+    "trials": 37
    },
    "bootstrap_year": {
     "p_all_four": 0.0,
@@ -1277,7 +1372,7 @@
    }
   },
   {
-   "rank": 30,
+   "rank": 32,
    "id": "V1",
    "name": "V1",
    "trades": 1654,
@@ -1289,10 +1384,10 @@
     "skew": 0.367,
     "kurtosis": 2.35,
     "psr_above_zero": 0.9866,
-    "sr_benchmark_from_trials": 0.765,
-    "dsr": 0.007,
+    "sr_benchmark_from_trials": 0.7411,
+    "dsr": 0.0104,
     "months": 35,
-    "trials": 20030
+    "trials": 20113
    },
    "deflated_34_models": {
     "sr_monthly": 0.3624,
@@ -1300,10 +1395,10 @@
     "skew": 0.367,
     "kurtosis": 2.35,
     "psr_above_zero": 0.9866,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.4007,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.4161,
     "months": 35,
-    "trials": 34
+    "trials": 37
    },
    "bootstrap_year": {
     "p_all_four": 0.0,
@@ -1317,7 +1412,7 @@
    }
   },
   {
-   "rank": 31,
+   "rank": 33,
    "id": "Donchian_ls",
    "name": "Donchian swing, long+short",
    "trades": 17,
@@ -1329,10 +1424,10 @@
     "skew": 2.764,
     "kurtosis": 14.783,
     "psr_above_zero": 0.2059,
-    "sr_benchmark_from_trials": 0.765,
+    "sr_benchmark_from_trials": 0.7411,
     "dsr": 0.0,
     "months": 35,
-    "trials": 20030
+    "trials": 20113
    },
    "deflated_34_models": {
     "sr_monthly": -0.1781,
@@ -1340,10 +1435,10 @@
     "skew": 2.764,
     "kurtosis": 14.783,
     "psr_above_zero": 0.2059,
-    "sr_benchmark_from_trials": 0.4036,
-    "dsr": 0.0037,
+    "sr_benchmark_from_trials": 0.3971,
+    "dsr": 0.004,
     "months": 35,
-    "trials": 34
+    "trials": 37
    },
    "bootstrap_year": {
     "p_all_four": 0.0,
@@ -1359,24 +1454,24 @@
  ],
  "family": {
   "pbo_mean": {
-   "pbo": 0.6714,
+   "pbo": 0.7429,
    "combinations": 70,
-   "configurations": 31,
+   "configurations": 33,
    "months": 35,
-   "logit_median": -1.576
+   "logit_median": -1.554
   },
   "pbo_sharpe": {
-   "pbo": 0.4143,
+   "pbo": 0.4286,
    "combinations": 70,
-   "configurations": 31,
+   "configurations": 33,
    "months": 35,
-   "logit_median": 0.788
+   "logit_median": 0.738
   },
   "reality_check": {
    "best": "T. Wavelet-feature campaign",
    "best_mean_monthly": 2.456,
-   "p_value": 0.3452,
-   "configurations": 31
+   "p_value": 0.3485,
+   "configurations": 33
   }
  },
  "gate_f_reference": {
@@ -1390,70 +1485,70 @@
    "rank": 2,
    "p_all_four": 0.3493,
    "p_g_wr_s": 0.5222,
-   "dsr_34": 0.233
+   "dsr_34": 0.2417
+  },
+  {
+   "name": "AB. Volatility-sized target",
+   "rank": 3,
+   "p_all_four": 0.2772,
+   "p_g_wr_s": 0.4955,
+   "dsr_34": 0.2196
   },
   {
    "name": "P. Dip-timed campaign",
-   "rank": 8,
+   "rank": 9,
    "p_all_four": 0.1315,
    "p_g_wr_s": 0.3792,
-   "dsr_34": 0.0046
+   "dsr_34": 0.0051
   },
   {
    "name": "O. One-a-month, two buys",
-   "rank": 7,
+   "rank": 8,
    "p_all_four": 0.1133,
    "p_g_wr_s": 0.4073,
-   "dsr_34": 0.0169
+   "dsr_34": 0.0185
   },
   {
    "name": "T. Wavelet-feature campaign",
-   "rank": 4,
+   "rank": 5,
    "p_all_four": 0.1095,
    "p_g_wr_s": 0.4848,
-   "dsr_34": 0.2794
+   "dsr_34": 0.2893
   },
   {
    "name": "Y. LSTM campaign",
-   "rank": 5,
+   "rank": 6,
    "p_all_four": 0.109,
    "p_g_wr_s": 0.4585,
-   "dsr_34": 0.092
+   "dsr_34": 0.0975
   },
   {
    "name": "N. Two-a-month campaign",
-   "rank": 10,
+   "rank": 11,
    "p_all_four": 0.0843,
    "p_g_wr_s": 0.3105,
-   "dsr_34": 0.0558
+   "dsr_34": 0.0599
   },
   {
    "name": "U. Meta-labelled campaign",
-   "rank": 3,
+   "rank": 4,
    "p_all_four": 0.0777,
    "p_g_wr_s": 0.2545,
-   "dsr_34": 0.2542
+   "dsr_34": 0.264
   },
   {
    "name": "AA. Guarded pyramid",
-   "rank": 6,
+   "rank": 7,
    "p_all_four": 0.0257,
    "p_g_wr_s": 0.11,
-   "dsr_34": 0.1121
+   "dsr_34": 0.1189
   },
   {
    "name": "H. Peer-Fusion, target and stop",
-   "rank": 13,
+   "rank": 15,
    "p_all_four": 0.0192,
    "p_g_wr_s": 0.0398,
-   "dsr_34": 0.0876
-  },
-  {
-   "name": "G. Fusion ensemble",
-   "rank": 14,
-   "p_all_four": 0.0015,
-   "p_g_wr_s": 0.0112,
-   "dsr_34": 0.1247
+   "dsr_34": 0.0941
   }
  ]
 }

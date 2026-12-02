@@ -1399,5 +1399,255 @@
   ],
   "worst_month_total_pct": -9.7,
   "worst_trade": -9.79
+ },
+ "AB25_vol_target_campaign": {
+  "G": 1.29,
+  "GM": [
+   7,
+   6,
+   9
+  ],
+  "G_ci95": [
+   -0.15,
+   2.6
+  ],
+  "S": [
+   7,
+   8,
+   9
+  ],
+  "WR": 90.7,
+  "exits": {
+   "stop": 5,
+   "target": 49
+  },
+  "losing_months": [
+   1,
+   2,
+   0
+  ],
+  "mean_size": 1.0,
+  "n": 54,
+  "p_year": {
+   "p_all_four": 0.2772,
+   "p_each": {
+    "G": 0.552,
+    "GM": 0.2772,
+    "S": 0.6645,
+    "WR": 0.9995
+   },
+   "p_g_wr_s": 0.4955
+  },
+  "per_year": {
+   "2024": {
+    "G": 0.592,
+    "GM": 7,
+    "S": 7,
+    "WR": 87.5,
+    "gm_counts": false,
+    "losing_months": 1,
+    "n": 16,
+    "need": 8,
+    "total_pct": 9.5,
+    "worst_month": -31.6
+   },
+   "2025": {
+    "G": 0.158,
+    "GM": 6,
+    "S": 8,
+    "WR": 85.0,
+    "gm_counts": false,
+    "losing_months": 2,
+    "n": 20,
+    "need": 8,
+    "total_pct": 3.2,
+    "worst_month": -30.0
+   },
+   "2026": {
+    "G": 3.17,
+    "GM": 9,
+    "S": 9,
+    "WR": 100.0,
+    "gm_counts": true,
+    "losing_months": 0,
+    "n": 18,
+    "need": 8,
+    "total_pct": 57.1,
+    "worst_month": 5.27
+   }
+  },
+  "worst_month": [
+   -31.6,
+   -30.0,
+   5.27
+  ],
+  "worst_trade": -16.6
+ },
+ "AC25_capped_daily": {
+  "G": 0.731,
+  "GM": [
+   4,
+   2,
+   4
+  ],
+  "G_ci95": [
+   0.03,
+   1.36
+  ],
+  "S": [
+   4,
+   4,
+   4
+  ],
+  "WR": 63.0,
+  "exits": {
+   "stop": 28,
+   "target": 50,
+   "time": 3
+  },
+  "losing_months": [
+   2,
+   2,
+   3
+  ],
+  "mean_size": 1.0,
+  "n": 81,
+  "p_year": {
+   "p_all_four": 0.0027,
+   "p_each": {
+    "G": 0.3878,
+    "GM": 0.0028,
+    "S": 0.0177,
+    "WR": 0.8562
+   },
+   "p_g_wr_s": 0.0165
+  },
+  "per_year": {
+   "2024": {
+    "G": 1.276,
+    "GM": 4,
+    "S": 4,
+    "WR": 70.0,
+    "gm_counts": false,
+    "losing_months": 2,
+    "n": 30,
+    "need": 8,
+    "total_pct": 38.3,
+    "worst_month": -3.0
+   },
+   "2025": {
+    "G": 0.422,
+    "GM": 2,
+    "S": 4,
+    "WR": 57.7,
+    "gm_counts": false,
+    "losing_months": 2,
+    "n": 26,
+    "need": 8,
+    "total_pct": 11.0,
+    "worst_month": -11.35
+   },
+   "2026": {
+    "G": 0.398,
+    "GM": 4,
+    "S": 4,
+    "WR": 60.0,
+    "gm_counts": false,
+    "losing_months": 3,
+    "n": 25,
+    "need": 8,
+    "total_pct": 10.0,
+    "worst_month": -12.13
+   }
+  },
+  "worst_month": [
+   -3.0,
+   -11.35,
+   -12.13
+  ],
+  "worst_trade": -6.72
+ },
+ "AD25_vol_sized": {
+  "G": 1.181,
+  "GM": [
+   7,
+   8,
+   9
+  ],
+  "G_ci95": [
+   -0.33,
+   2.5
+  ],
+  "S": [
+   7,
+   8,
+   9
+  ],
+  "WR": 90.7,
+  "exits": {
+   "stop": 5,
+   "target": 49
+  },
+  "losing_months": [
+   1,
+   2,
+   0
+  ],
+  "mean_size": 0.98,
+  "n": 54,
+  "p_year": {
+   "p_all_four": 0.4025,
+   "p_each": {
+    "G": 0.5048,
+    "GM": 0.4025,
+    "S": 0.6645,
+    "WR": 0.9995
+   },
+   "p_g_wr_s": 0.4482
+  },
+  "per_year": {
+   "2024": {
+    "G": 0.215,
+    "GM": 7,
+    "S": 7,
+    "WR": 87.5,
+    "gm_counts": false,
+    "losing_months": 1,
+    "n": 16,
+    "need": 8,
+    "total_pct": 3.4,
+    "worst_month": -35.99
+   },
+   "2025": {
+    "G": 0.364,
+    "GM": 8,
+    "S": 8,
+    "WR": 85.0,
+    "gm_counts": false,
+    "losing_months": 2,
+    "n": 20,
+    "need": 8,
+    "total_pct": 7.3,
+    "worst_month": -29.17
+   },
+   "2026": {
+    "G": 2.949,
+    "GM": 9,
+    "S": 9,
+    "WR": 100.0,
+    "gm_counts": true,
+    "losing_months": 0,
+    "n": 18,
+    "need": 8,
+    "total_pct": 53.1,
+    "worst_month": 5.56
+   }
+  },
+  "worst_month": [
+   -35.99,
+   -29.17,
+   5.56
+  ],
+  "worst_trade": -18.91
  }
 }
