@@ -1078,3 +1078,14 @@ nothing was run on 2024-2026.*
 - **Filters that failed on the training years failed the same way on new data.**
   The oil-volatility and downside-swing filters again removed good months and
   kept the -30% months (+0.53% and +0.76% a trade).
+
+## 26. Models AH-AK addition (2026-12-02)
+
+- **A forecast built for buying does not tell you when to sell short.** The bottom
+  ranks of model R's forecast lost money as shorts (-0.2 to -0.9% a trade).
+- **The floor can be engineered with a monthly loss budget.** One trade at a time,
+  each stop = 10% + the month's closed profit: every month within -10% in 20 of 24
+  settings, 95.6% winners at best.
+- **More trades on one stock means weaker trades.** Looser entries, shorter holds
+  and a price grid raised trades to 2-5 a month but cut profit per trade to about
+  0-1% and raised losing months.
