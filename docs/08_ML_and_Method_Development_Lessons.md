@@ -843,3 +843,8 @@ nothing was run on 2024-2026.*
   only 74 valid days in 2021 because of gaps in the oil fund's series; the
   Kalman version, which skips gaps, used the full year.
 
+- **(Stage 15, after runs 23 and 24) A training near-miss shrinks on unseen
+  years.** The best of 1,640 training settings (wavelets: +2.79%, 92.9%, S
+  8/10/8) gave +1.48%, 82.8%, S 5/10/7 on 2024-2026; meta-labelling went from
+  +2.18% to +1.56%. Expect roughly half the per-trade edge to survive a pick
+  made from many settings, and judge a candidate by its margin, not its peak.

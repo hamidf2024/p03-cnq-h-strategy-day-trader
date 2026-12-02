@@ -6,8 +6,8 @@ conformal prediction, quantile forecasts, meta-labelling, hidden Markov regime m
 jump models, wavelet analysis, transfer entropy, Kalman filters for a changing oil beta, model-predictive
 control for exits).
 
-**Result: no method passed the gate, so nothing was frozen and no method was run on 2024-2026. The count of
-runs on the test years stays at 22.** 1,640 method settings were scored on the training years, against 40
+**Result: no method passed the gate.** At the owner's request the two closest were afterwards run once on
+2024-2026 anyway (runs 23 and 24, Section 6): both reached G1 and WR3, not S1 or goal 4. 1,640 method settings were scored on the training years, against 40
 for the reference forecast. None reached level 1 on all four goals. Several reached level 1 on profit, win
 rate and steady months. In every case the barrier was goal 4: losing months are too deep, because when both
 buys of a monthly campaign hit the 15% stop in the same month, that month loses about 30%.
@@ -97,11 +97,53 @@ Total: 1,640 method settings plus 40 for the reference; 0 pass gate A, 0 reach l
   owner wants a model that can reach it, the goal or the risk rule would have to change. That is the
   owner's decision.
 
+## 6. The two closest, run once on 2024-2026 anyway (owner's request, 2026-12-02)
+
+The owner asked for the top two of Stage 15 to be run once on the test years "like model O earlier",
+recorded as runs made without passing the gate. The two are the methods closest to the goals on the
+training years, both at the same setting (monthly campaign, first day the score's trailing rank is >= 0.5,
+buys at the close and 10:00 the next session, +4% target, 15% stop, 60 sessions):
+
+- **T, wavelet-feature campaign** (`T15_wavelet_campaign`): the Stage 14 forecast with the wavelet features.
+- **U, meta-labelled campaign** (`U15_meta_label_campaign`): model R's forecast, a signal taken only if the
+  meta-label model's chance of reaching the target is at least the training hit rate (0.823) + 0.10.
+
+Procedure (`src/stage15_blind.py`): `freeze` on training data only (copies cut at 2023-12-29) rebuilt the
+out-of-fold scores and checked they reproduce the training-year results exactly (T: 56 trades, +2.791%,
+92.9%; U: 58 trades, +2.181%, 89.7%), then fitted the final models on all of 2020-2023 and wrote
+`stage15_frozen_T15.pkl` (sha256 99ec167ffea692b2...) and `stage15_frozen_U15.pkl` (1a4f9ae0b2d33453...),
+manifest `stage15_frozen_manifest.json`. `dry` rehearsed on Jan-Sep 2023. `blind` ran each once on
+2024-01-02 to 2026-11-18 entries (data to 2026-11-20); a second `blind` call is refused; `verify`
+reproduced both results identically. Logged in `stage13_BLIND_RUN_LOG.json` as looks 13 and 14 of that log,
+project test runs 23 and 24, `gate_passed: false`.
+
+| | T. Wavelet-feature campaign | U. Meta-labelled campaign |
+|---|---|---|
+| Trades (signals) | 58 (29) | 48 (24) |
+| G, average gross % per trade | **+1.48%** (95% range -0.2 to +2.9) | **+1.56%** (-0.2 to +3.1) |
+| WR | **82.8%** | **81.2%** |
+| S months 2024 / 2025 / 2026 | 5 / 10 / 7 | 5 / 8 / 6 |
+| GM months (5% or more) | 4 / 10 / 7 | 4 / 8 / 5 |
+| Losing months | 3 / 1 / 3 | 2 / 0 / 3 |
+| Worst month | -31.6% / -11.0% / -11.0% | -18.3% / +8.0% (none losing) / -25.4% |
+| By year, G | -0.81% / +3.14% / +1.49% | +0.56% / +4.00% / +0.17% |
+| Exits | 48 target, 6 stop, 4 time | 39 target, 5 stop, 4 time |
+| Excess over "enter every day, same exit" | +1.49% | +1.62% |
+| Forecast rank IC, 20 sessions | 0.238 | 0.264 |
+| Levels | G1, WR3 | G1, WR3 |
+
+Reading: both reached level 1 on profit and level 3 on win rate but not steady months (2024: 5 of 12, need
+8), and not goal 4. Both are well below their training results; 2024, when CNQ slid with the oil sector,
+was the weak year again. U's 2025 is the only year of any of the 30 models that meets goal 4 (8 months of
++5%, no losing month). On the scoreboard (re-scored with the fifth trade list
+`data/raw/stage15_blind_trades_LOCAL_ONLY.csv`, local only): M, **U**, **T**, O, P. Price-free trade list:
+`results/experiments/stage15_blind_trades.csv`.
+
 ## Code and results
 
 `src/stage15_lib.py` (bench and gate), `src/stage15_conformal.py`, `src/stage15_quantile.py`,
 `src/stage15_metalabel.py`, `src/stage15_hmm.py`, `src/stage15_others.py` (hawkes, wavelet, te, kalman, mpc),
-`src/stage15_download_pretrained.py`. Results: `results/experiments/stage15_reference.json`,
+`src/stage15_download_pretrained.py`, `src/stage15_blind.py`. Results: `results/experiments/stage15_reference.json`,
 `stage15_conformal.json`, `stage15_quantile.json`, `stage15_metalabel.json`, `stage15_hmm.json`,
 `stage15_hawkes.json`, `stage15_wavelet.json`, `stage15_transfer_entropy.json`, `stage15_kalman_oil_beta.json`,
 `stage15_mpc.json` (statistics only, no prices). Run: `S13_CUTOFF=2023-12-29 python3 src/stage15_<method>.py`
