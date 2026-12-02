@@ -8,3 +8,6 @@ results/experiments/*_cache.pkl
 *_LOCAL_ONLY*
 __pycache__/
 *.pyc
+
+# Stage 15: pre-trained model weights (local only)
+models/

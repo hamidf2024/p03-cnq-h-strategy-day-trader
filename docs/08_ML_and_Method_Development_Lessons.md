@@ -805,3 +805,41 @@ of test runs. Lessons are filed above, each marked "(Stage 13)":*
 - Section 3, added after model O's run and model Q: shift the entry by a few
   hours before believing a result; record a run made without passing the
   gate; trend direction does not rescue a monthly campaign.
+
+## 12. Stage 15 additions (research-list methods, 2026-12-02)
+
+*Stage 15 (`14_Stage15_Research_List_Methods.md`) tested nine methods from the
+research list on one shared bench and gate, training years only. None passed;
+nothing was run on 2024-2026.*
+
+- **Build the bench before the methods.** One file fixed the trade families,
+  the goals and the gate before any method was computed. Every method was then
+  judged by the same 40 settings and the same reference, so "better" meant the
+  same thing each time and nothing could be tuned to look good.
+- **Check that the reference reproduces.** The rebuilt Stage 14 forecast gave
+  exactly the Stage 14 scores (0.114 -> 0.166). Without that check a "gain"
+  could be a change in the plumbing.
+- **Calibration guarantees assume a stable world.** Conformal bounds meant to
+  hold 70% of the time held 22-66%; quantile forecasts were worse than the
+  unconditional quantile in most years. On a stock whose years differ this
+  much, test a method's promise out of fold before using it.
+- **Forecast score and campaign results can disagree.** The Kalman signal had
+  rank IC 0.40 (the best of the project) and weak campaigns; wavelets lowered
+  the forecast score and gave the best campaigns. Judge a method by the goal
+  it is meant to serve, and distrust the best of many noisy settings.
+- **Read the failure mode, not just the score.** Every near-miss failed goal 4
+  the same way: 0-2 losing months a year, but each about -30% (two buys
+  stopped at 15%). Count losing months and measure their size separately.
+- **A hard loss cap is a strategy, not a free fix.** A -2% monthly floor kept
+  months near -3% but closed half the trades on ordinary dips and removed the
+  profit. Price a constraint on the training years before adopting it.
+- **Use filtered, not smoothed, regime probabilities.** hmmlearn's
+  predict_proba uses later days; a regime filter must use the forward
+  algorithm only.
+- **Look for clustering before modelling it.** Daily jumps in CNQ barely
+  cluster (Hawkes self-excitation 0 to 0.14), so a jump filter had nothing to
+  act on. Fit the simple version first.
+- **Missing values can hide or fake a signal.** The Stage 13 oil residual had
+  only 74 valid days in 2021 because of gaps in the oil fund's series; the
+  Kalman version, which skips gaps, used the full year.
+

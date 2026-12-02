@@ -231,6 +231,17 @@ level 1 on all four goals and none keeps goal 4 for two years. The settings
 that keep losing months small trade too little for eight months of +5%.
 `docs/13`, Section 7.
 
+**Stage 15, the research-list methods (2026-12-02).** Conformal prediction,
+quantile forecasts, meta-labelling, hidden Markov regimes, Hawkes jumps,
+wavelets, transfer entropy, a Kalman oil beta and model-predictive exits were
+each scored on the training years on one shared bench with one gate (1,640
+settings). None passed, so none was run on 2024-2026 (still 22 runs). Several
+reached level 1 on G, WR and S (best: wavelet features, +2.79% per trade, 92.9%
+winners, S 8/10/8, GM 8/10/8, losing months 1/1/0), but in each case a losing
+month of about -30% (both buys stopped at 15%) broke goal 4. The pre-trained
+models (TimesFM, Chronos, Moirai, Lag-Llama, TabPFN) wait for the owner to
+download their weights. `docs/14`.
+
 **The fourth goal, GM, with the losing-month rule.** No model reaches GM1.
 Model O has the most months of 5% or more (8 / 10 / 8 of 11) but 3, 2 and 3
 negative months, the worst about -30%, so none of its years counts. Only M

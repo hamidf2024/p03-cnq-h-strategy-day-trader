@@ -1,0 +1,5025 @@
+{
+ "method": "model-predictive exits",
+ "cutoff": "2023-12-29",
+ "diagnostics": {
+  "slope of next-5-session return on the forecast, fitted on earlier years": {
+   "2021": 0.0,
+   "2022": -0.258,
+   "2023": -0.276
+  },
+  "note": "gate A is checked first; B-E are only needed for a setting that clears A"
+ },
+ "top_by_G": [
+  [
+   0.322,
+   "MPC lam0.0",
+   "{\"T\": 3.0, \"buys\": \"close+next1000\", \"fam\": \"F1\", \"hold\": 60, \"q\": 0.5, \"stop\": 15.0}"
+  ],
+  [
+   0.046,
+   "MPC lam1.0",
+   "{\"T\": 3.0, \"buys\": \"close+next1000\", \"fam\": \"F1\", \"hold\": 60, \"q\": 0.5, \"stop\": 15.0}"
+  ],
+  [
+   0.046,
+   "MPC lam0.5",
+   "{\"T\": 3.0, \"buys\": \"close+next1000\", \"fam\": \"F1\", \"hold\": 60, \"q\": 0.5, \"stop\": 15.0}"
+  ],
+  [
+   0.016,
+   "MPC lam1.0",
+   "{\"T\": 4.0, \"buys\": \"close+next1000\", \"fam\": \"F1\", \"hold\": 60, \"q\": 0.5, \"stop\": 15.0}"
+  ],
+  [
+   -0.0,
+   "MPC lam0.5",
+   "{\"K\": 5, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.7, \"stop\": 2.0}"
+  ]
+ ],
+ "shallow_months": [],
+ "settings": {
+  "MPC lam0.0": {
+   "{\"T\": 3.0, \"buys\": \"next1000+next1300\", \"fam\": \"F1\", \"hold\": 60, \"q\": 0.5, \"stop\": 15.0}": {
+    "n": 60,
+    "G": -0.137,
+    "WR": 45.0,
+    "S": [
+     3,
+     5,
+     4
+    ],
+    "GM5": [
+     3,
+     5,
+     4
+    ],
+    "losing_months": [
+     6,
+     6,
+     6
+    ],
+    "worst_month": [
+     -5.23,
+     -7.6,
+     -8.44
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "month_floor": 33,
+     "target": 27
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"T\": 3.0, \"buys\": \"close+next1000\", \"fam\": \"F1\", \"hold\": 60, \"q\": 0.5, \"stop\": 15.0}": {
+    "n": 60,
+    "G": 0.322,
+    "WR": 50.0,
+    "S": [
+     4,
+     6,
+     5
+    ],
+    "GM5": [
+     4,
+     6,
+     5
+    ],
+    "losing_months": [
+     5,
+     5,
+     5
+    ],
+    "worst_month": [
+     -5.72,
+     -7.55,
+     -8.92
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "month_floor": 30,
+     "target": 30
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"T\": 4.0, \"buys\": \"next1000+next1300\", \"fam\": \"F1\", \"hold\": 60, \"q\": 0.5, \"stop\": 15.0}": {
+    "n": 60,
+    "G": -0.319,
+    "WR": 36.7,
+    "S": [
+     2,
+     4,
+     3
+    ],
+    "GM5": [
+     2,
+     4,
+     3
+    ],
+    "losing_months": [
+     7,
+     7,
+     7
+    ],
+    "worst_month": [
+     -5.23,
+     -7.6,
+     -8.44
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "month_floor": 38,
+     "target": 22
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"T\": 4.0, \"buys\": \"close+next1000\", \"fam\": \"F1\", \"hold\": 60, \"q\": 0.5, \"stop\": 15.0}": {
+    "n": 60,
+    "G": -0.206,
+    "WR": 36.7,
+    "S": [
+     4,
+     4,
+     2
+    ],
+    "GM5": [
+     4,
+     4,
+     2
+    ],
+    "losing_months": [
+     5,
+     7,
+     8
+    ],
+    "worst_month": [
+     -5.72,
+     -7.55,
+     -8.92
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "month_floor": 38,
+     "target": 22
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"T\": 3.0, \"buys\": \"next1000+next1300\", \"fam\": \"F1\", \"hold\": 60, \"q\": 0.7, \"stop\": 15.0}": {
+    "n": 50,
+    "G": -0.617,
+    "WR": 38.0,
+    "S": [
+     3,
+     1,
+     4
+    ],
+    "GM5": [
+     3,
+     1,
+     4
+    ],
+    "losing_months": [
+     4,
+     7,
+     6
+    ],
+    "worst_month": [
+     -5.23,
+     -11.15,
+     -8.44
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "month_floor": 31,
+     "target": 19
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"T\": 3.0, \"buys\": \"close+next1000\", \"fam\": \"F1\", \"hold\": 60, \"q\": 0.7, \"stop\": 15.0}": {
+    "n": 50,
+    "G": -0.239,
+    "WR": 46.0,
+    "S": [
+     5,
+     2,
+     4
+    ],
+    "GM5": [
+     5,
+     2,
+     4
+    ],
+    "losing_months": [
+     2,
+     6,
+     6
+    ],
+    "worst_month": [
+     -5.51,
+     -12.79,
+     -8.92
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "month_floor": 28,
+     "target": 22
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"T\": 4.0, \"buys\": \"next1000+next1300\", \"fam\": \"F1\", \"hold\": 60, \"q\": 0.7, \"stop\": 15.0}": {
+    "n": 50,
+    "G": -0.525,
+    "WR": 32.0,
+    "S": [
+     3,
+     1,
+     3
+    ],
+    "GM5": [
+     3,
+     1,
+     3
+    ],
+    "losing_months": [
+     4,
+     7,
+     7
+    ],
+    "worst_month": [
+     -5.23,
+     -11.15,
+     -8.44
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "month_floor": 34,
+     "target": 16
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"T\": 4.0, \"buys\": \"close+next1000\", \"fam\": \"F1\", \"hold\": 60, \"q\": 0.7, \"stop\": 15.0}": {
+    "n": 50,
+    "G": -0.463,
+    "WR": 38.0,
+    "S": [
+     5,
+     1,
+     2
+    ],
+    "GM5": [
+     5,
+     1,
+     2
+    ],
+    "losing_months": [
+     2,
+     7,
+     8
+    ],
+    "worst_month": [
+     -5.51,
+     -12.79,
+     -8.92
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "month_floor": 32,
+     "target": 18
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.5, \"stop\": 2.0}": {
+    "n": 142,
+    "G": -0.132,
+    "WR": 41.5,
+    "S": [
+     2,
+     0,
+     1
+    ],
+    "GM5": [
+     3,
+     1,
+     2
+    ],
+    "losing_months": [
+     6,
+     9,
+     7
+    ],
+    "worst_month": [
+     -4.51,
+     -4.89,
+     -5.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "stop": 61,
+     "target": 59,
+     "month_floor": 22
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.5, \"stop\": 2.0}": {
+    "n": 143,
+    "G": -0.143,
+    "WR": 41.3,
+    "S": [
+     2,
+     0,
+     1
+    ],
+    "GM5": [
+     3,
+     1,
+     2
+    ],
+    "losing_months": [
+     6,
+     9,
+     7
+    ],
+    "worst_month": [
+     -4.51,
+     -4.89,
+     -5.72
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "stop": 61,
+     "target": 59,
+     "month_floor": 23
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.5, \"stop\": 2.0}": {
+    "n": 142,
+    "G": -0.132,
+    "WR": 41.5,
+    "S": [
+     2,
+     0,
+     1
+    ],
+    "GM5": [
+     3,
+     1,
+     2
+    ],
+    "losing_months": [
+     6,
+     9,
+     7
+    ],
+    "worst_month": [
+     -4.51,
+     -4.89,
+     -5.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "stop": 61,
+     "target": 59,
+     "month_floor": 22
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.5, \"stop\": 2.0}": {
+    "n": 143,
+    "G": -0.143,
+    "WR": 41.3,
+    "S": [
+     2,
+     0,
+     1
+    ],
+    "GM5": [
+     3,
+     1,
+     2
+    ],
+    "losing_months": [
+     6,
+     9,
+     7
+    ],
+    "worst_month": [
+     -4.51,
+     -4.89,
+     -5.72
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "stop": 61,
+     "target": 59,
+     "month_floor": 23
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.5, \"stop\": 3.0}": {
+    "n": 144,
+    "G": -0.198,
+    "WR": 48.6,
+    "S": [
+     2,
+     0,
+     1
+    ],
+    "GM5": [
+     4,
+     1,
+     2
+    ],
+    "losing_months": [
+     5,
+     9,
+     7
+    ],
+    "worst_month": [
+     -5.81,
+     -6.84,
+     -6.06
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 70,
+     "stop": 50,
+     "month_floor": 24
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.5, \"stop\": 3.0}": {
+    "n": 147,
+    "G": -0.342,
+    "WR": 44.9,
+    "S": [
+     2,
+     0,
+     1
+    ],
+    "GM5": [
+     4,
+     1,
+     1
+    ],
+    "losing_months": [
+     5,
+     9,
+     8
+    ],
+    "worst_month": [
+     -11.46,
+     -6.84,
+     -7.78
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 66,
+     "stop": 54,
+     "month_floor": 27
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.5, \"stop\": 3.0}": {
+    "n": 144,
+    "G": -0.198,
+    "WR": 48.6,
+    "S": [
+     2,
+     0,
+     1
+    ],
+    "GM5": [
+     4,
+     1,
+     2
+    ],
+    "losing_months": [
+     5,
+     9,
+     7
+    ],
+    "worst_month": [
+     -5.81,
+     -6.84,
+     -6.06
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 70,
+     "stop": 50,
+     "month_floor": 24
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.5, \"stop\": 3.0}": {
+    "n": 147,
+    "G": -0.342,
+    "WR": 44.9,
+    "S": [
+     2,
+     0,
+     1
+    ],
+    "GM5": [
+     4,
+     1,
+     1
+    ],
+    "losing_months": [
+     5,
+     9,
+     8
+    ],
+    "worst_month": [
+     -11.46,
+     -6.84,
+     -7.78
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 66,
+     "stop": 54,
+     "month_floor": 27
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.5, \"stop\": 2.0}": {
+    "n": 126,
+    "G": -0.036,
+    "WR": 34.1,
+    "S": [
+     3,
+     0,
+     1
+    ],
+    "GM5": [
+     3,
+     1,
+     1
+    ],
+    "losing_months": [
+     6,
+     9,
+     8
+    ],
+    "worst_month": [
+     -4.35,
+     -4.02,
+     -4.92
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "stop": 56,
+     "target": 43,
+     "month_floor": 27
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.5, \"stop\": 2.0}": {
+    "n": 127,
+    "G": -0.051,
+    "WR": 33.9,
+    "S": [
+     3,
+     0,
+     1
+    ],
+    "GM5": [
+     3,
+     1,
+     1
+    ],
+    "losing_months": [
+     6,
+     9,
+     8
+    ],
+    "worst_month": [
+     -4.35,
+     -4.02,
+     -4.92
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "stop": 57,
+     "target": 43,
+     "month_floor": 27
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.5, \"stop\": 2.0}": {
+    "n": 126,
+    "G": -0.036,
+    "WR": 34.1,
+    "S": [
+     3,
+     0,
+     1
+    ],
+    "GM5": [
+     3,
+     1,
+     1
+    ],
+    "losing_months": [
+     6,
+     9,
+     8
+    ],
+    "worst_month": [
+     -4.35,
+     -4.02,
+     -4.92
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "stop": 56,
+     "target": 43,
+     "month_floor": 27
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.5, \"stop\": 2.0}": {
+    "n": 127,
+    "G": -0.051,
+    "WR": 33.9,
+    "S": [
+     3,
+     0,
+     1
+    ],
+    "GM5": [
+     3,
+     1,
+     1
+    ],
+    "losing_months": [
+     6,
+     9,
+     8
+    ],
+    "worst_month": [
+     -4.35,
+     -4.02,
+     -4.92
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "stop": 57,
+     "target": 43,
+     "month_floor": 27
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.5, \"stop\": 3.0}": {
+    "n": 127,
+    "G": -0.107,
+    "WR": 39.4,
+    "S": [
+     3,
+     2,
+     1
+    ],
+    "GM5": [
+     3,
+     2,
+     1
+    ],
+    "losing_months": [
+     6,
+     7,
+     8
+    ],
+    "worst_month": [
+     -10.25,
+     -6.0,
+     -6.0
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 50,
+     "stop": 44,
+     "month_floor": 32,
+     "time": 1
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.5, \"stop\": 3.0}": {
+    "n": 127,
+    "G": -0.167,
+    "WR": 38.6,
+    "S": [
+     3,
+     2,
+     1
+    ],
+    "GM5": [
+     3,
+     2,
+     1
+    ],
+    "losing_months": [
+     6,
+     7,
+     8
+    ],
+    "worst_month": [
+     -10.25,
+     -6.0,
+     -6.68
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 49,
+     "stop": 44,
+     "month_floor": 34
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.5, \"stop\": 3.0}": {
+    "n": 127,
+    "G": -0.116,
+    "WR": 39.4,
+    "S": [
+     3,
+     2,
+     1
+    ],
+    "GM5": [
+     3,
+     2,
+     1
+    ],
+    "losing_months": [
+     6,
+     7,
+     8
+    ],
+    "worst_month": [
+     -10.25,
+     -6.0,
+     -6.0
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 50,
+     "stop": 45,
+     "month_floor": 32
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.5, \"stop\": 3.0}": {
+    "n": 127,
+    "G": -0.167,
+    "WR": 38.6,
+    "S": [
+     3,
+     2,
+     1
+    ],
+    "GM5": [
+     3,
+     2,
+     1
+    ],
+    "losing_months": [
+     6,
+     7,
+     8
+    ],
+    "worst_month": [
+     -10.25,
+     -6.0,
+     -6.68
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 49,
+     "stop": 44,
+     "month_floor": 34
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.7, \"stop\": 2.0}": {
+    "n": 84,
+    "G": -0.085,
+    "WR": 41.7,
+    "S": [
+     2,
+     1,
+     4
+    ],
+    "GM5": [
+     0,
+     0,
+     3
+    ],
+    "losing_months": [
+     4,
+     6,
+     6
+    ],
+    "worst_month": [
+     -4.51,
+     -4.0,
+     -5.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 35,
+     "stop": 34,
+     "month_floor": 15
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.7, \"stop\": 2.0}": {
+    "n": 84,
+    "G": -0.085,
+    "WR": 41.7,
+    "S": [
+     2,
+     1,
+     4
+    ],
+    "GM5": [
+     0,
+     0,
+     3
+    ],
+    "losing_months": [
+     4,
+     6,
+     6
+    ],
+    "worst_month": [
+     -4.51,
+     -4.0,
+     -5.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 35,
+     "stop": 34,
+     "month_floor": 15
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.7, \"stop\": 2.0}": {
+    "n": 84,
+    "G": -0.085,
+    "WR": 41.7,
+    "S": [
+     2,
+     1,
+     4
+    ],
+    "GM5": [
+     0,
+     0,
+     3
+    ],
+    "losing_months": [
+     4,
+     6,
+     6
+    ],
+    "worst_month": [
+     -4.51,
+     -4.0,
+     -5.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 35,
+     "stop": 34,
+     "month_floor": 15
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.7, \"stop\": 2.0}": {
+    "n": 84,
+    "G": -0.085,
+    "WR": 41.7,
+    "S": [
+     2,
+     1,
+     4
+    ],
+    "GM5": [
+     0,
+     0,
+     3
+    ],
+    "losing_months": [
+     4,
+     6,
+     6
+    ],
+    "worst_month": [
+     -4.51,
+     -4.0,
+     -5.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 35,
+     "stop": 34,
+     "month_floor": 15
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.7, \"stop\": 3.0}": {
+    "n": 83,
+    "G": -0.378,
+    "WR": 43.4,
+    "S": [
+     2,
+     2,
+     3
+    ],
+    "GM5": [
+     0,
+     1,
+     3
+    ],
+    "losing_months": [
+     4,
+     6,
+     6
+    ],
+    "worst_month": [
+     -5.46,
+     -6.0,
+     -6.0
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 36,
+     "stop": 30,
+     "month_floor": 17
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.7, \"stop\": 3.0}": {
+    "n": 85,
+    "G": -0.44,
+    "WR": 42.4,
+    "S": [
+     2,
+     2,
+     3
+    ],
+    "GM5": [
+     0,
+     1,
+     3
+    ],
+    "losing_months": [
+     4,
+     6,
+     6
+    ],
+    "worst_month": [
+     -11.46,
+     -6.0,
+     -6.0
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 36,
+     "stop": 32,
+     "month_floor": 17
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.7, \"stop\": 3.0}": {
+    "n": 83,
+    "G": -0.378,
+    "WR": 43.4,
+    "S": [
+     2,
+     2,
+     3
+    ],
+    "GM5": [
+     0,
+     1,
+     3
+    ],
+    "losing_months": [
+     4,
+     6,
+     6
+    ],
+    "worst_month": [
+     -5.46,
+     -6.0,
+     -6.0
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 36,
+     "stop": 30,
+     "month_floor": 17
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.7, \"stop\": 3.0}": {
+    "n": 85,
+    "G": -0.44,
+    "WR": 42.4,
+    "S": [
+     2,
+     2,
+     3
+    ],
+    "GM5": [
+     0,
+     1,
+     3
+    ],
+    "losing_months": [
+     4,
+     6,
+     6
+    ],
+    "worst_month": [
+     -11.46,
+     -6.0,
+     -6.0
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 36,
+     "stop": 32,
+     "month_floor": 17
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.7, \"stop\": 2.0}": {
+    "n": 82,
+    "G": -0.161,
+    "WR": 30.5,
+    "S": [
+     3,
+     0,
+     2
+    ],
+    "GM5": [
+     1,
+     0,
+     2
+    ],
+    "losing_months": [
+     4,
+     8,
+     7
+    ],
+    "worst_month": [
+     -4.35,
+     -4.0,
+     -4.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "stop": 36,
+     "target": 25,
+     "month_floor": 21
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.7, \"stop\": 2.0}": {
+    "n": 82,
+    "G": -0.161,
+    "WR": 30.5,
+    "S": [
+     3,
+     0,
+     2
+    ],
+    "GM5": [
+     1,
+     0,
+     2
+    ],
+    "losing_months": [
+     4,
+     8,
+     7
+    ],
+    "worst_month": [
+     -4.35,
+     -4.0,
+     -4.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "stop": 36,
+     "target": 25,
+     "month_floor": 21
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.7, \"stop\": 2.0}": {
+    "n": 82,
+    "G": -0.161,
+    "WR": 30.5,
+    "S": [
+     3,
+     0,
+     2
+    ],
+    "GM5": [
+     1,
+     0,
+     2
+    ],
+    "losing_months": [
+     4,
+     8,
+     7
+    ],
+    "worst_month": [
+     -4.35,
+     -4.0,
+     -4.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "stop": 36,
+     "target": 25,
+     "month_floor": 21
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.7, \"stop\": 2.0}": {
+    "n": 82,
+    "G": -0.161,
+    "WR": 30.5,
+    "S": [
+     3,
+     0,
+     2
+    ],
+    "GM5": [
+     1,
+     0,
+     2
+    ],
+    "losing_months": [
+     4,
+     8,
+     7
+    ],
+    "worst_month": [
+     -4.35,
+     -4.0,
+     -4.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "stop": 36,
+     "target": 25,
+     "month_floor": 21
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.7, \"stop\": 3.0}": {
+    "n": 81,
+    "G": -0.362,
+    "WR": 34.6,
+    "S": [
+     3,
+     1,
+     2
+    ],
+    "GM5": [
+     1,
+     1,
+     2
+    ],
+    "losing_months": [
+     4,
+     7,
+     7
+    ],
+    "worst_month": [
+     -10.25,
+     -6.0,
+     -6.0
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "stop": 31,
+     "target": 28,
+     "month_floor": 22
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.7, \"stop\": 3.0}": {
+    "n": 82,
+    "G": -0.416,
+    "WR": 34.1,
+    "S": [
+     3,
+     1,
+     2
+    ],
+    "GM5": [
+     1,
+     1,
+     2
+    ],
+    "losing_months": [
+     4,
+     7,
+     7
+    ],
+    "worst_month": [
+     -10.25,
+     -6.0,
+     -6.0
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "stop": 33,
+     "target": 28,
+     "month_floor": 21
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.7, \"stop\": 3.0}": {
+    "n": 81,
+    "G": -0.362,
+    "WR": 34.6,
+    "S": [
+     3,
+     1,
+     2
+    ],
+    "GM5": [
+     1,
+     1,
+     2
+    ],
+    "losing_months": [
+     4,
+     7,
+     7
+    ],
+    "worst_month": [
+     -10.25,
+     -6.0,
+     -6.0
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "stop": 31,
+     "target": 28,
+     "month_floor": 22
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.7, \"stop\": 3.0}": {
+    "n": 82,
+    "G": -0.416,
+    "WR": 34.1,
+    "S": [
+     3,
+     1,
+     2
+    ],
+    "GM5": [
+     1,
+     1,
+     2
+    ],
+    "losing_months": [
+     4,
+     7,
+     7
+    ],
+    "worst_month": [
+     -10.25,
+     -6.0,
+     -6.0
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "stop": 33,
+     "target": 28,
+     "month_floor": 21
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   }
+  },
+  "MPC lam0.5": {
+   "{\"T\": 3.0, \"buys\": \"next1000+next1300\", \"fam\": \"F1\", \"hold\": 60, \"q\": 0.5, \"stop\": 15.0}": {
+    "n": 60,
+    "G": -0.184,
+    "WR": 50.0,
+    "S": [
+     4,
+     4,
+     1
+    ],
+    "GM5": [
+     1,
+     3,
+     0
+    ],
+    "losing_months": [
+     5,
+     5,
+     6
+    ],
+    "worst_month": [
+     -4.98,
+     -7.6,
+     -8.44
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 28,
+     "month_floor": 19,
+     "target": 13
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"T\": 3.0, \"buys\": \"close+next1000\", \"fam\": \"F1\", \"hold\": 60, \"q\": 0.5, \"stop\": 15.0}": {
+    "n": 60,
+    "G": 0.046,
+    "WR": 53.3,
+    "S": [
+     4,
+     3,
+     2
+    ],
+    "GM5": [
+     3,
+     2,
+     0
+    ],
+    "losing_months": [
+     4,
+     5,
+     5
+    ],
+    "worst_month": [
+     -5.72,
+     -7.55,
+     -6.1
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 29,
+     "month_floor": 19,
+     "target": 12
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"T\": 4.0, \"buys\": \"next1000+next1300\", \"fam\": \"F1\", \"hold\": 60, \"q\": 0.5, \"stop\": 15.0}": {
+    "n": 60,
+    "G": -0.301,
+    "WR": 46.7,
+    "S": [
+     3,
+     4,
+     1
+    ],
+    "GM5": [
+     0,
+     2,
+     1
+    ],
+    "losing_months": [
+     4,
+     5,
+     7
+    ],
+    "worst_month": [
+     -4.98,
+     -7.6,
+     -8.44
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 32,
+     "month_floor": 21,
+     "target": 7
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"T\": 4.0, \"buys\": \"close+next1000\", \"fam\": \"F1\", \"hold\": 60, \"q\": 0.5, \"stop\": 15.0}": {
+    "n": 60,
+    "G": -0.057,
+    "WR": 50.0,
+    "S": [
+     3,
+     2,
+     1
+    ],
+    "GM5": [
+     3,
+     1,
+     0
+    ],
+    "losing_months": [
+     4,
+     6,
+     5
+    ],
+    "worst_month": [
+     -5.72,
+     -7.55,
+     -6.1
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 35,
+     "month_floor": 19,
+     "target": 6
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"T\": 3.0, \"buys\": \"next1000+next1300\", \"fam\": \"F1\", \"hold\": 60, \"q\": 0.7, \"stop\": 15.0}": {
+    "n": 50,
+    "G": -0.48,
+    "WR": 38.0,
+    "S": [
+     4,
+     0,
+     2
+    ],
+    "GM5": [
+     3,
+     0,
+     1
+    ],
+    "losing_months": [
+     3,
+     7,
+     6
+    ],
+    "worst_month": [
+     -3.26,
+     -7.6,
+     -8.44
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "month_floor": 23,
+     "controller": 15,
+     "target": 12
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"T\": 3.0, \"buys\": \"close+next1000\", \"fam\": \"F1\", \"hold\": 60, \"q\": 0.7, \"stop\": 15.0}": {
+    "n": 50,
+    "G": -0.095,
+    "WR": 50.0,
+    "S": [
+     5,
+     1,
+     3
+    ],
+    "GM5": [
+     4,
+     0,
+     1
+    ],
+    "losing_months": [
+     1,
+     5,
+     6
+    ],
+    "worst_month": [
+     -2.72,
+     -12.79,
+     -6.1
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "month_floor": 20,
+     "controller": 17,
+     "target": 13
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"T\": 4.0, \"buys\": \"next1000+next1300\", \"fam\": \"F1\", \"hold\": 60, \"q\": 0.7, \"stop\": 15.0}": {
+    "n": 50,
+    "G": -0.803,
+    "WR": 32.0,
+    "S": [
+     3,
+     0,
+     1
+    ],
+    "GM5": [
+     2,
+     0,
+     0
+    ],
+    "losing_months": [
+     2,
+     7,
+     8
+    ],
+    "worst_month": [
+     -3.26,
+     -7.6,
+     -8.44
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "month_floor": 27,
+     "controller": 18,
+     "target": 5
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"T\": 4.0, \"buys\": \"close+next1000\", \"fam\": \"F1\", \"hold\": 60, \"q\": 0.7, \"stop\": 15.0}": {
+    "n": 50,
+    "G": -0.259,
+    "WR": 46.0,
+    "S": [
+     4,
+     1,
+     1
+    ],
+    "GM5": [
+     4,
+     0,
+     1
+    ],
+    "losing_months": [
+     1,
+     6,
+     7
+    ],
+    "worst_month": [
+     -2.72,
+     -12.79,
+     -6.1
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 22,
+     "month_floor": 21,
+     "target": 7
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.5, \"stop\": 2.0}": {
+    "n": 152,
+    "G": -0.204,
+    "WR": 38.8,
+    "S": [
+     1,
+     0,
+     1
+    ],
+    "GM5": [
+     2,
+     1,
+     1
+    ],
+    "losing_months": [
+     5,
+     9,
+     8
+    ],
+    "worst_month": [
+     -4.69,
+     -4.31,
+     -5.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "stop": 53,
+     "target": 48,
+     "controller": 30,
+     "month_floor": 21
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.5, \"stop\": 2.0}": {
+    "n": 152,
+    "G": -0.204,
+    "WR": 38.8,
+    "S": [
+     1,
+     0,
+     1
+    ],
+    "GM5": [
+     2,
+     1,
+     1
+    ],
+    "losing_months": [
+     5,
+     9,
+     8
+    ],
+    "worst_month": [
+     -4.69,
+     -4.31,
+     -5.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "stop": 53,
+     "target": 48,
+     "controller": 30,
+     "month_floor": 21
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.5, \"stop\": 2.0}": {
+    "n": 152,
+    "G": -0.204,
+    "WR": 38.8,
+    "S": [
+     1,
+     0,
+     1
+    ],
+    "GM5": [
+     2,
+     1,
+     1
+    ],
+    "losing_months": [
+     5,
+     9,
+     8
+    ],
+    "worst_month": [
+     -4.69,
+     -4.31,
+     -5.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "stop": 53,
+     "target": 48,
+     "controller": 30,
+     "month_floor": 21
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.5, \"stop\": 2.0}": {
+    "n": 152,
+    "G": -0.204,
+    "WR": 38.8,
+    "S": [
+     1,
+     0,
+     1
+    ],
+    "GM5": [
+     2,
+     1,
+     1
+    ],
+    "losing_months": [
+     5,
+     9,
+     8
+    ],
+    "worst_month": [
+     -4.69,
+     -4.31,
+     -5.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "stop": 53,
+     "target": 48,
+     "controller": 30,
+     "month_floor": 21
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.5, \"stop\": 3.0}": {
+    "n": 157,
+    "G": -0.136,
+    "WR": 43.9,
+    "S": [
+     1,
+     0,
+     1
+    ],
+    "GM5": [
+     4,
+     1,
+     1
+    ],
+    "losing_months": [
+     4,
+     9,
+     9
+    ],
+    "worst_month": [
+     -3.17,
+     -5.06,
+     -5.67
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 56,
+     "controller": 46,
+     "stop": 33,
+     "month_floor": 22
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.5, \"stop\": 3.0}": {
+    "n": 157,
+    "G": -0.136,
+    "WR": 43.9,
+    "S": [
+     1,
+     0,
+     1
+    ],
+    "GM5": [
+     4,
+     1,
+     1
+    ],
+    "losing_months": [
+     4,
+     9,
+     9
+    ],
+    "worst_month": [
+     -3.17,
+     -5.06,
+     -5.67
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 56,
+     "controller": 46,
+     "stop": 33,
+     "month_floor": 22
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.5, \"stop\": 3.0}": {
+    "n": 157,
+    "G": -0.136,
+    "WR": 43.9,
+    "S": [
+     1,
+     0,
+     1
+    ],
+    "GM5": [
+     4,
+     1,
+     1
+    ],
+    "losing_months": [
+     4,
+     9,
+     9
+    ],
+    "worst_month": [
+     -3.17,
+     -5.06,
+     -5.67
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 56,
+     "controller": 46,
+     "stop": 33,
+     "month_floor": 22
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.5, \"stop\": 3.0}": {
+    "n": 157,
+    "G": -0.136,
+    "WR": 43.9,
+    "S": [
+     1,
+     0,
+     1
+    ],
+    "GM5": [
+     4,
+     1,
+     1
+    ],
+    "losing_months": [
+     4,
+     9,
+     9
+    ],
+    "worst_month": [
+     -3.17,
+     -5.06,
+     -5.67
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 56,
+     "controller": 46,
+     "stop": 33,
+     "month_floor": 22
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.5, \"stop\": 2.0}": {
+    "n": 164,
+    "G": -0.043,
+    "WR": 40.2,
+    "S": [
+     2,
+     0,
+     1
+    ],
+    "GM5": [
+     2,
+     2,
+     1
+    ],
+    "losing_months": [
+     5,
+     8,
+     9
+    ],
+    "worst_month": [
+     -4.29,
+     -4.3,
+     -6.04
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 57,
+     "stop": 56,
+     "target": 32,
+     "month_floor": 19
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.5, \"stop\": 2.0}": {
+    "n": 164,
+    "G": -0.043,
+    "WR": 40.2,
+    "S": [
+     2,
+     0,
+     1
+    ],
+    "GM5": [
+     2,
+     2,
+     1
+    ],
+    "losing_months": [
+     5,
+     8,
+     9
+    ],
+    "worst_month": [
+     -4.29,
+     -4.3,
+     -6.04
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 57,
+     "stop": 56,
+     "target": 32,
+     "month_floor": 19
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.5, \"stop\": 2.0}": {
+    "n": 164,
+    "G": -0.043,
+    "WR": 40.2,
+    "S": [
+     2,
+     0,
+     1
+    ],
+    "GM5": [
+     2,
+     2,
+     1
+    ],
+    "losing_months": [
+     5,
+     8,
+     9
+    ],
+    "worst_month": [
+     -4.29,
+     -4.3,
+     -6.04
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 57,
+     "stop": 56,
+     "target": 32,
+     "month_floor": 19
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.5, \"stop\": 2.0}": {
+    "n": 164,
+    "G": -0.043,
+    "WR": 40.2,
+    "S": [
+     2,
+     0,
+     1
+    ],
+    "GM5": [
+     2,
+     2,
+     1
+    ],
+    "losing_months": [
+     5,
+     8,
+     9
+    ],
+    "worst_month": [
+     -4.29,
+     -4.3,
+     -6.04
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 57,
+     "stop": 56,
+     "target": 32,
+     "month_floor": 19
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.5, \"stop\": 3.0}": {
+    "n": 150,
+    "G": -0.151,
+    "WR": 39.3,
+    "S": [
+     3,
+     0,
+     1
+    ],
+    "GM5": [
+     3,
+     1,
+     1
+    ],
+    "losing_months": [
+     5,
+     8,
+     9
+    ],
+    "worst_month": [
+     -6.0,
+     -4.24,
+     -5.25
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 68,
+     "stop": 30,
+     "target": 28,
+     "month_floor": 24
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.5, \"stop\": 3.0}": {
+    "n": 150,
+    "G": -0.151,
+    "WR": 39.3,
+    "S": [
+     3,
+     0,
+     1
+    ],
+    "GM5": [
+     3,
+     1,
+     1
+    ],
+    "losing_months": [
+     5,
+     8,
+     9
+    ],
+    "worst_month": [
+     -6.0,
+     -4.24,
+     -5.25
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 68,
+     "stop": 30,
+     "target": 28,
+     "month_floor": 24
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.5, \"stop\": 3.0}": {
+    "n": 150,
+    "G": -0.151,
+    "WR": 39.3,
+    "S": [
+     3,
+     0,
+     1
+    ],
+    "GM5": [
+     3,
+     1,
+     1
+    ],
+    "losing_months": [
+     5,
+     8,
+     9
+    ],
+    "worst_month": [
+     -6.0,
+     -4.24,
+     -5.25
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 68,
+     "stop": 30,
+     "target": 28,
+     "month_floor": 24
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.5, \"stop\": 3.0}": {
+    "n": 150,
+    "G": -0.151,
+    "WR": 39.3,
+    "S": [
+     3,
+     0,
+     1
+    ],
+    "GM5": [
+     3,
+     1,
+     1
+    ],
+    "losing_months": [
+     5,
+     8,
+     9
+    ],
+    "worst_month": [
+     -6.0,
+     -4.24,
+     -5.25
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 68,
+     "stop": 30,
+     "target": 28,
+     "month_floor": 24
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.7, \"stop\": 2.0}": {
+    "n": 91,
+    "G": -0.0,
+    "WR": 47.3,
+    "S": [
+     2,
+     1,
+     2
+    ],
+    "GM5": [
+     1,
+     0,
+     2
+    ],
+    "losing_months": [
+     3,
+     6,
+     6
+    ],
+    "worst_month": [
+     -3.08,
+     -3.69,
+     -5.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 30,
+     "stop": 26,
+     "controller": 21,
+     "month_floor": 14
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.7, \"stop\": 2.0}": {
+    "n": 91,
+    "G": -0.0,
+    "WR": 47.3,
+    "S": [
+     2,
+     1,
+     2
+    ],
+    "GM5": [
+     1,
+     0,
+     2
+    ],
+    "losing_months": [
+     3,
+     6,
+     6
+    ],
+    "worst_month": [
+     -3.08,
+     -3.69,
+     -5.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 30,
+     "stop": 26,
+     "controller": 21,
+     "month_floor": 14
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.7, \"stop\": 2.0}": {
+    "n": 91,
+    "G": -0.0,
+    "WR": 47.3,
+    "S": [
+     2,
+     1,
+     2
+    ],
+    "GM5": [
+     1,
+     0,
+     2
+    ],
+    "losing_months": [
+     3,
+     6,
+     6
+    ],
+    "worst_month": [
+     -3.08,
+     -3.69,
+     -5.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 30,
+     "stop": 26,
+     "controller": 21,
+     "month_floor": 14
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.7, \"stop\": 2.0}": {
+    "n": 91,
+    "G": -0.0,
+    "WR": 47.3,
+    "S": [
+     2,
+     1,
+     2
+    ],
+    "GM5": [
+     1,
+     0,
+     2
+    ],
+    "losing_months": [
+     3,
+     6,
+     6
+    ],
+    "worst_month": [
+     -3.08,
+     -3.69,
+     -5.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 30,
+     "stop": 26,
+     "controller": 21,
+     "month_floor": 14
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.7, \"stop\": 3.0}": {
+    "n": 99,
+    "G": -0.122,
+    "WR": 46.5,
+    "S": [
+     2,
+     2,
+     2
+    ],
+    "GM5": [
+     1,
+     0,
+     2
+    ],
+    "losing_months": [
+     3,
+     6,
+     6
+    ],
+    "worst_month": [
+     -4.29,
+     -3.86,
+     -5.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 35,
+     "target": 31,
+     "stop": 19,
+     "month_floor": 14
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.7, \"stop\": 3.0}": {
+    "n": 99,
+    "G": -0.122,
+    "WR": 46.5,
+    "S": [
+     2,
+     2,
+     2
+    ],
+    "GM5": [
+     1,
+     0,
+     2
+    ],
+    "losing_months": [
+     3,
+     6,
+     6
+    ],
+    "worst_month": [
+     -4.29,
+     -3.86,
+     -5.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 35,
+     "target": 31,
+     "stop": 19,
+     "month_floor": 14
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.7, \"stop\": 3.0}": {
+    "n": 99,
+    "G": -0.122,
+    "WR": 46.5,
+    "S": [
+     2,
+     2,
+     2
+    ],
+    "GM5": [
+     1,
+     0,
+     2
+    ],
+    "losing_months": [
+     3,
+     6,
+     6
+    ],
+    "worst_month": [
+     -4.29,
+     -3.86,
+     -5.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 35,
+     "target": 31,
+     "stop": 19,
+     "month_floor": 14
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.7, \"stop\": 3.0}": {
+    "n": 99,
+    "G": -0.122,
+    "WR": 46.5,
+    "S": [
+     2,
+     2,
+     2
+    ],
+    "GM5": [
+     1,
+     0,
+     2
+    ],
+    "losing_months": [
+     3,
+     6,
+     6
+    ],
+    "worst_month": [
+     -4.29,
+     -3.86,
+     -5.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 35,
+     "target": 31,
+     "stop": 19,
+     "month_floor": 14
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.7, \"stop\": 2.0}": {
+    "n": 91,
+    "G": -0.033,
+    "WR": 41.8,
+    "S": [
+     3,
+     1,
+     0
+    ],
+    "GM5": [
+     1,
+     0,
+     1
+    ],
+    "losing_months": [
+     3,
+     7,
+     7
+    ],
+    "worst_month": [
+     -3.59,
+     -3.69,
+     -2.84
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 36,
+     "stop": 26,
+     "month_floor": 15,
+     "target": 14
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.7, \"stop\": 2.0}": {
+    "n": 91,
+    "G": -0.033,
+    "WR": 41.8,
+    "S": [
+     3,
+     1,
+     0
+    ],
+    "GM5": [
+     1,
+     0,
+     1
+    ],
+    "losing_months": [
+     3,
+     7,
+     7
+    ],
+    "worst_month": [
+     -3.59,
+     -3.69,
+     -2.84
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 36,
+     "stop": 26,
+     "month_floor": 15,
+     "target": 14
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.7, \"stop\": 2.0}": {
+    "n": 91,
+    "G": -0.033,
+    "WR": 41.8,
+    "S": [
+     3,
+     1,
+     0
+    ],
+    "GM5": [
+     1,
+     0,
+     1
+    ],
+    "losing_months": [
+     3,
+     7,
+     7
+    ],
+    "worst_month": [
+     -3.59,
+     -3.69,
+     -2.84
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 36,
+     "stop": 26,
+     "month_floor": 15,
+     "target": 14
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.7, \"stop\": 2.0}": {
+    "n": 91,
+    "G": -0.033,
+    "WR": 41.8,
+    "S": [
+     3,
+     1,
+     0
+    ],
+    "GM5": [
+     1,
+     0,
+     1
+    ],
+    "losing_months": [
+     3,
+     7,
+     7
+    ],
+    "worst_month": [
+     -3.59,
+     -3.69,
+     -2.84
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 36,
+     "stop": 26,
+     "month_floor": 15,
+     "target": 14
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.7, \"stop\": 3.0}": {
+    "n": 96,
+    "G": -0.182,
+    "WR": 40.6,
+    "S": [
+     3,
+     2,
+     0
+    ],
+    "GM5": [
+     1,
+     0,
+     1
+    ],
+    "losing_months": [
+     3,
+     6,
+     8
+    ],
+    "worst_month": [
+     -4.38,
+     -4.85,
+     -4.89
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 47,
+     "stop": 19,
+     "month_floor": 15,
+     "target": 15
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.7, \"stop\": 3.0}": {
+    "n": 96,
+    "G": -0.182,
+    "WR": 40.6,
+    "S": [
+     3,
+     2,
+     0
+    ],
+    "GM5": [
+     1,
+     0,
+     1
+    ],
+    "losing_months": [
+     3,
+     6,
+     8
+    ],
+    "worst_month": [
+     -4.38,
+     -4.85,
+     -4.89
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 47,
+     "stop": 19,
+     "month_floor": 15,
+     "target": 15
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.7, \"stop\": 3.0}": {
+    "n": 96,
+    "G": -0.182,
+    "WR": 40.6,
+    "S": [
+     3,
+     2,
+     0
+    ],
+    "GM5": [
+     1,
+     0,
+     1
+    ],
+    "losing_months": [
+     3,
+     6,
+     8
+    ],
+    "worst_month": [
+     -4.38,
+     -4.85,
+     -4.89
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 47,
+     "stop": 19,
+     "month_floor": 15,
+     "target": 15
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.7, \"stop\": 3.0}": {
+    "n": 96,
+    "G": -0.182,
+    "WR": 40.6,
+    "S": [
+     3,
+     2,
+     0
+    ],
+    "GM5": [
+     1,
+     0,
+     1
+    ],
+    "losing_months": [
+     3,
+     6,
+     8
+    ],
+    "worst_month": [
+     -4.38,
+     -4.85,
+     -4.89
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 47,
+     "stop": 19,
+     "month_floor": 15,
+     "target": 15
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   }
+  },
+  "MPC lam1.0": {
+   "{\"T\": 3.0, \"buys\": \"next1000+next1300\", \"fam\": \"F1\", \"hold\": 60, \"q\": 0.5, \"stop\": 15.0}": {
+    "n": 60,
+    "G": -0.112,
+    "WR": 51.7,
+    "S": [
+     4,
+     4,
+     2
+    ],
+    "GM5": [
+     1,
+     3,
+     1
+    ],
+    "losing_months": [
+     5,
+     5,
+     6
+    ],
+    "worst_month": [
+     -4.98,
+     -7.6,
+     -8.44
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 28,
+     "month_floor": 19,
+     "target": 13
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"T\": 3.0, \"buys\": \"close+next1000\", \"fam\": \"F1\", \"hold\": 60, \"q\": 0.5, \"stop\": 15.0}": {
+    "n": 60,
+    "G": 0.046,
+    "WR": 53.3,
+    "S": [
+     4,
+     3,
+     2
+    ],
+    "GM5": [
+     3,
+     2,
+     0
+    ],
+    "losing_months": [
+     4,
+     5,
+     5
+    ],
+    "worst_month": [
+     -5.72,
+     -7.55,
+     -6.1
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 29,
+     "month_floor": 19,
+     "target": 12
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"T\": 4.0, \"buys\": \"next1000+next1300\", \"fam\": \"F1\", \"hold\": 60, \"q\": 0.5, \"stop\": 15.0}": {
+    "n": 60,
+    "G": -0.157,
+    "WR": 50.0,
+    "S": [
+     3,
+     4,
+     2
+    ],
+    "GM5": [
+     0,
+     2,
+     2
+    ],
+    "losing_months": [
+     4,
+     5,
+     6
+    ],
+    "worst_month": [
+     -4.98,
+     -7.6,
+     -8.44
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 34,
+     "month_floor": 19,
+     "target": 7
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"T\": 4.0, \"buys\": \"close+next1000\", \"fam\": \"F1\", \"hold\": 60, \"q\": 0.5, \"stop\": 15.0}": {
+    "n": 60,
+    "G": 0.016,
+    "WR": 51.7,
+    "S": [
+     3,
+     2,
+     2
+    ],
+    "GM5": [
+     3,
+     1,
+     0
+    ],
+    "losing_months": [
+     4,
+     6,
+     5
+    ],
+    "worst_month": [
+     -5.72,
+     -7.55,
+     -6.1
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 35,
+     "month_floor": 19,
+     "target": 6
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"T\": 3.0, \"buys\": \"next1000+next1300\", \"fam\": \"F1\", \"hold\": 60, \"q\": 0.7, \"stop\": 15.0}": {
+    "n": 50,
+    "G": -0.393,
+    "WR": 40.0,
+    "S": [
+     4,
+     0,
+     3
+    ],
+    "GM5": [
+     3,
+     0,
+     2
+    ],
+    "losing_months": [
+     3,
+     7,
+     6
+    ],
+    "worst_month": [
+     -3.26,
+     -7.6,
+     -8.44
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "month_floor": 23,
+     "controller": 15,
+     "target": 12
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"T\": 3.0, \"buys\": \"close+next1000\", \"fam\": \"F1\", \"hold\": 60, \"q\": 0.7, \"stop\": 15.0}": {
+    "n": 50,
+    "G": -0.095,
+    "WR": 50.0,
+    "S": [
+     5,
+     1,
+     3
+    ],
+    "GM5": [
+     4,
+     0,
+     1
+    ],
+    "losing_months": [
+     1,
+     5,
+     6
+    ],
+    "worst_month": [
+     -2.72,
+     -12.79,
+     -6.1
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "month_floor": 20,
+     "controller": 17,
+     "target": 13
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"T\": 4.0, \"buys\": \"next1000+next1300\", \"fam\": \"F1\", \"hold\": 60, \"q\": 0.7, \"stop\": 15.0}": {
+    "n": 50,
+    "G": -0.378,
+    "WR": 40.0,
+    "S": [
+     3,
+     0,
+     3
+    ],
+    "GM5": [
+     2,
+     0,
+     2
+    ],
+    "losing_months": [
+     2,
+     7,
+     6
+    ],
+    "worst_month": [
+     -3.26,
+     -7.6,
+     -8.44
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "month_floor": 23,
+     "controller": 22,
+     "target": 5
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"T\": 4.0, \"buys\": \"close+next1000\", \"fam\": \"F1\", \"hold\": 60, \"q\": 0.7, \"stop\": 15.0}": {
+    "n": 50,
+    "G": -0.046,
+    "WR": 50.0,
+    "S": [
+     4,
+     1,
+     3
+    ],
+    "GM5": [
+     4,
+     0,
+     1
+    ],
+    "losing_months": [
+     1,
+     6,
+     6
+    ],
+    "worst_month": [
+     -2.72,
+     -12.79,
+     -6.1
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 23,
+     "month_floor": 20,
+     "target": 7
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.5, \"stop\": 2.0}": {
+    "n": 155,
+    "G": -0.159,
+    "WR": 40.0,
+    "S": [
+     1,
+     0,
+     1
+    ],
+    "GM5": [
+     2,
+     1,
+     1
+    ],
+    "losing_months": [
+     5,
+     9,
+     7
+    ],
+    "worst_month": [
+     -4.69,
+     -4.06,
+     -5.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "stop": 50,
+     "target": 49,
+     "controller": 36,
+     "month_floor": 20
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.5, \"stop\": 2.0}": {
+    "n": 155,
+    "G": -0.159,
+    "WR": 40.0,
+    "S": [
+     1,
+     0,
+     1
+    ],
+    "GM5": [
+     2,
+     1,
+     1
+    ],
+    "losing_months": [
+     5,
+     9,
+     7
+    ],
+    "worst_month": [
+     -4.69,
+     -4.06,
+     -5.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "stop": 50,
+     "target": 49,
+     "controller": 36,
+     "month_floor": 20
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.5, \"stop\": 2.0}": {
+    "n": 155,
+    "G": -0.159,
+    "WR": 40.0,
+    "S": [
+     1,
+     0,
+     1
+    ],
+    "GM5": [
+     2,
+     1,
+     1
+    ],
+    "losing_months": [
+     5,
+     9,
+     7
+    ],
+    "worst_month": [
+     -4.69,
+     -4.06,
+     -5.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "stop": 50,
+     "target": 49,
+     "controller": 36,
+     "month_floor": 20
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.5, \"stop\": 2.0}": {
+    "n": 155,
+    "G": -0.159,
+    "WR": 40.0,
+    "S": [
+     1,
+     0,
+     1
+    ],
+    "GM5": [
+     2,
+     1,
+     1
+    ],
+    "losing_months": [
+     5,
+     9,
+     7
+    ],
+    "worst_month": [
+     -4.69,
+     -4.06,
+     -5.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "stop": 50,
+     "target": 49,
+     "controller": 36,
+     "month_floor": 20
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.5, \"stop\": 3.0}": {
+    "n": 161,
+    "G": -0.085,
+    "WR": 44.7,
+    "S": [
+     1,
+     0,
+     1
+    ],
+    "GM5": [
+     4,
+     1,
+     1
+    ],
+    "losing_months": [
+     4,
+     9,
+     8
+    ],
+    "worst_month": [
+     -3.17,
+     -5.06,
+     -4.89
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 57,
+     "controller": 51,
+     "stop": 32,
+     "month_floor": 21
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.5, \"stop\": 3.0}": {
+    "n": 161,
+    "G": -0.085,
+    "WR": 44.7,
+    "S": [
+     1,
+     0,
+     1
+    ],
+    "GM5": [
+     4,
+     1,
+     1
+    ],
+    "losing_months": [
+     4,
+     9,
+     8
+    ],
+    "worst_month": [
+     -3.17,
+     -5.06,
+     -4.89
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 57,
+     "controller": 51,
+     "stop": 32,
+     "month_floor": 21
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.5, \"stop\": 3.0}": {
+    "n": 161,
+    "G": -0.085,
+    "WR": 44.7,
+    "S": [
+     1,
+     0,
+     1
+    ],
+    "GM5": [
+     4,
+     1,
+     1
+    ],
+    "losing_months": [
+     4,
+     9,
+     8
+    ],
+    "worst_month": [
+     -3.17,
+     -5.06,
+     -4.89
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 57,
+     "controller": 51,
+     "stop": 32,
+     "month_floor": 21
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.5, \"stop\": 3.0}": {
+    "n": 161,
+    "G": -0.085,
+    "WR": 44.7,
+    "S": [
+     1,
+     0,
+     1
+    ],
+    "GM5": [
+     4,
+     1,
+     1
+    ],
+    "losing_months": [
+     4,
+     9,
+     8
+    ],
+    "worst_month": [
+     -3.17,
+     -5.06,
+     -4.89
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 57,
+     "controller": 51,
+     "stop": 32,
+     "month_floor": 21
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.5, \"stop\": 2.0}": {
+    "n": 165,
+    "G": -0.004,
+    "WR": 41.2,
+    "S": [
+     2,
+     0,
+     1
+    ],
+    "GM5": [
+     2,
+     2,
+     1
+    ],
+    "losing_months": [
+     5,
+     8,
+     8
+    ],
+    "worst_month": [
+     -4.29,
+     -4.02,
+     -5.07
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 61,
+     "stop": 52,
+     "target": 31,
+     "month_floor": 21
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.5, \"stop\": 2.0}": {
+    "n": 165,
+    "G": -0.004,
+    "WR": 41.2,
+    "S": [
+     2,
+     0,
+     1
+    ],
+    "GM5": [
+     2,
+     2,
+     1
+    ],
+    "losing_months": [
+     5,
+     8,
+     8
+    ],
+    "worst_month": [
+     -4.29,
+     -4.02,
+     -5.07
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 61,
+     "stop": 52,
+     "target": 31,
+     "month_floor": 21
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.5, \"stop\": 2.0}": {
+    "n": 165,
+    "G": -0.004,
+    "WR": 41.2,
+    "S": [
+     2,
+     0,
+     1
+    ],
+    "GM5": [
+     2,
+     2,
+     1
+    ],
+    "losing_months": [
+     5,
+     8,
+     8
+    ],
+    "worst_month": [
+     -4.29,
+     -4.02,
+     -5.07
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 61,
+     "stop": 52,
+     "target": 31,
+     "month_floor": 21
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.5, \"stop\": 2.0}": {
+    "n": 165,
+    "G": -0.004,
+    "WR": 41.2,
+    "S": [
+     2,
+     0,
+     1
+    ],
+    "GM5": [
+     2,
+     2,
+     1
+    ],
+    "losing_months": [
+     5,
+     8,
+     8
+    ],
+    "worst_month": [
+     -4.29,
+     -4.02,
+     -5.07
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 61,
+     "stop": 52,
+     "target": 31,
+     "month_floor": 21
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.5, \"stop\": 3.0}": {
+    "n": 154,
+    "G": -0.129,
+    "WR": 39.6,
+    "S": [
+     3,
+     0,
+     1
+    ],
+    "GM5": [
+     3,
+     1,
+     1
+    ],
+    "losing_months": [
+     5,
+     8,
+     8
+    ],
+    "worst_month": [
+     -6.0,
+     -4.24,
+     -4.89
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 73,
+     "stop": 32,
+     "target": 27,
+     "month_floor": 22
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.5, \"stop\": 3.0}": {
+    "n": 154,
+    "G": -0.129,
+    "WR": 39.6,
+    "S": [
+     3,
+     0,
+     1
+    ],
+    "GM5": [
+     3,
+     1,
+     1
+    ],
+    "losing_months": [
+     5,
+     8,
+     8
+    ],
+    "worst_month": [
+     -6.0,
+     -4.24,
+     -4.89
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 73,
+     "stop": 32,
+     "target": 27,
+     "month_floor": 22
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.5, \"stop\": 3.0}": {
+    "n": 154,
+    "G": -0.129,
+    "WR": 39.6,
+    "S": [
+     3,
+     0,
+     1
+    ],
+    "GM5": [
+     3,
+     1,
+     1
+    ],
+    "losing_months": [
+     5,
+     8,
+     8
+    ],
+    "worst_month": [
+     -6.0,
+     -4.24,
+     -4.89
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 73,
+     "stop": 32,
+     "target": 27,
+     "month_floor": 22
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.5, \"stop\": 3.0}": {
+    "n": 154,
+    "G": -0.129,
+    "WR": 39.6,
+    "S": [
+     3,
+     0,
+     1
+    ],
+    "GM5": [
+     3,
+     1,
+     1
+    ],
+    "losing_months": [
+     5,
+     8,
+     8
+    ],
+    "worst_month": [
+     -6.0,
+     -4.24,
+     -4.89
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 73,
+     "stop": 32,
+     "target": 27,
+     "month_floor": 22
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.7, \"stop\": 2.0}": {
+    "n": 92,
+    "G": -0.072,
+    "WR": 45.7,
+    "S": [
+     2,
+     1,
+     1
+    ],
+    "GM5": [
+     1,
+     0,
+     1
+    ],
+    "losing_months": [
+     3,
+     6,
+     6
+    ],
+    "worst_month": [
+     -3.08,
+     -4.01,
+     -5.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 28,
+     "stop": 26,
+     "controller": 24,
+     "month_floor": 14
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.7, \"stop\": 2.0}": {
+    "n": 92,
+    "G": -0.072,
+    "WR": 45.7,
+    "S": [
+     2,
+     1,
+     1
+    ],
+    "GM5": [
+     1,
+     0,
+     1
+    ],
+    "losing_months": [
+     3,
+     6,
+     6
+    ],
+    "worst_month": [
+     -3.08,
+     -4.01,
+     -5.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 28,
+     "stop": 26,
+     "controller": 24,
+     "month_floor": 14
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.7, \"stop\": 2.0}": {
+    "n": 92,
+    "G": -0.072,
+    "WR": 45.7,
+    "S": [
+     2,
+     1,
+     1
+    ],
+    "GM5": [
+     1,
+     0,
+     1
+    ],
+    "losing_months": [
+     3,
+     6,
+     6
+    ],
+    "worst_month": [
+     -3.08,
+     -4.01,
+     -5.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 28,
+     "stop": 26,
+     "controller": 24,
+     "month_floor": 14
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.7, \"stop\": 2.0}": {
+    "n": 92,
+    "G": -0.072,
+    "WR": 45.7,
+    "S": [
+     2,
+     1,
+     1
+    ],
+    "GM5": [
+     1,
+     0,
+     1
+    ],
+    "losing_months": [
+     3,
+     6,
+     6
+    ],
+    "worst_month": [
+     -3.08,
+     -4.01,
+     -5.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "target": 28,
+     "stop": 26,
+     "controller": 24,
+     "month_floor": 14
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.7, \"stop\": 3.0}": {
+    "n": 100,
+    "G": -0.178,
+    "WR": 45.0,
+    "S": [
+     2,
+     2,
+     1
+    ],
+    "GM5": [
+     1,
+     0,
+     1
+    ],
+    "losing_months": [
+     3,
+     6,
+     6
+    ],
+    "worst_month": [
+     -4.29,
+     -5.01,
+     -5.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 37,
+     "target": 29,
+     "stop": 20,
+     "month_floor": 14
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.7, \"stop\": 3.0}": {
+    "n": 100,
+    "G": -0.178,
+    "WR": 45.0,
+    "S": [
+     2,
+     2,
+     1
+    ],
+    "GM5": [
+     1,
+     0,
+     1
+    ],
+    "losing_months": [
+     3,
+     6,
+     6
+    ],
+    "worst_month": [
+     -4.29,
+     -5.01,
+     -5.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 37,
+     "target": 29,
+     "stop": 20,
+     "month_floor": 14
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.7, \"stop\": 3.0}": {
+    "n": 100,
+    "G": -0.178,
+    "WR": 45.0,
+    "S": [
+     2,
+     2,
+     1
+    ],
+    "GM5": [
+     1,
+     0,
+     1
+    ],
+    "losing_months": [
+     3,
+     6,
+     6
+    ],
+    "worst_month": [
+     -4.29,
+     -5.01,
+     -5.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 37,
+     "target": 29,
+     "stop": 20,
+     "month_floor": 14
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 2.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.7, \"stop\": 3.0}": {
+    "n": 100,
+    "G": -0.178,
+    "WR": 45.0,
+    "S": [
+     2,
+     2,
+     1
+    ],
+    "GM5": [
+     1,
+     0,
+     1
+    ],
+    "losing_months": [
+     3,
+     6,
+     6
+    ],
+    "worst_month": [
+     -4.29,
+     -5.01,
+     -5.03
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 37,
+     "target": 29,
+     "stop": 20,
+     "month_floor": 14
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.7, \"stop\": 2.0}": {
+    "n": 91,
+    "G": -0.061,
+    "WR": 40.7,
+    "S": [
+     3,
+     1,
+     1
+    ],
+    "GM5": [
+     1,
+     0,
+     1
+    ],
+    "losing_months": [
+     3,
+     7,
+     7
+    ],
+    "worst_month": [
+     -3.59,
+     -5.01,
+     -2.84
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 36,
+     "stop": 25,
+     "month_floor": 16,
+     "target": 14
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.7, \"stop\": 2.0}": {
+    "n": 91,
+    "G": -0.061,
+    "WR": 40.7,
+    "S": [
+     3,
+     1,
+     1
+    ],
+    "GM5": [
+     1,
+     0,
+     1
+    ],
+    "losing_months": [
+     3,
+     7,
+     7
+    ],
+    "worst_month": [
+     -3.59,
+     -5.01,
+     -2.84
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 36,
+     "stop": 25,
+     "month_floor": 16,
+     "target": 14
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.7, \"stop\": 2.0}": {
+    "n": 91,
+    "G": -0.061,
+    "WR": 40.7,
+    "S": [
+     3,
+     1,
+     1
+    ],
+    "GM5": [
+     1,
+     0,
+     1
+    ],
+    "losing_months": [
+     3,
+     7,
+     7
+    ],
+    "worst_month": [
+     -3.59,
+     -5.01,
+     -2.84
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 36,
+     "stop": 25,
+     "month_floor": 16,
+     "target": 14
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.7, \"stop\": 2.0}": {
+    "n": 91,
+    "G": -0.061,
+    "WR": 40.7,
+    "S": [
+     3,
+     1,
+     1
+    ],
+    "GM5": [
+     1,
+     0,
+     1
+    ],
+    "losing_months": [
+     3,
+     7,
+     7
+    ],
+    "worst_month": [
+     -3.59,
+     -5.01,
+     -2.84
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 36,
+     "stop": 25,
+     "month_floor": 16,
+     "target": 14
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.7, \"stop\": 3.0}": {
+    "n": 96,
+    "G": -0.107,
+    "WR": 41.7,
+    "S": [
+     3,
+     2,
+     1
+    ],
+    "GM5": [
+     1,
+     0,
+     1
+    ],
+    "losing_months": [
+     3,
+     6,
+     7
+    ],
+    "worst_month": [
+     -4.38,
+     -3.69,
+     -4.89
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 48,
+     "stop": 18,
+     "month_floor": 15,
+     "target": 15
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 10, \"q\": 0.7, \"stop\": 3.0}": {
+    "n": 96,
+    "G": -0.107,
+    "WR": 41.7,
+    "S": [
+     3,
+     2,
+     1
+    ],
+    "GM5": [
+     1,
+     0,
+     1
+    ],
+    "losing_months": [
+     3,
+     6,
+     7
+    ],
+    "worst_month": [
+     -4.38,
+     -3.69,
+     -4.89
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 48,
+     "stop": 18,
+     "month_floor": 15,
+     "target": 15
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 3, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.7, \"stop\": 3.0}": {
+    "n": 96,
+    "G": -0.107,
+    "WR": 41.7,
+    "S": [
+     3,
+     2,
+     1
+    ],
+    "GM5": [
+     1,
+     0,
+     1
+    ],
+    "losing_months": [
+     3,
+     6,
+     7
+    ],
+    "worst_month": [
+     -4.38,
+     -3.69,
+     -4.89
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 48,
+     "stop": 18,
+     "month_floor": 15,
+     "target": 15
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   },
+   "{\"K\": 5, \"T\": 3.0, \"fam\": \"F2\", \"hold\": 20, \"q\": 0.7, \"stop\": 3.0}": {
+    "n": 96,
+    "G": -0.107,
+    "WR": 41.7,
+    "S": [
+     3,
+     2,
+     1
+    ],
+    "GM5": [
+     1,
+     0,
+     1
+    ],
+    "losing_months": [
+     3,
+     6,
+     7
+    ],
+    "worst_month": [
+     -4.38,
+     -3.69,
+     -4.89
+    ],
+    "need": [
+     7,
+     8,
+     7
+    ],
+    "exits": {
+     "controller": 48,
+     "stop": 18,
+     "month_floor": 15,
+     "target": 15
+    },
+    "level1_three_goals": false,
+    "level1_four_goals": false,
+    "gate": {
+     "A": false
+    },
+    "passes": false
+   }
+  }
+ }
+}
