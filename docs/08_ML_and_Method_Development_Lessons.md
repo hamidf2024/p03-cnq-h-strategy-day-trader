@@ -1049,3 +1049,23 @@ nothing was run on 2024-2026.*
 - **A performance-based drift switch trades less, not better.** Standing aside
   when the recent rank correlation turned negative raised profit per trade by
   0.2 points but cut the chance of a passing year by 0.09.
+
+## 24. Stages 29-35 addition (filters, tails, options, scope, final freeze, 2026-12-02)
+
+- **Warning signs did not precede model Z's bad month.** 40 filters built from oil
+  volatility, the futures curve, the Brent-WTI gap, credit, equity fear, oil trend
+  and CNQ's own tail measures (semi-deviation, EVT loss, jumps, drawdown) all kept
+  the -30% month of 2021; none beat Z.
+- **Check that a variant actually differs.** The EVT stop (3 x the 99% one-day loss,
+  capped at 15%) equalled the 15% stop on every signal day; its settings were
+  duplicates.
+- **Defined risk costs the win rate.** Model-priced call spreads held every month
+  within -10%, but a spread pays only if the price is above the strikes at expiry,
+  while a share trade wins when the target is touched once: 61-77% winners
+  instead of 95%.
+- **Restating a goal is not a method.** Easing goal 4 alone does not bring any
+  tested model to level 1 on all four; the binding limit is the number of
+  independent bets.
+- **Freeze before looking.** The Stage 25b models were added to the forward test
+  by an addendum written before any forward trade was scored, without changing
+  the original pre-registration.
