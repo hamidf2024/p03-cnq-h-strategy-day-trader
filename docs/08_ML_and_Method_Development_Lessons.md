@@ -959,3 +959,27 @@ nothing was run on 2024-2026.*
   profit per trade fell from +1.48% to +0.78% and it had only 4-5 months of
   +5% a year. A structural guarantee carries over to new data; a forecast's
   edge shrinks.
+
+## 18. Stages 22-24 addition (validation layer, forward test, month accounting, 2026-12-02)
+
+- **Count the trials, then deflate.** About 20,030 configurations have been
+  tried. Allowing for that, every model's 2024-2026 Sharpe ratio is about what
+  the best of 20,000 random strategies would show (deflated Sharpe about 0).
+  Even counting only the 34 models run on the test years, none reaches 0.95.
+- **Rank by the chance of a passing year, not by the average trade.**
+  Resampling each model's months gives a direct chance that a year meets all
+  four goals. The ranking changes: model M (rank 1) has 0, because its losing
+  months break goal 4; model Z has 0.35. This chance is now the bar a new model
+  must beat (Gate F).
+- **The search itself overfits.** Across the 31 ranked models, the best on one
+  half of the months is below the median on the other half in 67% of splits.
+  White's reality check gives the best model p = 0.35.
+- **Only forward data is clean now.** 2024-2026 has been used 28 times. A
+  pre-registered forward test (frozen artefacts with hashes, forward start
+  2026-11-23, 12-month minimum) is the only honest confirmation left.
+- **A month rule needs an engine with many good trades.** The +5% profit lock
+  did what it should on a daily-entry engine: about one fewer losing month and
+  1.5 more months of +5% over three years. But the daily entries made only
+  +0.1% to +0.55% per trade, against +2.13% for Z's one-campaign setting, and
+  open trades pushed months to -21% to -33%. Scale-out raised the average trade
+  but cost months. Fix the trades first; accounting rules only fine-tune them.
