@@ -1036,3 +1036,16 @@ nothing was run on 2024-2026.*
 - **Check where added trades land.** The best combination raised the chance of a
   passing training year from 0.56 to 0.61 with 17 extra trades, but its worst
   month deepened from -30% to -38%.
+
+## 23. Stage 28 addition (triple-barrier labels and a drift switch, 2026-12-02)
+
+- **Compare on the same months.** 60-session labels left no 2021 fold, so those
+  forecasts were scored on 2022-2023 only (Z's good years). Against model R's
+  forecast on the same months the "gain" vanished (0.92-0.98 vs 0.98).
+- **Matching the label to the exit did not change the ranking of days.** The
+  triple-barrier forecasts correlate 0.29-0.40 with the 20-day return, like
+  model R; their correlation with the label was slightly better in 2023 and as
+  poor in 2022.
+- **A performance-based drift switch trades less, not better.** Standing aside
+  when the recent rank correlation turned negative raised profit per trade by
+  0.2 points but cut the chance of a passing year by 0.09.
