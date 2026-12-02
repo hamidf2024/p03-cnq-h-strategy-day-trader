@@ -64,3 +64,29 @@ filters, hedges, ensembles - has met goals 1 to 3 at best and broken goal 4.
 - **More independent bets.** A basket of stocks with a model that works on each (model E's pooled forecast was
   the only one that did reasonably on the peers).
 - **Evidence.** The forward test of the frozen models (M, O, L, T, U, V) on trades after 2026-11-20.
+
+## 5. Stage 18 probe: model X, one trade a month built for goal 4 at -10% (2026-12-02)
+
+After goal 4's floor moved to -10%, a design aimed squarely at it: **one trade a month, a target of +5% or more
+(so one win makes a qualifying month on its own), a stop under 10% (so one loss stays inside the floor), and
+no further trade that month.** Each month then becomes a single yes/no bet. Probe on the training years
+(`src/stage18_one_shot_probe.py`, `results/experiments/stage18_one_shot_probe.json`; 405 settings: entry on
+the first trading day of the month, or the first day a signal - oil engine, sector/oil/macro ensemble, 5- or
+20-session forecast - ranks in its top 50% or 30%; target 5, 5.5 or 6%; stop 6-9.5%; 20, 40 or 60 sessions;
+settings chosen and scored on the same years, so an upper bound).
+
+**No setting meets goal 4 (with goals 1-3) in more than one of the three training years.** The trade-off is
+plain at +5.5% / -9% / 60 sessions:
+
+| Entry | Months traded (of 34) | Win rate | Profit per trade |
+|---|---|---|---|
+| Every month (first trading day) | 32 | 62.5% | -0.09% |
+| 5-session forecast, top 50% | 31 | 67.7% | +0.96% |
+| 20-session forecast, top 50% | 21 | 76.2% | +2.02% |
+| Ensemble, top 30% | 17 | 88.2% | +4.00% |
+
+Eight months of +5% with at most two losing months needs a winning trade in about 10 of 12 months, every
+year: a win rate near 85-90% AND a signal in almost every month. The signals that reach that win rate fire in
+only about half the months (2022 had 5 qualifying months at best); trading every month brings the win rate
+down to 60-70%. No model was run on the test years (still 25 runs).
+

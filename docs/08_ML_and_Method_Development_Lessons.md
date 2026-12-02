@@ -889,3 +889,8 @@ nothing was run on 2024-2026.*
   design reaches GM1; the eight months of +5% a year became the binding half.
   Re-run the upper-bound search after every goal change before promising
   anything.
+- **(Stage 18 probe) Under goal 4 at -10%, one trade a month turns each month
+  into one yes/no bet.** The goal then needs about a 90% win rate with a signal
+  in nearly every month; the signals reaching that win rate fire in only about
+  half the months, and trading every month gives 60-70%.
+
