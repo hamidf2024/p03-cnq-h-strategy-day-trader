@@ -1,0 +1,506 @@
+{
+ "cutoff": "2023-12-29",
+ "rule": "goal 4: 8 months of +5%, at most two losing months, each no worse than -3%",
+ "summary": {
+  "none": {
+   "settings": 1296,
+   "level1_all_four": 0,
+   "keep_goal4_one_year": 0,
+   "two_years": 0,
+   "three_years": 0,
+   "best_G": 1.653,
+   "settings_with_G1": 99,
+   "ten_day_volatility_pct": 7.23
+  },
+  "XLE": {
+   "settings": 1292,
+   "level1_all_four": 0,
+   "keep_goal4_one_year": 0,
+   "two_years": 0,
+   "three_years": 0,
+   "best_G": 1.544,
+   "settings_with_G1": 14,
+   "ten_day_volatility_pct": 3.81
+  },
+  "XOP": {
+   "settings": 1294,
+   "level1_all_four": 0,
+   "keep_goal4_one_year": 7,
+   "two_years": 0,
+   "three_years": 0,
+   "best_G": 1.682,
+   "settings_with_G1": 30,
+   "ten_day_volatility_pct": 3.98
+  }
+ },
+ "best": [
+  {
+   "hedge": "XOP",
+   "src": "H20 NEW",
+   "q": 0.5,
+   "T": 3.0,
+   "stop": 5.0,
+   "hold": 20,
+   "K": 5,
+   "n": 173,
+   "G": 0.692,
+   "WR": 61.8,
+   "S": [
+    7,
+    5,
+    6
+   ],
+   "GM5": [
+    7,
+    5,
+    5
+   ],
+   "neg": [
+    1,
+    6,
+    4
+   ],
+   "worst": [
+    -2.65,
+    -27.42,
+    -26.54
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "years_gm_ok": 1,
+   "level1_all_four": false
+  },
+  {
+   "hedge": "XOP",
+   "src": "H5 OLD",
+   "q": 0.5,
+   "T": 1.0,
+   "stop": 2.0,
+   "hold": 5,
+   "K": 5,
+   "n": 334,
+   "G": 0.315,
+   "WR": 65.6,
+   "S": [
+    3,
+    2,
+    6
+   ],
+   "GM5": [
+    7,
+    3,
+    6
+   ],
+   "neg": [
+    1,
+    7,
+    3
+   ],
+   "worst": [
+    -2.76,
+    -20.55,
+    -6.03
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "years_gm_ok": 1,
+   "level1_all_four": false
+  },
+  {
+   "hedge": "XOP",
+   "src": "H5 OLD",
+   "q": 0.5,
+   "T": 2.0,
+   "stop": 1.0,
+   "hold": 5,
+   "K": 3,
+   "n": 290,
+   "G": 0.307,
+   "WR": 51.0,
+   "S": [
+    3,
+    2,
+    5
+   ],
+   "GM5": [
+    7,
+    3,
+    6
+   ],
+   "neg": [
+    2,
+    8,
+    4
+   ],
+   "worst": [
+    -1.71,
+    -13.38,
+    -3.7
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "years_gm_ok": 1,
+   "level1_all_four": false
+  },
+  {
+   "hedge": "XOP",
+   "src": "H5 OLD",
+   "q": 0.5,
+   "T": 1.0,
+   "stop": 2.0,
+   "hold": 10,
+   "K": 5,
+   "n": 319,
+   "G": 0.229,
+   "WR": 66.1,
+   "S": [
+    2,
+    2,
+    6
+   ],
+   "GM5": [
+    7,
+    3,
+    5
+   ],
+   "neg": [
+    2,
+    8,
+    3
+   ],
+   "worst": [
+    -2.76,
+    -15.9,
+    -12.54
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "years_gm_ok": 1,
+   "level1_all_four": false
+  },
+  {
+   "hedge": "XOP",
+   "src": "H5 OLD",
+   "q": 0.5,
+   "T": 1.0,
+   "stop": 2.0,
+   "hold": 20,
+   "K": 5,
+   "n": 317,
+   "G": 0.24,
+   "WR": 66.9,
+   "S": [
+    2,
+    2,
+    6
+   ],
+   "GM5": [
+    7,
+    3,
+    5
+   ],
+   "neg": [
+    2,
+    8,
+    2
+   ],
+   "worst": [
+    -2.76,
+    -18.89,
+    -14.13
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "years_gm_ok": 1,
+   "level1_all_four": false
+  },
+  {
+   "hedge": "XOP",
+   "src": "H5 OLD",
+   "q": 0.5,
+   "T": 2.0,
+   "stop": 2.0,
+   "hold": 5,
+   "K": 5,
+   "n": 334,
+   "G": 0.343,
+   "WR": 58.7,
+   "S": [
+    4,
+    2,
+    7
+   ],
+   "GM5": [
+    8,
+    2,
+    6
+   ],
+   "neg": [
+    2,
+    8,
+    3
+   ],
+   "worst": [
+    -2.31,
+    -22.28,
+    -7.45
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "years_gm_ok": 1,
+   "level1_all_four": false
+  },
+  {
+   "hedge": "XOP",
+   "src": "H5 OLD",
+   "q": 0.5,
+   "T": 2.0,
+   "stop": 2.0,
+   "hold": 5,
+   "K": 3,
+   "n": 272,
+   "G": 0.287,
+   "WR": 57.0,
+   "S": [
+    4,
+    2,
+    6
+   ],
+   "GM5": [
+    7,
+    2,
+    6
+   ],
+   "neg": [
+    2,
+    9,
+    1
+   ],
+   "worst": [
+    -2.41,
+    -19.22,
+    -3.83
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "years_gm_ok": 1,
+   "level1_all_four": false
+  },
+  {
+   "hedge": "XLE",
+   "src": "H20 NEW",
+   "q": 0.85,
+   "T": 1.0,
+   "stop": 5.0,
+   "hold": 5,
+   "K": 5,
+   "n": 114,
+   "G": 0.838,
+   "WR": 76.3,
+   "S": [
+    3,
+    1,
+    6
+   ],
+   "GM5": [
+    2,
+    0,
+    5
+   ],
+   "neg": [
+    0,
+    1,
+    0
+   ],
+   "worst": [
+    1.61,
+    -0.1,
+    0.79
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "years_gm_ok": 0,
+   "level1_all_four": false
+  },
+  {
+   "hedge": "XLE",
+   "src": "H20 NEW",
+   "q": 0.85,
+   "T": 1.0,
+   "stop": 3.0,
+   "hold": 5,
+   "K": 5,
+   "n": 114,
+   "G": 0.83,
+   "WR": 76.3,
+   "S": [
+    3,
+    1,
+    6
+   ],
+   "GM5": [
+    2,
+    1,
+    5
+   ],
+   "neg": [
+    0,
+    1,
+    0
+   ],
+   "worst": [
+    1.61,
+    -0.1,
+    0.79
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "years_gm_ok": 0,
+   "level1_all_four": false
+  },
+  {
+   "hedge": "XLE",
+   "src": "H20 NEW",
+   "q": 0.85,
+   "T": 3.0,
+   "stop": 5.0,
+   "hold": 5,
+   "K": 5,
+   "n": 114,
+   "G": 0.762,
+   "WR": 64.9,
+   "S": [
+    1,
+    0,
+    5
+   ],
+   "GM5": [
+    2,
+    1,
+    4
+   ],
+   "neg": [
+    1,
+    0,
+    0
+   ],
+   "worst": [
+    -0.71,
+    0.2,
+    0.6
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "years_gm_ok": 0,
+   "level1_all_four": false
+  },
+  {
+   "hedge": "XLE",
+   "src": "H20 NEW",
+   "q": 0.85,
+   "T": 3.0,
+   "stop": 3.0,
+   "hold": 5,
+   "K": 5,
+   "n": 114,
+   "G": 0.755,
+   "WR": 64.9,
+   "S": [
+    1,
+    0,
+    5
+   ],
+   "GM5": [
+    2,
+    1,
+    4
+   ],
+   "neg": [
+    1,
+    1,
+    0
+   ],
+   "worst": [
+    -0.71,
+    -1.14,
+    0.6
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "years_gm_ok": 0,
+   "level1_all_four": false
+  },
+  {
+   "hedge": "XLE",
+   "src": "H20 NEW",
+   "q": 0.85,
+   "T": 2.0,
+   "stop": 5.0,
+   "hold": 5,
+   "K": 5,
+   "n": 114,
+   "G": 0.747,
+   "WR": 64.9,
+   "S": [
+    1,
+    1,
+    4
+   ],
+   "GM5": [
+    2,
+    0,
+    4
+   ],
+   "neg": [
+    1,
+    1,
+    0
+   ],
+   "worst": [
+    -0.71,
+    -1.71,
+    0.6
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "years_gm_ok": 0,
+   "level1_all_four": false
+  }
+ ]
+}
