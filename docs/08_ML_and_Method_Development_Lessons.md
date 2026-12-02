@@ -1025,3 +1025,14 @@ nothing was run on 2024-2026.*
   report; it has already moved within 30 minutes.
 - **Rare, edgeless trades look safe.** Months were shallow only because there were
   one or two small trades in them.
+
+## 22. Stage 27 addition (second engine and combination, 2026-12-02)
+
+- **A second engine on the same stock is not an independent engine.** The RSI(2)
+  reversal rule fired 0.5-1 times a month and its months moved with model Z's
+  (correlation up to 0.43): its trades come in the same oil-driven months.
+- **PBO is meaningless when half the family contains the reference.** It was 0.00
+  because every "Z + reversal" setting beat every lone reversal setting.
+- **Check where added trades land.** The best combination raised the chance of a
+  passing training year from 0.56 to 0.61 with 17 extra trades, but its worst
+  month deepened from -30% to -38%.
