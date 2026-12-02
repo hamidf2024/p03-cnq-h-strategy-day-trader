@@ -17,6 +17,7 @@ script says so and carries on with the others.
     moirai-1.1-small     Salesforce/moirai-1.1-R-small           (Moirai, ~55 MB)
     lag-llama            time-series-foundation-models/Lag-Llama (Lag-Llama, ~30 MB)
     tabpfn-v2-reg        Prior-Labs/TabPFN-v2-reg                (TabPFN regressor, ~40 MB)
+    finbert              ProsusAI/finbert                        (FinBERT, financial-news sentiment, ~440 MB; Stage 20)
 """
 import os
 import sys
@@ -27,6 +28,7 @@ MODELS = {
     'moirai-1.1-small': 'Salesforce/moirai-1.1-R-small',
     'lag-llama': 'time-series-foundation-models/Lag-Llama',
     'tabpfn-v2-reg': 'Prior-Labs/TabPFN-v2-reg',
+    'finbert': 'ProsusAI/finbert',
 }
 PART = 350 * 1024 * 1024
 
