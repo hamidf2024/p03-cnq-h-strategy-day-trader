@@ -273,6 +273,12 @@ worse. Not run. By the fundamental law (annual ratio ~ IC x sqrt(independent
 bets)), goal 4 needs an annual ratio near 5; one stock offers about 1-2.
 `docs/16`.
 
+**Basket of six oil stocks (Stage 19, 2026-12-02).** CNQ, SU, CVE, IMO, XOM and
+CVX in one account, each on its own signals (384 settings, training years,
+upper bound): 2 settings meet all four goals in one year (7 for CNQ alone), none
+in two; the worst months deepen (median -40%) because the stocks stop out
+together. Not helpful. `docs/17`.
+
 **Goal 4 eased to -10% (owner, 2026-12-02).** Re-scored from the saved trade
 lists, no model re-run: no model reaches GM1 and the ranking is unchanged (M, U,
 T, O, P). The closest year is T's 2025 (10 months of +5%, one losing month of
