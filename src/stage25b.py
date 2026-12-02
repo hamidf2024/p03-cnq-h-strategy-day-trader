@@ -234,7 +234,7 @@ def run(verify=False):
     import stage14_lib as S14, stage20_blind as YB, stage15_blind as SB
     from stage13_two_buys import Tape
     logf = f'{RES}/stage13_BLIND_RUN_LOG.json'; resf = f'{RES}/stage13_blind_results.json'
-    log = json.load(open(logf)); allres = json.load(open(resf)) if os.path.exists(resf) else {}
+    log = json.load(open(logf)) if os.path.exists(logf) else {}; allres = json.load(open(resf)) if os.path.exists(resf) else {}
     for n in NAMES:
         if (n in log) != verify:
             sys.exit(f'Refused: {n} has already had its one run on 2024-2026 (use verify).' if not verify else f'Nothing to verify for {n}.')
@@ -283,7 +283,7 @@ def run(verify=False):
         allres[name] = json.loads(payload)
         log[name] = dict(frozen_manifest='stage25b_frozen_manifest.json', frozen_sha256=hashlib.sha256(open(f'{RES}/stage25b_frozen_manifest.json', 'rb').read()).hexdigest(),
                          ran_on=str(pd.Timestamp.now()), blind_window=[L.BLIND_START, L.BLIND_END], blind_look_number=len(log) + 1,
-                         project_test_run_number=max(v.get('project_test_run_number', 0) for v in log.values()) + 1,
+                         project_test_run_number=max([v.get('project_test_run_number', 0) for v in log.values()] + [0]) + 1,
                          result_sha256=hashlib.sha256(payload.encode()).hexdigest(), gate_passed=False,
                          note="run at the owner's request (2026-12-02: 'and test on unseen years') without passing the gate")
         out[name] = t.assign(model=name)

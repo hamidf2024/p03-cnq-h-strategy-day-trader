@@ -16,6 +16,7 @@ Usage, after the owner refreshes the price files (python3 src/stage13_download_p
     python3 src/stage23_forward.py preregister      (once; refuses to overwrite)
     python3 src/stage23_forward.py score            (each month; appends to results/forward/forward_log.json)
     python3 src/stage23_forward.py check            (mechanics check on the existing data; writes nothing)
+    python3 src/stage23_forward.py addendum         (Stage 35, once: adds the Stage 25b models; refuses to overwrite)
 """
 import glob, hashlib, importlib, json, os, shutil, sys
 import numpy as np, pandas as pd
@@ -33,8 +34,13 @@ MODELS = [  # id, module, call, artefact, trade file written by that module
     ('Y20_lstm_campaign', 'stage20_blind', ('run',), 'stage20_frozen_Y20.pkl', 'stage20_blind_trades.csv'),
     ('Z20_regime_age_campaign', 'stage20_blind', ('run',), 'stage20_frozen_Z20.pkl', 'stage20_blind_trades.csv'),
     ('AA21_guarded_pyramid', 'stage21_blind', ('run',), 'stage21_frozen_AA21.pkl', 'stage21_blind_trades.csv'),
+    # added by the Stage 35 addendum (frozen in Stage 25b on 2026-12-02, before any forward data was scored)
+    ('AB25_vol_target_campaign', 'stage25b', ('run',), 'stage25b_frozen_manifest.json', 'stage25b_blind_trades.csv'),
+    ('AC25_capped_daily', 'stage25b', ('run',), 'stage25b_frozen_manifest.json', 'stage25b_blind_trades.csv'),
+    ('AD25_vol_sized', 'stage25b', ('run',), 'stage25b_frozen_manifest.json', 'stage25b_blind_trades.csv'),
 ]
-HOLD = {'R8_peer_fusion_stop5': 5, 'V16_sector_anchor': 10}            # others: 60 sessions
+ADDENDUM = ('AB25_vol_target_campaign', 'AC25_capped_daily', 'AD25_vol_sized')
+HOLD = {'R8_peer_fusion_stop5': 5, 'V16_sector_anchor': 10, 'AC25_capped_daily': 10}            # others: 60 sessions
 
 
 def sha(f):
@@ -54,11 +60,27 @@ def preregister():
     json.dump(reg, open(f, 'w'), indent=1); print('pre-registered', len(MODELS), 'models')
 
 
+def addendum():
+    """Stage 35: final freeze. Adds the three Stage 25b models to the forward test without touching the original record."""
+    f = f'{ROOT}/preregistration_addendum_stage35.json'
+    if os.path.exists(f):
+        sys.exit('Refused: the Stage 35 addendum already exists; it must not be changed.')
+    reg = json.load(open(f'{ROOT}/preregistration.json'))
+    add = [dict(id=m, artefact=a, sha256=sha(f'{EXP}/{a}'), base_artefacts={'stage20_frozen_Z20.pkl': sha(f'{EXP}/stage20_frozen_Z20.pkl'), 'stage21_frozen_AA21.pkl': sha(f'{EXP}/stage21_frozen_AA21.pkl')})
+           for m, _, _, a, _ in MODELS if m in ADDENDUM]
+    out = dict(registered_on=str(pd.Timestamp.now(tz='UTC')), stage=35, forward_start=FORWARD_START, minimum_horizon_months=12,
+               original_registration=dict(file='preregistration.json', registered_on=reg['registered_on'], sha256=sha(f'{ROOT}/preregistration.json')),
+               added_models=add, final_frozen_set=[m for m, *_ in MODELS],
+               note='Frozen in Stage 25b before any trade opened on or after the forward start had been scored. Stages 26-33 produced no model that passed its gate, so none is added. AD25 is scored per $1,000 of stake and breaks the 15% loss limit; it is followed but not ranked.',
+               goals=reg['goals'], reporting=reg['reporting'], rule=reg['rule'])
+    json.dump(out, open(f, 'w'), indent=1); print('addendum written:', [a['id'] for a in add])
+
+
 def run_model(mid, module, call, art, tradefile, work, last_day):
     import s13_lib as L
     os.environ['S13_OUT'] = work
     for k in list(sys.modules):
-        if k.startswith(('stage13_', 'stage14_', 'stage15_', 'stage16_', 'stage20_', 'stage21_', 's13_lib')):
+        if k.startswith(('stage13_', 'stage14_', 'stage15_', 'stage16_', 'stage20_', 'stage21_', 'stage24_', 'stage25', 's13_lib')):
             del sys.modules[k]
     L = importlib.import_module('s13_lib'); L.BLIND_END = str(pd.Timestamp(last_day).date())
     mod = importlib.import_module(module)
@@ -120,7 +142,10 @@ def score(check=False):
     if check:
         FORWARD_START = os.environ.get('S13_CHECK_START', '2026-09-01')
     entry = dict(scored_on=str(pd.Timestamp.now(tz='UTC')), forward_start=FORWARD_START, data_last_day=last_day, mechanics_check=check, models={})
+    only = [m for m in os.environ.get('S13_FORWARD_ONLY', '').split(',') if m]
     for mid, module, call, art, tf in MODELS:
+        if only and mid not in only:
+            continue
         t, err = run_model(mid, module, call, art, tf, work, last_day)
         entry['models'][mid] = dict(error=err) if t is None else summarise(t, last_day, HOLD.get(mid, 60))
         print(mid, entry['models'][mid] if t is None else {k: entry['models'][mid][k] for k in ('closed', 'open', 'G', 'WR')}, flush=True)
@@ -132,4 +157,4 @@ def score(check=False):
 
 if __name__ == '__main__':
     mode = sys.argv[1] if len(sys.argv) > 1 else ''
-    {'preregister': preregister, 'score': score, 'check': lambda: score(check=True)}.get(mode, lambda: print(__doc__))()
+    {'preregister': preregister, 'addendum': addendum, 'score': score, 'check': lambda: score(check=True)}.get(mode, lambda: print(__doc__))()
