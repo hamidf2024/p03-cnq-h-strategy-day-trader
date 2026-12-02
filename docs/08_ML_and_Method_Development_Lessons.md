@@ -1089,3 +1089,10 @@ nothing was run on 2024-2026.*
 - **More trades on one stock means weaker trades.** Looser entries, shorter holds
   and a price grid raised trades to 2-5 a month but cut profit per trade to about
   0-1% and raised losing months.
+
+## 27. Model AL addition (2026-12-02)
+
+- **A good 20-day forecast is not a good entry for a quick target.** The oil-lag
+  signal (rank correlation 0.33 with the next 20 sessions, 0.32 with model R)
+  made only +0.2-0.8% a trade as an entry for a +2.5-3% target; combined with
+  model R it added trades but not months of +5%.
