@@ -31,7 +31,9 @@ LEDGER = [
     ('Stage 15', 'research-list methods', 1640), ('Stage 16', 'model V (two families)', 72), ('Stage 17', 'model W', 48),
     ('Stage 18', 'one shot a month (model X)', 405), ('Stage 19', 'basket of six stocks', 384),
     ('Stage 20', '36 forecasts x 40 bench settings, RL', 1442), ('Stage 21', 'model AA and AA2', 120),
-    ('Stage 24', 'month accounting', 24), ('Stage 25', 'adaptive exits', 24), ('Stage 25b', 'checks, capped engine, sizing', 35)]
+    ('Stage 24', 'month accounting', 24), ('Stage 25', 'adaptive exits', 24), ('Stage 25b', 'checks, capped engine, sizing', 35),
+    ('Stage 26', 'EIA event engine', 24), ('Stage 27', 'second engine', 24), ('Stage 28', 'triple barrier + model-R twins', 36),
+    ('Stage 30', 'oil and risk filters', 24), ('Stage 32', 'tail filters', 16), ('Stage 33', 'option spreads (model-priced)', 24)]
 
 
 def main():
