@@ -1,0 +1,2109 @@
+{
+ "family": [
+  {
+   "measure": "semivar",
+   "level": 0.2,
+   "stop": "fix15"
+  },
+  {
+   "measure": "semivar",
+   "level": 0.2,
+   "stop": "evt"
+  },
+  {
+   "measure": "semivar",
+   "level": 0.33,
+   "stop": "fix15"
+  },
+  {
+   "measure": "semivar",
+   "level": 0.33,
+   "stop": "evt"
+  },
+  {
+   "measure": "evt",
+   "level": 0.2,
+   "stop": "fix15"
+  },
+  {
+   "measure": "evt",
+   "level": 0.2,
+   "stop": "evt"
+  },
+  {
+   "measure": "evt",
+   "level": 0.33,
+   "stop": "fix15"
+  },
+  {
+   "measure": "evt",
+   "level": 0.33,
+   "stop": "evt"
+  },
+  {
+   "measure": "drawdown",
+   "level": 0.2,
+   "stop": "fix15"
+  },
+  {
+   "measure": "drawdown",
+   "level": 0.2,
+   "stop": "evt"
+  },
+  {
+   "measure": "drawdown",
+   "level": 0.33,
+   "stop": "fix15"
+  },
+  {
+   "measure": "drawdown",
+   "level": 0.33,
+   "stop": "evt"
+  },
+  {
+   "measure": "jumps",
+   "level": 1,
+   "stop": "fix15"
+  },
+  {
+   "measure": "jumps",
+   "level": 1,
+   "stop": "evt"
+  },
+  {
+   "measure": "jumps",
+   "level": 2,
+   "stop": "fix15"
+  },
+  {
+   "measure": "jumps",
+   "level": 2,
+   "stop": "evt"
+  }
+ ],
+ "references": {
+  "M": 0.152,
+  "Z": 0.5617
+ },
+ "Z_G": 2.129,
+ "n_trials": 20213,
+ "settings": {
+  "{\"level\": 0.2, \"measure\": \"semivar\", \"stop\": \"fix15\"}": {
+   "n": 54,
+   "G": 2.096,
+   "WR": 94.4,
+   "S": [
+    7,
+    8,
+    10
+   ],
+   "GM5": [
+    7,
+    8,
+    10
+   ],
+   "losing_months": [
+    2,
+    0,
+    0
+   ],
+   "worst_month": [
+    -30.0,
+    6.0,
+    6.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.009,
+    3.166,
+    3.119
+   ],
+   "years_all_four": 2,
+   "p_year": {
+    "p_all_four": 0.533,
+    "p_g_wr_s": 0.7035,
+    "p_each": {
+     "G": 0.7528,
+     "WR": 1.0,
+     "S": 0.8858,
+     "GM": 0.533
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.489,
+    "sr_annual": 1.694,
+    "skew": -3.581,
+    "kurtosis": 16.167,
+    "psr_above_zero": 0.9227,
+    "sr_benchmark_from_trials": 0.7408,
+    "dsr": 0.2318,
+    "months": 32,
+    "trials": 20213
+   },
+   "kept_vs_removed": {
+    "2021": [
+     0.01,
+     null
+    ],
+    "2022": [
+     3.17,
+     3.0
+    ],
+    "2023": [
+     3.12,
+     null
+    ]
+   },
+   "removed": 2,
+   "removed_G": 3.0,
+   "peers": {
+    "CNQ": {
+     "G": 2.096,
+     "l1_years": 2
+    },
+    "SU": {
+     "G": 2.002,
+     "l1_years": 2
+    },
+    "CVE": {
+     "G": 1.29,
+     "l1_years": 1
+    },
+    "IMO": {
+     "G": 1.738,
+     "l1_years": 1
+    },
+    "XOM": {
+     "G": 0.723,
+     "l1_years": 1
+    },
+    "CVX": {
+     "G": 0.22,
+     "l1_years": 1
+    }
+   },
+   "peer_l1_stock_years": 8,
+   "shift": {
+    "G": 1.747,
+    "l1_years": 1
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  },
+  "{\"level\": 0.2, \"measure\": \"semivar\", \"stop\": \"evt\"}": {
+   "n": 54,
+   "G": 2.096,
+   "WR": 94.4,
+   "S": [
+    7,
+    8,
+    10
+   ],
+   "GM5": [
+    7,
+    8,
+    10
+   ],
+   "losing_months": [
+    2,
+    0,
+    0
+   ],
+   "worst_month": [
+    -30.0,
+    6.0,
+    6.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.009,
+    3.166,
+    3.119
+   ],
+   "years_all_four": 2,
+   "p_year": {
+    "p_all_four": 0.533,
+    "p_g_wr_s": 0.7035,
+    "p_each": {
+     "G": 0.7528,
+     "WR": 1.0,
+     "S": 0.8858,
+     "GM": 0.533
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.489,
+    "sr_annual": 1.694,
+    "skew": -3.581,
+    "kurtosis": 16.167,
+    "psr_above_zero": 0.9227,
+    "sr_benchmark_from_trials": 0.7408,
+    "dsr": 0.2318,
+    "months": 32,
+    "trials": 20213
+   },
+   "kept_vs_removed": {
+    "2021": [
+     0.01,
+     null
+    ],
+    "2022": [
+     3.17,
+     3.0
+    ],
+    "2023": [
+     3.12,
+     null
+    ]
+   },
+   "removed": 2,
+   "removed_G": 3.0,
+   "peers": {
+    "CNQ": {
+     "G": 2.096,
+     "l1_years": 2
+    },
+    "SU": {
+     "G": 2.002,
+     "l1_years": 2
+    },
+    "CVE": {
+     "G": 1.29,
+     "l1_years": 1
+    },
+    "IMO": {
+     "G": 1.738,
+     "l1_years": 1
+    },
+    "XOM": {
+     "G": 0.746,
+     "l1_years": 1
+    },
+    "CVX": {
+     "G": 0.438,
+     "l1_years": 1
+    }
+   },
+   "peer_l1_stock_years": 8,
+   "shift": {
+    "G": 1.747,
+    "l1_years": 1
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  },
+  "{\"level\": 0.33, \"measure\": \"semivar\", \"stop\": \"fix15\"}": {
+   "n": 44,
+   "G": 1.864,
+   "WR": 93.2,
+   "S": [
+    4,
+    7,
+    9
+   ],
+   "GM5": [
+    4,
+    7,
+    9
+   ],
+   "losing_months": [
+    2,
+    0,
+    0
+   ],
+   "worst_month": [
+    -30.0,
+    6.0,
+    6.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    -1.523,
+    3.135,
+    3.133
+   ],
+   "years_all_four": 1,
+   "p_year": {
+    "p_all_four": 0.347,
+    "p_g_wr_s": 0.4402,
+    "p_each": {
+     "G": 0.7135,
+     "WR": 1.0,
+     "S": 0.4995,
+     "GM": 0.347
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.3547,
+    "sr_annual": 1.229,
+    "skew": -3.211,
+    "kurtosis": 14.396,
+    "psr_above_zero": 0.8914,
+    "sr_benchmark_from_trials": 0.7408,
+    "dsr": 0.0896,
+    "months": 32,
+    "trials": 20213
+   },
+   "kept_vs_removed": {
+    "2021": [
+     -1.52,
+     3.08
+    ],
+    "2022": [
+     3.14,
+     3.19
+    ],
+    "2023": [
+     3.13,
+     3.0
+    ]
+   },
+   "removed": 12,
+   "removed_G": 3.101,
+   "peers": {
+    "CNQ": {
+     "G": 1.864,
+     "l1_years": 1
+    },
+    "SU": {
+     "G": 1.919,
+     "l1_years": 2
+    },
+    "CVE": {
+     "G": 1.141,
+     "l1_years": 1
+    },
+    "IMO": {
+     "G": 2.547,
+     "l1_years": 1
+    },
+    "XOM": {
+     "G": 0.262,
+     "l1_years": 1
+    },
+    "CVX": {
+     "G": 0.104,
+     "l1_years": 1
+    }
+   },
+   "peer_l1_stock_years": 7,
+   "shift": {
+    "G": 1.452,
+    "l1_years": 0
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  },
+  "{\"level\": 0.33, \"measure\": \"semivar\", \"stop\": \"evt\"}": {
+   "n": 44,
+   "G": 1.864,
+   "WR": 93.2,
+   "S": [
+    4,
+    7,
+    9
+   ],
+   "GM5": [
+    4,
+    7,
+    9
+   ],
+   "losing_months": [
+    2,
+    0,
+    0
+   ],
+   "worst_month": [
+    -30.0,
+    6.0,
+    6.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    -1.523,
+    3.135,
+    3.133
+   ],
+   "years_all_four": 1,
+   "p_year": {
+    "p_all_four": 0.347,
+    "p_g_wr_s": 0.4402,
+    "p_each": {
+     "G": 0.7135,
+     "WR": 1.0,
+     "S": 0.4995,
+     "GM": 0.347
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.3547,
+    "sr_annual": 1.229,
+    "skew": -3.211,
+    "kurtosis": 14.396,
+    "psr_above_zero": 0.8914,
+    "sr_benchmark_from_trials": 0.7408,
+    "dsr": 0.0896,
+    "months": 32,
+    "trials": 20213
+   },
+   "kept_vs_removed": {
+    "2021": [
+     -1.52,
+     3.08
+    ],
+    "2022": [
+     3.14,
+     3.19
+    ],
+    "2023": [
+     3.13,
+     3.0
+    ]
+   },
+   "removed": 12,
+   "removed_G": 3.101,
+   "peers": {
+    "CNQ": {
+     "G": 1.864,
+     "l1_years": 1
+    },
+    "SU": {
+     "G": 1.919,
+     "l1_years": 2
+    },
+    "CVE": {
+     "G": 1.141,
+     "l1_years": 1
+    },
+    "IMO": {
+     "G": 2.547,
+     "l1_years": 1
+    },
+    "XOM": {
+     "G": 0.29,
+     "l1_years": 1
+    },
+    "CVX": {
+     "G": 0.331,
+     "l1_years": 1
+    }
+   },
+   "peer_l1_stock_years": 7,
+   "shift": {
+    "G": 1.452,
+    "l1_years": 0
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  },
+  "{\"level\": 0.2, \"measure\": \"evt\", \"stop\": \"fix15\"}": {
+   "n": 48,
+   "G": 1.944,
+   "WR": 93.8,
+   "S": [
+    7,
+    6,
+    9
+   ],
+   "GM5": [
+    7,
+    6,
+    9
+   ],
+   "losing_months": [
+    2,
+    0,
+    0
+   ],
+   "worst_month": [
+    -30.0,
+    6.0,
+    6.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.009,
+    3.063,
+    3.133
+   ],
+   "years_all_four": 1,
+   "p_year": {
+    "p_all_four": 0.3915,
+    "p_g_wr_s": 0.5238,
+    "p_each": {
+     "G": 0.7332,
+     "WR": 1.0,
+     "S": 0.6635,
+     "GM": 0.3915
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.4038,
+    "sr_annual": 1.399,
+    "skew": -3.359,
+    "kurtosis": 15.065,
+    "psr_above_zero": 0.9055,
+    "sr_benchmark_from_trials": 0.7408,
+    "dsr": 0.1365,
+    "months": 32,
+    "trials": 20213
+   },
+   "kept_vs_removed": {
+    "2021": [
+     0.01,
+     null
+    ],
+    "2022": [
+     3.06,
+     3.32
+    ],
+    "2023": [
+     3.13,
+     3.0
+    ]
+   },
+   "removed": 8,
+   "removed_G": 3.236,
+   "peers": {
+    "CNQ": {
+     "G": 1.944,
+     "l1_years": 1
+    },
+    "SU": {
+     "G": 1.962,
+     "l1_years": 1
+    },
+    "CVE": {
+     "G": 1.13,
+     "l1_years": 1
+    },
+    "IMO": {
+     "G": 2.188,
+     "l1_years": 1
+    },
+    "XOM": {
+     "G": 1.245,
+     "l1_years": 1
+    },
+    "CVX": {
+     "G": 0.243,
+     "l1_years": 1
+    }
+   },
+   "peer_l1_stock_years": 6,
+   "shift": {
+    "G": 1.534,
+    "l1_years": 0
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  },
+  "{\"level\": 0.2, \"measure\": \"evt\", \"stop\": \"evt\"}": {
+   "n": 48,
+   "G": 1.944,
+   "WR": 93.8,
+   "S": [
+    7,
+    6,
+    9
+   ],
+   "GM5": [
+    7,
+    6,
+    9
+   ],
+   "losing_months": [
+    2,
+    0,
+    0
+   ],
+   "worst_month": [
+    -30.0,
+    6.0,
+    6.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.009,
+    3.063,
+    3.133
+   ],
+   "years_all_four": 1,
+   "p_year": {
+    "p_all_four": 0.3915,
+    "p_g_wr_s": 0.5238,
+    "p_each": {
+     "G": 0.7332,
+     "WR": 1.0,
+     "S": 0.6635,
+     "GM": 0.3915
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.4038,
+    "sr_annual": 1.399,
+    "skew": -3.359,
+    "kurtosis": 15.065,
+    "psr_above_zero": 0.9055,
+    "sr_benchmark_from_trials": 0.7408,
+    "dsr": 0.1365,
+    "months": 32,
+    "trials": 20213
+   },
+   "kept_vs_removed": {
+    "2021": [
+     0.01,
+     null
+    ],
+    "2022": [
+     3.06,
+     3.32
+    ],
+    "2023": [
+     3.13,
+     3.0
+    ]
+   },
+   "removed": 8,
+   "removed_G": 3.236,
+   "peers": {
+    "CNQ": {
+     "G": 1.944,
+     "l1_years": 1
+    },
+    "SU": {
+     "G": 1.962,
+     "l1_years": 1
+    },
+    "CVE": {
+     "G": 1.13,
+     "l1_years": 1
+    },
+    "IMO": {
+     "G": 2.188,
+     "l1_years": 1
+    },
+    "XOM": {
+     "G": 1.245,
+     "l1_years": 1
+    },
+    "CVX": {
+     "G": 0.516,
+     "l1_years": 1
+    }
+   },
+   "peer_l1_stock_years": 6,
+   "shift": {
+    "G": 1.534,
+    "l1_years": 0
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  },
+  "{\"level\": 0.33, \"measure\": \"evt\", \"stop\": \"fix15\"}": {
+   "n": 42,
+   "G": 1.778,
+   "WR": 92.9,
+   "S": [
+    7,
+    5,
+    7
+   ],
+   "GM5": [
+    7,
+    5,
+    7
+   ],
+   "losing_months": [
+    2,
+    0,
+    0
+   ],
+   "worst_month": [
+    -30.0,
+    6.0,
+    6.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.009,
+    3.076,
+    3.124
+   ],
+   "years_all_four": 1,
+   "p_year": {
+    "p_all_four": 0.2732,
+    "p_g_wr_s": 0.371,
+    "p_each": {
+     "G": 0.7018,
+     "WR": 0.9965,
+     "S": 0.4802,
+     "GM": 0.2732
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.325,
+    "sr_annual": 1.126,
+    "skew": -3.185,
+    "kurtosis": 14.319,
+    "psr_above_zero": 0.8792,
+    "sr_benchmark_from_trials": 0.7408,
+    "dsr": 0.067,
+    "months": 32,
+    "trials": 20213
+   },
+   "kept_vs_removed": {
+    "2021": [
+     0.01,
+     null
+    ],
+    "2022": [
+     3.08,
+     3.24
+    ],
+    "2023": [
+     3.12,
+     3.11
+    ]
+   },
+   "removed": 14,
+   "removed_G": 3.181,
+   "peers": {
+    "CNQ": {
+     "G": 1.778,
+     "l1_years": 1
+    },
+    "SU": {
+     "G": 1.743,
+     "l1_years": 0
+    },
+    "CVE": {
+     "G": 1.668,
+     "l1_years": 0
+    },
+    "IMO": {
+     "G": 2.188,
+     "l1_years": 1
+    },
+    "XOM": {
+     "G": 1.086,
+     "l1_years": 0
+    },
+    "CVX": {
+     "G": 0.288,
+     "l1_years": 1
+    }
+   },
+   "peer_l1_stock_years": 3,
+   "shift": {
+    "G": 1.725,
+    "l1_years": 1
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  },
+  "{\"level\": 0.33, \"measure\": \"evt\", \"stop\": \"evt\"}": {
+   "n": 42,
+   "G": 1.778,
+   "WR": 92.9,
+   "S": [
+    7,
+    5,
+    7
+   ],
+   "GM5": [
+    7,
+    5,
+    7
+   ],
+   "losing_months": [
+    2,
+    0,
+    0
+   ],
+   "worst_month": [
+    -30.0,
+    6.0,
+    6.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.009,
+    3.076,
+    3.124
+   ],
+   "years_all_four": 1,
+   "p_year": {
+    "p_all_four": 0.2732,
+    "p_g_wr_s": 0.371,
+    "p_each": {
+     "G": 0.7018,
+     "WR": 0.9965,
+     "S": 0.4802,
+     "GM": 0.2732
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.325,
+    "sr_annual": 1.126,
+    "skew": -3.185,
+    "kurtosis": 14.319,
+    "psr_above_zero": 0.8792,
+    "sr_benchmark_from_trials": 0.7408,
+    "dsr": 0.067,
+    "months": 32,
+    "trials": 20213
+   },
+   "kept_vs_removed": {
+    "2021": [
+     0.01,
+     null
+    ],
+    "2022": [
+     3.08,
+     3.24
+    ],
+    "2023": [
+     3.12,
+     3.11
+    ]
+   },
+   "removed": 14,
+   "removed_G": 3.181,
+   "peers": {
+    "CNQ": {
+     "G": 1.778,
+     "l1_years": 1
+    },
+    "SU": {
+     "G": 1.743,
+     "l1_years": 0
+    },
+    "CVE": {
+     "G": 1.668,
+     "l1_years": 0
+    },
+    "IMO": {
+     "G": 2.188,
+     "l1_years": 1
+    },
+    "XOM": {
+     "G": 1.086,
+     "l1_years": 0
+    },
+    "CVX": {
+     "G": 0.575,
+     "l1_years": 1
+    }
+   },
+   "peer_l1_stock_years": 3,
+   "shift": {
+    "G": 1.725,
+    "l1_years": 1
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  },
+  "{\"level\": 0.2, \"measure\": \"drawdown\", \"stop\": \"fix15\"}": {
+   "n": 48,
+   "G": 1.944,
+   "WR": 93.8,
+   "S": [
+    6,
+    6,
+    10
+   ],
+   "GM5": [
+    6,
+    6,
+    10
+   ],
+   "losing_months": [
+    2,
+    0,
+    0
+   ],
+   "worst_month": [
+    -30.0,
+    6.0,
+    6.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    -0.364,
+    3.063,
+    3.119
+   ],
+   "years_all_four": 1,
+   "p_year": {
+    "p_all_four": 0.4123,
+    "p_g_wr_s": 0.5387,
+    "p_each": {
+     "G": 0.723,
+     "WR": 1.0,
+     "S": 0.6562,
+     "GM": 0.4122
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.4038,
+    "sr_annual": 1.399,
+    "skew": -3.359,
+    "kurtosis": 15.065,
+    "psr_above_zero": 0.9055,
+    "sr_benchmark_from_trials": 0.7408,
+    "dsr": 0.1365,
+    "months": 32,
+    "trials": 20213
+   },
+   "kept_vs_removed": {
+    "2021": [
+     -0.36,
+     3.0
+    ],
+    "2022": [
+     3.06,
+     3.32
+    ],
+    "2023": [
+     3.12,
+     null
+    ]
+   },
+   "removed": 8,
+   "removed_G": 3.236,
+   "peers": {
+    "CNQ": {
+     "G": 1.944,
+     "l1_years": 1
+    },
+    "SU": {
+     "G": 1.967,
+     "l1_years": 2
+    },
+    "CVE": {
+     "G": 1.281,
+     "l1_years": 1
+    },
+    "IMO": {
+     "G": 2.547,
+     "l1_years": 1
+    },
+    "XOM": {
+     "G": 0.287,
+     "l1_years": 0
+    },
+    "CVX": {
+     "G": 0.034,
+     "l1_years": 0
+    }
+   },
+   "peer_l1_stock_years": 5,
+   "shift": {
+    "G": 1.534,
+    "l1_years": 0
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  },
+  "{\"level\": 0.2, \"measure\": \"drawdown\", \"stop\": \"evt\"}": {
+   "n": 48,
+   "G": 1.944,
+   "WR": 93.8,
+   "S": [
+    6,
+    6,
+    10
+   ],
+   "GM5": [
+    6,
+    6,
+    10
+   ],
+   "losing_months": [
+    2,
+    0,
+    0
+   ],
+   "worst_month": [
+    -30.0,
+    6.0,
+    6.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    -0.364,
+    3.063,
+    3.119
+   ],
+   "years_all_four": 1,
+   "p_year": {
+    "p_all_four": 0.4123,
+    "p_g_wr_s": 0.5387,
+    "p_each": {
+     "G": 0.723,
+     "WR": 1.0,
+     "S": 0.6562,
+     "GM": 0.4122
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.4038,
+    "sr_annual": 1.399,
+    "skew": -3.359,
+    "kurtosis": 15.065,
+    "psr_above_zero": 0.9055,
+    "sr_benchmark_from_trials": 0.7408,
+    "dsr": 0.1365,
+    "months": 32,
+    "trials": 20213
+   },
+   "kept_vs_removed": {
+    "2021": [
+     -0.36,
+     3.0
+    ],
+    "2022": [
+     3.06,
+     3.32
+    ],
+    "2023": [
+     3.12,
+     null
+    ]
+   },
+   "removed": 8,
+   "removed_G": 3.236,
+   "peers": {
+    "CNQ": {
+     "G": 1.944,
+     "l1_years": 1
+    },
+    "SU": {
+     "G": 1.967,
+     "l1_years": 2
+    },
+    "CVE": {
+     "G": 1.281,
+     "l1_years": 1
+    },
+    "IMO": {
+     "G": 2.547,
+     "l1_years": 1
+    },
+    "XOM": {
+     "G": 0.315,
+     "l1_years": 0
+    },
+    "CVX": {
+     "G": 0.262,
+     "l1_years": 0
+    }
+   },
+   "peer_l1_stock_years": 5,
+   "shift": {
+    "G": 1.534,
+    "l1_years": 0
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  },
+  "{\"level\": 0.33, \"measure\": \"drawdown\", \"stop\": \"fix15\"}": {
+   "n": 44,
+   "G": 1.848,
+   "WR": 93.2,
+   "S": [
+    5,
+    6,
+    9
+   ],
+   "GM5": [
+    5,
+    6,
+    9
+   ],
+   "losing_months": [
+    2,
+    0,
+    0
+   ],
+   "worst_month": [
+    -30.0,
+    6.0,
+    6.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    -0.845,
+    3.063,
+    3.133
+   ],
+   "years_all_four": 1,
+   "p_year": {
+    "p_all_four": 0.3485,
+    "p_g_wr_s": 0.4422,
+    "p_each": {
+     "G": 0.6998,
+     "WR": 0.9982,
+     "S": 0.5098,
+     "GM": 0.3485
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.3526,
+    "sr_annual": 1.221,
+    "skew": -3.23,
+    "kurtosis": 14.487,
+    "psr_above_zero": 0.8902,
+    "sr_benchmark_from_trials": 0.7408,
+    "dsr": 0.0883,
+    "months": 32,
+    "trials": 20213
+   },
+   "kept_vs_removed": {
+    "2021": [
+     -0.84,
+     3.0
+    ],
+    "2022": [
+     3.06,
+     3.32
+    ],
+    "2023": [
+     3.13,
+     3.0
+    ]
+   },
+   "removed": 12,
+   "removed_G": 3.158,
+   "peers": {
+    "CNQ": {
+     "G": 1.848,
+     "l1_years": 1
+    },
+    "SU": {
+     "G": 1.87,
+     "l1_years": 2
+    },
+    "CVE": {
+     "G": 1.132,
+     "l1_years": 1
+    },
+    "IMO": {
+     "G": 3.139,
+     "l1_years": 0
+    },
+    "XOM": {
+     "G": 0.392,
+     "l1_years": 0
+    },
+    "CVX": {
+     "G": 0.114,
+     "l1_years": 0
+    }
+   },
+   "peer_l1_stock_years": 4,
+   "shift": {
+    "G": 1.401,
+    "l1_years": 0
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  },
+  "{\"level\": 0.33, \"measure\": \"drawdown\", \"stop\": \"evt\"}": {
+   "n": 44,
+   "G": 1.848,
+   "WR": 93.2,
+   "S": [
+    5,
+    6,
+    9
+   ],
+   "GM5": [
+    5,
+    6,
+    9
+   ],
+   "losing_months": [
+    2,
+    0,
+    0
+   ],
+   "worst_month": [
+    -30.0,
+    6.0,
+    6.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    -0.845,
+    3.063,
+    3.133
+   ],
+   "years_all_four": 1,
+   "p_year": {
+    "p_all_four": 0.3485,
+    "p_g_wr_s": 0.4422,
+    "p_each": {
+     "G": 0.6998,
+     "WR": 0.9982,
+     "S": 0.5098,
+     "GM": 0.3485
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.3526,
+    "sr_annual": 1.221,
+    "skew": -3.23,
+    "kurtosis": 14.487,
+    "psr_above_zero": 0.8902,
+    "sr_benchmark_from_trials": 0.7408,
+    "dsr": 0.0883,
+    "months": 32,
+    "trials": 20213
+   },
+   "kept_vs_removed": {
+    "2021": [
+     -0.84,
+     3.0
+    ],
+    "2022": [
+     3.06,
+     3.32
+    ],
+    "2023": [
+     3.13,
+     3.0
+    ]
+   },
+   "removed": 12,
+   "removed_G": 3.158,
+   "peers": {
+    "CNQ": {
+     "G": 1.848,
+     "l1_years": 1
+    },
+    "SU": {
+     "G": 1.87,
+     "l1_years": 2
+    },
+    "CVE": {
+     "G": 1.132,
+     "l1_years": 1
+    },
+    "IMO": {
+     "G": 3.139,
+     "l1_years": 0
+    },
+    "XOM": {
+     "G": 0.421,
+     "l1_years": 0
+    },
+    "CVX": {
+     "G": 0.374,
+     "l1_years": 0
+    }
+   },
+   "peer_l1_stock_years": 4,
+   "shift": {
+    "G": 1.401,
+    "l1_years": 0
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  },
+  "{\"level\": 1, \"measure\": \"jumps\", \"stop\": \"fix15\"}": {
+   "n": 52,
+   "G": 2.062,
+   "WR": 94.2,
+   "S": [
+    7,
+    9,
+    8
+   ],
+   "GM5": [
+    7,
+    9,
+    8
+   ],
+   "losing_months": [
+    2,
+    0,
+    0
+   ],
+   "worst_month": [
+    -30.0,
+    6.0,
+    6.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.009,
+    3.147,
+    3.149
+   ],
+   "years_all_four": 2,
+   "p_year": {
+    "p_all_four": 0.5138,
+    "p_g_wr_s": 0.6747,
+    "p_each": {
+     "G": 0.7475,
+     "WR": 1.0,
+     "S": 0.8438,
+     "GM": 0.5138
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.4623,
+    "sr_annual": 1.602,
+    "skew": -3.49,
+    "kurtosis": 15.692,
+    "psr_above_zero": 0.9187,
+    "sr_benchmark_from_trials": 0.7408,
+    "dsr": 0.2002,
+    "months": 32,
+    "trials": 20213
+   },
+   "kept_vs_removed": {
+    "2021": [
+     0.01,
+     null
+    ],
+    "2022": [
+     3.15,
+     null
+    ],
+    "2023": [
+     3.15,
+     3.0
+    ]
+   },
+   "removed": 4,
+   "removed_G": 3.0,
+   "peers": {
+    "CNQ": {
+     "G": 2.062,
+     "l1_years": 2
+    },
+    "SU": {
+     "G": 2.179,
+     "l1_years": 2
+    },
+    "CVE": {
+     "G": 1.361,
+     "l1_years": 1
+    },
+    "IMO": {
+     "G": 1.798,
+     "l1_years": 1
+    },
+    "XOM": {
+     "G": 0.809,
+     "l1_years": 1
+    },
+    "CVX": {
+     "G": 0.814,
+     "l1_years": 1
+    }
+   },
+   "peer_l1_stock_years": 8,
+   "shift": {
+    "G": 1.699,
+    "l1_years": 1
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  },
+  "{\"level\": 1, \"measure\": \"jumps\", \"stop\": \"evt\"}": {
+   "n": 52,
+   "G": 2.062,
+   "WR": 94.2,
+   "S": [
+    7,
+    9,
+    8
+   ],
+   "GM5": [
+    7,
+    9,
+    8
+   ],
+   "losing_months": [
+    2,
+    0,
+    0
+   ],
+   "worst_month": [
+    -30.0,
+    6.0,
+    6.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.009,
+    3.147,
+    3.149
+   ],
+   "years_all_four": 2,
+   "p_year": {
+    "p_all_four": 0.5138,
+    "p_g_wr_s": 0.6747,
+    "p_each": {
+     "G": 0.7475,
+     "WR": 1.0,
+     "S": 0.8438,
+     "GM": 0.5138
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.4623,
+    "sr_annual": 1.602,
+    "skew": -3.49,
+    "kurtosis": 15.692,
+    "psr_above_zero": 0.9187,
+    "sr_benchmark_from_trials": 0.7408,
+    "dsr": 0.2002,
+    "months": 32,
+    "trials": 20213
+   },
+   "kept_vs_removed": {
+    "2021": [
+     0.01,
+     null
+    ],
+    "2022": [
+     3.15,
+     null
+    ],
+    "2023": [
+     3.15,
+     3.0
+    ]
+   },
+   "removed": 4,
+   "removed_G": 3.0,
+   "peers": {
+    "CNQ": {
+     "G": 2.062,
+     "l1_years": 2
+    },
+    "SU": {
+     "G": 2.179,
+     "l1_years": 2
+    },
+    "CVE": {
+     "G": 1.361,
+     "l1_years": 1
+    },
+    "IMO": {
+     "G": 1.798,
+     "l1_years": 1
+    },
+    "XOM": {
+     "G": 0.831,
+     "l1_years": 1
+    },
+    "CVX": {
+     "G": 1.033,
+     "l1_years": 1
+    }
+   },
+   "peer_l1_stock_years": 8,
+   "shift": {
+    "G": 1.699,
+    "l1_years": 1
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  },
+  "{\"level\": 2, \"measure\": \"jumps\", \"stop\": \"fix15\"}": {
+   "n": 56,
+   "G": 2.129,
+   "WR": 94.6,
+   "S": [
+    7,
+    9,
+    10
+   ],
+   "GM5": [
+    7,
+    9,
+    10
+   ],
+   "losing_months": [
+    2,
+    0,
+    0
+   ],
+   "worst_month": [
+    -30.0,
+    6.0,
+    6.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.009,
+    3.147,
+    3.119
+   ],
+   "years_all_four": 2,
+   "p_year": {
+    "p_all_four": 0.5617,
+    "p_g_wr_s": 0.7432,
+    "p_each": {
+     "G": 0.7568,
+     "WR": 1.0,
+     "S": 0.9415,
+     "GM": 0.5618
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.5161,
+    "sr_annual": 1.788,
+    "skew": -3.68,
+    "kurtosis": 16.702,
+    "psr_above_zero": 0.926,
+    "sr_benchmark_from_trials": 0.7408,
+    "dsr": 0.2644,
+    "months": 32,
+    "trials": 20213
+   },
+   "kept_vs_removed": {
+    "2021": [
+     0.01,
+     null
+    ],
+    "2022": [
+     3.15,
+     null
+    ],
+    "2023": [
+     3.12,
+     null
+    ]
+   },
+   "removed": 0,
+   "removed_G": null,
+   "peers": {
+    "CNQ": {
+     "G": 2.129,
+     "l1_years": 2
+    },
+    "SU": {
+     "G": 2.179,
+     "l1_years": 2
+    },
+    "CVE": {
+     "G": 1.541,
+     "l1_years": 1
+    },
+    "IMO": {
+     "G": 1.902,
+     "l1_years": 1
+    },
+    "XOM": {
+     "G": 0.903,
+     "l1_years": 1
+    },
+    "CVX": {
+     "G": 0.608,
+     "l1_years": 2
+    }
+   },
+   "peer_l1_stock_years": 9,
+   "shift": {
+    "G": 1.792,
+    "l1_years": 1
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  },
+  "{\"level\": 2, \"measure\": \"jumps\", \"stop\": \"evt\"}": {
+   "n": 56,
+   "G": 2.129,
+   "WR": 94.6,
+   "S": [
+    7,
+    9,
+    10
+   ],
+   "GM5": [
+    7,
+    9,
+    10
+   ],
+   "losing_months": [
+    2,
+    0,
+    0
+   ],
+   "worst_month": [
+    -30.0,
+    6.0,
+    6.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.009,
+    3.147,
+    3.119
+   ],
+   "years_all_four": 2,
+   "p_year": {
+    "p_all_four": 0.5617,
+    "p_g_wr_s": 0.7432,
+    "p_each": {
+     "G": 0.7568,
+     "WR": 1.0,
+     "S": 0.9415,
+     "GM": 0.5618
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.5161,
+    "sr_annual": 1.788,
+    "skew": -3.68,
+    "kurtosis": 16.702,
+    "psr_above_zero": 0.926,
+    "sr_benchmark_from_trials": 0.7408,
+    "dsr": 0.2644,
+    "months": 32,
+    "trials": 20213
+   },
+   "kept_vs_removed": {
+    "2021": [
+     0.01,
+     null
+    ],
+    "2022": [
+     3.15,
+     null
+    ],
+    "2023": [
+     3.12,
+     null
+    ]
+   },
+   "removed": 0,
+   "removed_G": null,
+   "peers": {
+    "CNQ": {
+     "G": 2.129,
+     "l1_years": 2
+    },
+    "SU": {
+     "G": 2.179,
+     "l1_years": 2
+    },
+    "CVE": {
+     "G": 1.541,
+     "l1_years": 1
+    },
+    "IMO": {
+     "G": 1.902,
+     "l1_years": 1
+    },
+    "XOM": {
+     "G": 0.925,
+     "l1_years": 1
+    },
+    "CVX": {
+     "G": 0.796,
+     "l1_years": 2
+    }
+   },
+   "peer_l1_stock_years": 9,
+   "shift": {
+    "G": 1.792,
+    "l1_years": 1
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  }
+ },
+ "pbo": {
+  "pbo": 0.1429,
+  "combinations": 70,
+  "configurations": 16,
+  "months": 32,
+  "logit_median": 1.022
+ },
+ "reality_check": {
+  "best": "{\"level\": 2, \"measure\": \"jumps\", \"stop\": \"fix15\"}",
+  "best_mean_monthly": 3.725,
+  "p_value": 0.0,
+  "configurations": 16
+ },
+ "summary": {
+  "passes": 0,
+  "gate_A": 0,
+  "gate_E": 0,
+  "floor_all_years": 0,
+  "best_p4": 0.5617,
+  "Z_p4": 0.5617,
+  "pbo": 0.1429
+ },
+ "closest": [
+  {
+   "setting": "{\"level\": 2, \"measure\": \"jumps\", \"stop\": \"fix15\"}",
+   "n": 56,
+   "G": 2.129,
+   "WR": 94.6,
+   "S": [
+    7,
+    9,
+    10
+   ],
+   "GM5": [
+    7,
+    9,
+    10
+   ],
+   "losing_months": [
+    2,
+    0,
+    0
+   ],
+   "worst_month": [
+    -30.0,
+    6.0,
+    6.0
+   ],
+   "years_all_four": 2,
+   "p_year": {
+    "p_all_four": 0.5617,
+    "p_g_wr_s": 0.7432,
+    "p_each": {
+     "G": 0.7568,
+     "WR": 1.0,
+     "S": 0.9415,
+     "GM": 0.5618
+    }
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   },
+   "peer_l1_stock_years": 9,
+   "shift": {
+    "G": 1.792,
+    "l1_years": 1
+   }
+  },
+  {
+   "setting": "{\"level\": 2, \"measure\": \"jumps\", \"stop\": \"evt\"}",
+   "n": 56,
+   "G": 2.129,
+   "WR": 94.6,
+   "S": [
+    7,
+    9,
+    10
+   ],
+   "GM5": [
+    7,
+    9,
+    10
+   ],
+   "losing_months": [
+    2,
+    0,
+    0
+   ],
+   "worst_month": [
+    -30.0,
+    6.0,
+    6.0
+   ],
+   "years_all_four": 2,
+   "p_year": {
+    "p_all_four": 0.5617,
+    "p_g_wr_s": 0.7432,
+    "p_each": {
+     "G": 0.7568,
+     "WR": 1.0,
+     "S": 0.9415,
+     "GM": 0.5618
+    }
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   },
+   "peer_l1_stock_years": 9,
+   "shift": {
+    "G": 1.792,
+    "l1_years": 1
+   }
+  },
+  {
+   "setting": "{\"level\": 0.2, \"measure\": \"semivar\", \"stop\": \"fix15\"}",
+   "n": 54,
+   "G": 2.096,
+   "WR": 94.4,
+   "S": [
+    7,
+    8,
+    10
+   ],
+   "GM5": [
+    7,
+    8,
+    10
+   ],
+   "losing_months": [
+    2,
+    0,
+    0
+   ],
+   "worst_month": [
+    -30.0,
+    6.0,
+    6.0
+   ],
+   "years_all_four": 2,
+   "p_year": {
+    "p_all_four": 0.533,
+    "p_g_wr_s": 0.7035,
+    "p_each": {
+     "G": 0.7528,
+     "WR": 1.0,
+     "S": 0.8858,
+     "GM": 0.533
+    }
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   },
+   "peer_l1_stock_years": 8,
+   "shift": {
+    "G": 1.747,
+    "l1_years": 1
+   }
+  },
+  {
+   "setting": "{\"level\": 0.2, \"measure\": \"semivar\", \"stop\": \"evt\"}",
+   "n": 54,
+   "G": 2.096,
+   "WR": 94.4,
+   "S": [
+    7,
+    8,
+    10
+   ],
+   "GM5": [
+    7,
+    8,
+    10
+   ],
+   "losing_months": [
+    2,
+    0,
+    0
+   ],
+   "worst_month": [
+    -30.0,
+    6.0,
+    6.0
+   ],
+   "years_all_four": 2,
+   "p_year": {
+    "p_all_four": 0.533,
+    "p_g_wr_s": 0.7035,
+    "p_each": {
+     "G": 0.7528,
+     "WR": 1.0,
+     "S": 0.8858,
+     "GM": 0.533
+    }
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   },
+   "peer_l1_stock_years": 8,
+   "shift": {
+    "G": 1.747,
+    "l1_years": 1
+   }
+  }
+ ],
+ "note": "3 x the EVT 99% one-day loss for CNQ ranged from 14.7% upward (median 17.7%; below 15% on 1.5% of days), so after the 15% cap the EVT stop equalled model Z's 15% stop on every signal day; the 8 'evt' stop settings reproduce their 'fix15' twins."
+}
