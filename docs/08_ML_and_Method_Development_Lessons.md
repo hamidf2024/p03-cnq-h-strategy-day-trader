@@ -902,3 +902,35 @@ nothing was run on 2024-2026.*
   and the worst months deepened from about -10% to about -40%, because the
   stocks stop out together in sector slides.
 
+
+## 16. Stage 20 additions (second research list; does more data help?, 2026-12-02)
+
+- **Test "more data" directly before collecting it.** A learning curve (train on
+  the last 6, 12, 18, 24 months or all, then forecast the next year), an
+  old-against-recent split and a CNQ-only against pooled comparison cost
+  minutes. On this project's data, more history did not bring a steady gain,
+  older rows still carried skill on their own, and pooling five more stocks made
+  CNQ's forecast worse (2023 IC 0.42 alone vs 0.26 pooled). Two folds give wide
+  intervals, so report them.
+- **Deep sequence models do not beat a tree model on a few thousand daily rows.**
+  LSTM, TCN, N-BEATS, N-HiTS, PatchTST and a TFT each had at least one training
+  year with IC near zero or negative. Their higher profit per trade on the bench
+  came from choosing among many settings on the same years.
+- **Never run two PyTorch/LightGBM jobs at once on a 2-core machine.** OpenMP
+  threads spin against each other: a 15-second job took over 10 minutes.
+- **Reinforcement learning needs many more episodes than three years of one
+  stock give.** A PPO agent with a reward built from the goals learned to trade
+  (67-71% winners) but did not learn to avoid the losing months.
+- **Chart pictures of 5-minute bars carried no forecast (IC about 0).** Daily
+  chart pictures carried a weak one (0.12). This repeats, with a CNN, the
+  project's first finding about reading 5-minute screenshots.
+- **Synthetic data does not create information.** Jittered resampling and a
+  TimeGAN-style generator left the LSTM's skill unchanged or lower.
+- **A regime-age filter is cheap and helped the most.** Bayesian online
+  change-point detection with model R's forecast traded only in price regimes
+  at least 20 sessions old met all four goals in two training years. It shares
+  the same weakness as every monthly campaign: two buys stopped in one month
+  give -30%, below the -10% floor.
+- **Bars-based order-flow estimates add little to a daily forecast.** Kyle's
+  lambda and Amihud illiquidity carried some signal on their own (IC 0.16 and
+  0.11), but added to model R they raised CNQ's IC only from 0.166 to 0.182.

@@ -279,6 +279,17 @@ upper bound): 2 settings meet all four goals in one year (7 for CNQ alone), none
 in two; the worst months deepen (median -40%) because the stocks stop out
 together. Not helpful. `docs/17`.
 
+**Does more data help? Second research list (Stage 20, 2026-12-02).** On the
+training years, longer history gave no steady gain and pooling five more stocks
+lowered CNQ's forecast quality (2023 IC 0.42 alone vs 0.26 pooled); the 2016
+download was dropped. Fourteen more methods (deep sequence models, reinforcement
+learning, chart-picture CNNs, symbolic regression, Gaussian processes, bandits,
+change points, synthetic data, order flow; 36 forecasts and filters, goal 4 at
+-10%): none passes the gate. Closest, all four goals in two of three training
+years: the LSTM (5-session target, +2.01%, 93% winners) and model R with a
+change-point filter (+2.13%, 94.6%). Not run; the scorecard is unchanged
+(31 models, 25 runs). `docs/18`.
+
 **Goal 4 eased to -10% (owner, 2026-12-02).** Re-scored from the saved trade
 lists, no model re-run: no model reaches GM1 and the ranking is unchanged (M, U,
 T, O, P). The closest year is T's 2025 (10 months of +5%, one losing month of
