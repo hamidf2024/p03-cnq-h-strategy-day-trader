@@ -1,0 +1,56 @@
+{
+ "registered_on": "2026-12-02 19:32:04.451481+00:00",
+ "forward_start": "2026-11-23",
+ "minimum_horizon_months": 12,
+ "models": [
+  {
+   "id": "R9_one_a_month_stop15",
+   "artefact": "stage13_frozen_R9.pkl",
+   "sha256": "2259efb464501377b9fb574bba6201a96e5d4076b64a33b9a189d75f66a42f74"
+  },
+  {
+   "id": "R8_peer_fusion_stop5",
+   "artefact": "stage13_frozen_R8.pkl",
+   "sha256": "5ea4e41fa24c9a12ffbb3883a10e8c36cf381fe853428960387cf519a304ea6e"
+  },
+  {
+   "id": "R13_two_buys_stop15",
+   "artefact": "stage13_frozen_R13.pkl",
+   "sha256": "eefbb02587a4b6381e38d019969350bce375a748f1e674360cbbd9f514eda291"
+  },
+  {
+   "id": "T15_wavelet_campaign",
+   "artefact": "stage15_frozen_T15.pkl",
+   "sha256": "99ec167ffea692b245310d546d497a985c645649a3749b08ca0376cd1d22cbe5"
+  },
+  {
+   "id": "U15_meta_label_campaign",
+   "artefact": "stage15_frozen_U15.pkl",
+   "sha256": "1a4f9ae0b2d3345339a198fcfbc51fff90f82fbede029cb426ca6b58e0dff7fd"
+  },
+  {
+   "id": "V16_sector_anchor",
+   "artefact": "stage16_frozen_V16.json",
+   "sha256": "bbe20639975118b984911851dfa4f0a111cf3699b7af987e7af986c57d839c73"
+  },
+  {
+   "id": "Y20_lstm_campaign",
+   "artefact": "stage20_frozen_Y20.pkl",
+   "sha256": "231124aeae058f407b2ff418fe085716a57c5135201b68194e45792de1f42e14"
+  },
+  {
+   "id": "Z20_regime_age_campaign",
+   "artefact": "stage20_frozen_Z20.pkl",
+   "sha256": "fed0ae5fd9768282ffb5a01896f57e505de98f44c27facbe8fcb8683cd262e0f"
+  },
+  {
+   "id": "AA21_guarded_pyramid",
+   "artefact": "stage21_frozen_AA21.pkl",
+   "sha256": "7a84d6d02ce98ae3f738fe5edd5b40518235291230f25f71a9a113d652f7398a"
+  }
+ ],
+ "earlier_freeze": "results/experiments/forward_test_manifest.json (M, O, L and the forward-only combination, 2026-11-23)",
+ "goals": "G >= 1% per trade; WR >= 50%; S 8 of 12 months with average trade > 1%; GM 8 of 12 months summing to >= 5% with at most two losing months, each >= -10% (owner rules as of 2026-12-02)",
+ "reporting": "monthly per model: trades, G, WR, month total, month average; cumulative: bootstrap P(year passes all four) with gate_f.p_year_passes, binomial 90% interval of the share of months meeting S and GM, losing months; open trades listed separately",
+ "rule": "no model may be changed, re-selected or re-tuned on forward data; a model whose forward win rate falls below its break-even win rate after 24 closed trades is flagged as falsified"
+}
