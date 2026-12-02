@@ -83,23 +83,24 @@ Months are listed as 2024 / 2025 / 2026 (2026 has 11 months).
 | 8 | K. One-a-month, 5% stop | 35 | +0.02% | 71.4% | 8 / 10 / 7 | 0 / 0 / 0 | 4 / 2 / 4 | G0 WR2 S0 GM0 | -5.4%, within 5% | -$0.12 |
 | 9 | L. Peer-Fusion GBM, 5% stop | 39 | +1.05% | 60.5% | 6 / 4 / 3 | 3 / 3 / 1 | 4 / 3 / 3 | G1 WR1 S0 GM0 | -5.0%, within 5% | +$10.17 |
 | 10 | H. Peer-Fusion, target and stop | 38 | +0.85% | 55.3% | 6 / 3 / 2 | 3 / 3 / 1 | 3 / 3 / 2 | G0 WR1 S0 GM0 | -5.0%, within 5% | +$8.22 |
-| 11 | G. Fusion ensemble | 38 | +0.81% | 56.8% | 1 / 3 / 3 | 1 / 3 / 2 | 3 / 2 / 3 | G0 WR1 S0 GM0 | -7.5%, within 15% | +$7.85 |
-| 12 | C. Transformer probe | 51 | +0.64% | 51.0% | 3 / 3 / 5 | 1 / 2 / 4 | 5 / 4 / 3 | G0 WR1 S0 GM0 | -7.3%, within 15% | +$6.09 |
-| 13 | F. Peer-and-oil spring | 56 | +0.43% | 50.9% | 3 / 6 / 4 | 1 / 3 / 3 | 7 / 4 / 4 | G0 WR1 S0 GM0 | -8.0%, within 15% | +$4.04 |
-| 14 | B. Field-Fusion GBM | 25 | +0.99% | 48.0% | 3 / 2 / 2 | 1 / 0 / 1 | 1 / 3 / 3 | G0 WR0 S0 GM0 | -7.3%, within 15% | +$9.65 |
-| 15 | D. Fusion gate | 19 | +0.52% | 55.6% | 4 / 2 / 2 | 1 / 0 / 1 | 1 / 2 / 3 | G0 WR1 S0 GM0 | -7.7%, within 15% | +$4.88 |
-| 16 | V7.1 percent-scaled | 1,411 | +0.02% | 70.2% | 0 / 0 / 0 | 0 / 1 / 0 | 5 / 4 / 4 | G0 WR2 S0 GM0 | -2.0%, within 5% | -$0.08 |
-| 17 | Rule OR Model | 3,890 | +0.02% | 59.9% | 0 / 0 / 0 | 0 / 1 / 4 | 2 / 2 / 1 | G0 WR1 S0 GM0 | -0.6%, within 5% | -$0.10 |
-| 18 | V7 | 1,834 | +0.02% | 59.9% | 0 / 0 / 0 | 0 / 0 / 0 | 3 / 4 / 3 | G0 WR1 S0 GM0 | -0.6%, within 5% | -$0.10 |
-| 19 | V7.1 | 1,597 | +0.02% | 59.4% | 0 / 0 / 0 | 0 / 0 / 0 | 4 / 4 / 4 | G0 WR1 S0 GM0 | -0.6%, within 5% | -$0.08 |
-| 20 | V6 | 1,794 | +0.02% | 56.2% | 0 / 0 / 0 | 0 / 0 / 0 | 5 / 4 / 3 | G0 WR1 S0 GM0 | -0.6%, within 5% | -$0.13 |
-| 21 | V5 | 2,284 | +0.01% | 55.0% | 0 / 0 / 0 | 0 / 0 / 1 | 4 / 4 / 4 | G0 WR1 S0 GM0 | -0.6%, within 5% | -$0.18 |
-| 22 | A. Spring-release | 21 | -0.70% | 40.0% | 4 / 1 / 2 | 1 / 0 / 1 | 1 / 3 / 5 | G0 WR0 S0 GM0 | -9.9%, within 15% | -$7.32 |
-| 23 | V4 | 2,188 | +0.01% | 49.3% | 0 / 0 / 0 | 0 / 1 / 1 | 4 / 4 / 6 | G0 WR0 S0 GM0 | -0.6%, within 5% | -$0.16 |
-| 24 | V3 | 2,741 | +0.01% | 49.3% | 0 / 0 / 0 | 0 / 1 / 1 | 3 / 4 / 5 | G0 WR0 S0 GM0 | -0.6%, within 5% | -$0.16 |
-| 25 | V2 | 2,124 | +0.01% | 49.1% | 0 / 0 / 0 | 0 / 0 / 0 | 3 / 5 / 6 | G0 WR0 S0 GM0 | -0.6%, within 5% | -$0.18 |
-| 26 | V1 | 1,654 | +0.02% | 38.0% | 0 / 0 / 0 | 0 / 1 / 0 | 3 / 6 / 5 | G0 WR0 S0 GM0 | -0.6%, within 5% | -$0.13 |
-| 27 | Donchian swing, long+short | 17 | -1.59% | 18.8% | 2 / 0 / 1 | 0 / 0 / 1 | 3 / 6 / 3 | G0 WR0 S0 GM0 | -7.2%, within 15% | -$16.16 |
+| 11 | V. CNQ against its sector (hedged) | 131 | +0.50% | 61.8% | 3 / 4 / 4 | 3 / 3 / 2 | 3 / 3 / 4 | G0 WR1 S0 GM0 | -3.5%, within 5% | +$4.66 |
+| 12 | G. Fusion ensemble | 38 | +0.81% | 56.8% | 1 / 3 / 3 | 1 / 3 / 2 | 3 / 2 / 3 | G0 WR1 S0 GM0 | -7.5%, within 15% | +$7.85 |
+| 13 | C. Transformer probe | 51 | +0.64% | 51.0% | 3 / 3 / 5 | 1 / 2 / 4 | 5 / 4 / 3 | G0 WR1 S0 GM0 | -7.3%, within 15% | +$6.09 |
+| 14 | F. Peer-and-oil spring | 56 | +0.43% | 50.9% | 3 / 6 / 4 | 1 / 3 / 3 | 7 / 4 / 4 | G0 WR1 S0 GM0 | -8.0%, within 15% | +$4.04 |
+| 15 | B. Field-Fusion GBM | 25 | +0.99% | 48.0% | 3 / 2 / 2 | 1 / 0 / 1 | 1 / 3 / 3 | G0 WR0 S0 GM0 | -7.3%, within 15% | +$9.65 |
+| 16 | D. Fusion gate | 19 | +0.52% | 55.6% | 4 / 2 / 2 | 1 / 0 / 1 | 1 / 2 / 3 | G0 WR1 S0 GM0 | -7.7%, within 15% | +$4.88 |
+| 17 | V7.1 percent-scaled | 1,411 | +0.02% | 70.2% | 0 / 0 / 0 | 0 / 1 / 0 | 5 / 4 / 4 | G0 WR2 S0 GM0 | -2.0%, within 5% | -$0.08 |
+| 18 | Rule OR Model | 3,890 | +0.02% | 59.9% | 0 / 0 / 0 | 0 / 1 / 4 | 2 / 2 / 1 | G0 WR1 S0 GM0 | -0.6%, within 5% | -$0.10 |
+| 19 | V7 | 1,834 | +0.02% | 59.9% | 0 / 0 / 0 | 0 / 0 / 0 | 3 / 4 / 3 | G0 WR1 S0 GM0 | -0.6%, within 5% | -$0.10 |
+| 20 | V7.1 | 1,597 | +0.02% | 59.4% | 0 / 0 / 0 | 0 / 0 / 0 | 4 / 4 / 4 | G0 WR1 S0 GM0 | -0.6%, within 5% | -$0.08 |
+| 21 | V6 | 1,794 | +0.02% | 56.2% | 0 / 0 / 0 | 0 / 0 / 0 | 5 / 4 / 3 | G0 WR1 S0 GM0 | -0.6%, within 5% | -$0.13 |
+| 22 | V5 | 2,284 | +0.01% | 55.0% | 0 / 0 / 0 | 0 / 0 / 1 | 4 / 4 / 4 | G0 WR1 S0 GM0 | -0.6%, within 5% | -$0.18 |
+| 23 | A. Spring-release | 21 | -0.70% | 40.0% | 4 / 1 / 2 | 1 / 0 / 1 | 1 / 3 / 5 | G0 WR0 S0 GM0 | -9.9%, within 15% | -$7.32 |
+| 24 | V4 | 2,188 | +0.01% | 49.3% | 0 / 0 / 0 | 0 / 1 / 1 | 4 / 4 / 6 | G0 WR0 S0 GM0 | -0.6%, within 5% | -$0.16 |
+| 25 | V3 | 2,741 | +0.01% | 49.3% | 0 / 0 / 0 | 0 / 1 / 1 | 3 / 4 / 5 | G0 WR0 S0 GM0 | -0.6%, within 5% | -$0.16 |
+| 26 | V2 | 2,124 | +0.01% | 49.1% | 0 / 0 / 0 | 0 / 0 / 0 | 3 / 5 / 6 | G0 WR0 S0 GM0 | -0.6%, within 5% | -$0.18 |
+| 27 | V1 | 1,654 | +0.02% | 38.0% | 0 / 0 / 0 | 0 / 1 / 0 | 3 / 6 / 5 | G0 WR0 S0 GM0 | -0.6%, within 5% | -$0.13 |
+| 28 | Donchian swing, long+short | 17 | -1.59% | 18.8% | 2 / 0 / 1 | 0 / 0 / 1 | 3 / 6 / 3 | G0 WR0 S0 GM0 | -7.2%, within 15% | -$16.16 |
 | not ranked | Donchian swing, long-only | 9 | -0.05% | 22.2% | 1 / 0 / 1 | 1 / 0 / 1 | 1 / 4 / 2 | G0 WR0 S0 GM0 | -5.0%, within 5% | -$0.75 |
 | not ranked | I. First-passage campaign | 78 | +0.59% | 84.6% | 6 / 7 / 9 | 3 / 1 / 4 | 3 / 2 / 2 | G0 WR3 S0 GM0 | -17.3%, OVER 15% | +$5.65 |
 | not ranked | J. One-a-month campaign | 35 | +2.24% | 88.6% | 10 / 12 / 9 | 0 / 1 / 0 | 2 / 0 / 2 | G2 WR3 S1 GM0 | -17.3%, OVER 15% | +$22.14 |
@@ -256,8 +257,10 @@ the training years it is the first design whose losing months stay within the
 rule in every year (8 of 48 settings; e.g. +1.09% per trade, 73.4% winners,
 losing months 0 / 0 / 2), but it traded in only 17 of 34 months (months of +5%:
 2 / 2 / 1), and the same engine fails on all five peers. Not run on 2024-2026.
-Goal 4 needs a monthly mean-to-spread ratio of about 1.5; tested models reach
-about 0.3. `docs/15`.
+Run once on 2024-2026 anyway at the owner's request (run 25): 131 trades,
+**+0.50% per trade, 61.8% winners, S 3 / 4 / 4, GM 3 / 3 / 2, losing months
+3 / 3 / 4, worst month -8.8%** (WR1; rank 11). Goal 4 needs a monthly
+mean-to-spread ratio of about 1.5; tested models reach about 0.3. `docs/15`.
 
 **The fourth goal, GM, with the losing-month rule.** No model reaches GM1.
 Model O has the most months of 5% or more (8 / 10 / 8 of 11) but 3, 2 and 3
