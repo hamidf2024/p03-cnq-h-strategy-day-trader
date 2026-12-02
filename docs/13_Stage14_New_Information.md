@@ -195,11 +195,46 @@ losses together. On the training years no design in this family comes close,
 so no new model was run on 2024-2026 (still 22 runs). The forward test of the
 frozen models continues.
 
+## 7. Hedged trades: does removing the sector move help? (2026-11-24)
+
+Every search so far failed goal 4 for the same reason: a month's trades fall
+together when CNQ falls with the oil sector, and one stopped trade loses far
+more than the 3% a losing month may lose. The standard way to remove a shared
+move is a hedge: buy $1,000 of CNQ and at the same time sell short b x $1,000
+of a sector fund (XLE or XOP), with b CNQ's 60-session beta to that fund,
+known on the entry day. The trade's result is the CNQ return minus b times
+the fund return, as a percent of the $1,000 CNQ leg.
+`src/s14_hedged_feasibility.py`, `results/experiments/stage14_hedged_feasibility.json`.
+Training years only, test years removed, settings chosen and scored on the
+same years (upper bound); entries from the out-of-fold forecasts; targets
+1-3%, stops 1-5% on the hedged result, 5/10/20 sessions, 1/3/5 open.
+
+| Version | Settings | 10-day volatility of the trade | Settings with G >= 1% | Keep goal 4 in one year | In two | Level 1 on all four |
+|---|---|---|---|---|---|---|
+| CNQ alone | 1,296 | 7.2% | 99 | 0 | 0 | 0 |
+| Hedged with XLE | 1,292 | 3.8% | 14 | 0 | 0 | 0 |
+| Hedged with XOP | 1,294 | 4.0% | 30 | 7 | 0 | 0 |
+
+The hedge halves the trade's volatility, as expected, but it also removes
+most of the profit: with the sector move gone, fewer settings make 1% a
+trade, and the monthly totals are too small to reach +5% in eight months.
+Some settings now keep their losing months small (for example, hedged with
+XLE, losing months of -0.1% to -1.7%), but those trade too little to have
+eight months of +5%. The same trade-off appears without a hedge: the most
+selective CNQ settings keep at most two losing months of no more than -2.8%
+in every year, and then have only 2 to 4 months of +5%.
+
+That trade-off is the core of goal 4 as it now stands. Eight months of +5%
+needs large monthly totals; at most two losing months of no more than 3%
+needs small monthly swings. With trades in one stock, or one stock against
+its sector, the two pull in opposite directions, and on the training years no
+design gets both. No model was run on 2024-2026 (still 22 runs).
+
 ## Code and results
 
 `src/stage14_lib.py`, `src/stage14_information_test.py`,
-`src/stage14_macro_fusion.py`, `src/stage14_leak_check.py`, `src/s14_goal4_feasibility.py`;
-`results/experiments/stage14_data_checks.json`, `stage14_leak_check.json`, `stage14_goal4_feasibility.json`,
+`src/stage14_macro_fusion.py`, `src/stage14_leak_check.py`, `src/s14_goal4_feasibility.py`, `src/s14_hedged_feasibility.py`;
+`results/experiments/stage14_data_checks.json`, `stage14_leak_check.json`, `stage14_goal4_feasibility.json`, `stage14_hedged_feasibility.json`,
 `stage14_information_test.json`, `stage14_macro_fusion_selection.json`. The
 out-of-fold forecasts (`stage14_oof_predictions_LOCAL_ONLY.pkl`) hold forward
 returns and stay in the local folder.

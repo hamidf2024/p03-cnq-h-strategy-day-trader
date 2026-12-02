@@ -224,6 +224,13 @@ designs run far beyond -3% (a stopped trade loses up to 15% at once).
 Holding CNQ had three months below -2% in each of those years. No model was run on
 2024-2026. `docs/13`, Section 6.
 
+**Hedged trades (2026-11-24).** Buying CNQ and selling short its beta in a
+sector fund (XLE or XOP) halves the trade's volatility but removes most of the
+profit; in 3,882 settings on the training years (upper bound) none reaches
+level 1 on all four goals and none keeps goal 4 for two years. The settings
+that keep losing months small trade too little for eight months of +5%.
+`docs/13`, Section 7.
+
 **The fourth goal, GM, with the losing-month rule.** No model reaches GM1.
 Model O has the most months of 5% or more (8 / 10 / 8 of 11) but 3, 2 and 3
 negative months, the worst about -30%, so none of its years counts. Only M
