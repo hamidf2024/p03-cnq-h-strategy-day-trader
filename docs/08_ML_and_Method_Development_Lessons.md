@@ -894,3 +894,11 @@ nothing was run on 2024-2026.*
   in nearly every month; the signals reaching that win rate fire in only about
   half the months, and trading every month gives 60-70%.
 
+## 15. Stage 19 addition (basket of six oil stocks, 2026-12-02)
+
+- **A basket helps only if its bets are independent.** Six oil producers
+  traded on their own signals in one account added trades but not independent
+  outcomes: the monthly mean/spread ratio rose only from 0.09 to 0.15 (median),
+  and the worst months deepened from about -10% to about -40%, because the
+  stocks stop out together in sector slides.
+
