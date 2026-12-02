@@ -1,0 +1,9 @@
+{
+ "inputs": 108,
+ "rows": 864,
+ "inputs_max_diff": 0.0,
+ "same_missing": true,
+ "oilvol_pct_max_diff": 0.0,
+ "semivar_pct_max_diff": 0.0,
+ "regime_age_max_diff": 0.0
+}

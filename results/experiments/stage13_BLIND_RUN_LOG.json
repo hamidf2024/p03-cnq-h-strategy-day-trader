@@ -258,5 +258,47 @@
   "result_sha256": "1e1cbf0dcf1dda1fc0079fb126e4e72262d33362ee119d0934a831a8b0ce9311",
   "gate_passed": false,
   "note": "run at the owner's request (2026-12-02: 'and test on unseen years') without passing the gate"
+ },
+ "AE28_triple_barrier_campaign": {
+  "frozen_manifest": "stage35b_frozen_manifest.json",
+  "frozen_sha256": "b5bc34436ad5758aa42b0a2d4b086231355a7838de5a2958eaac3c445a0c01dc",
+  "ran_on": "2026-12-02 22:27:27.517871",
+  "blind_window": [
+   "2024-01-01",
+   "2026-11-18"
+  ],
+  "blind_look_number": 22,
+  "project_test_run_number": 32,
+  "result_sha256": "7019a932f73f818ec649a93d39ca96633c1b7d2895db7407c81add1af5e63239",
+  "gate_passed": false,
+  "note": "run at the owner's request (2026-12-02) without passing the gate"
+ },
+ "AF30_oilvol_filter_campaign": {
+  "frozen_manifest": "stage35b_frozen_manifest.json",
+  "frozen_sha256": "b5bc34436ad5758aa42b0a2d4b086231355a7838de5a2958eaac3c445a0c01dc",
+  "ran_on": "2026-12-02 22:27:29.627213",
+  "blind_window": [
+   "2024-01-01",
+   "2026-11-18"
+  ],
+  "blind_look_number": 23,
+  "project_test_run_number": 33,
+  "result_sha256": "67f578d03504976b3b1876fb1e805430435b2c44645149daaaff8fb903658200",
+  "gate_passed": false,
+  "note": "run at the owner's request (2026-12-02) without passing the gate"
+ },
+ "AG32_semivar_filter_campaign": {
+  "frozen_manifest": "stage35b_frozen_manifest.json",
+  "frozen_sha256": "b5bc34436ad5758aa42b0a2d4b086231355a7838de5a2958eaac3c445a0c01dc",
+  "ran_on": "2026-12-02 22:27:31.627583",
+  "blind_window": [
+   "2024-01-01",
+   "2026-11-18"
+  ],
+  "blind_look_number": 24,
+  "project_test_run_number": 34,
+  "result_sha256": "ab7bbaa2bb6ff1259067622cda6c7b3c4870f78be12938267f15fe4a4f190951",
+  "gate_passed": false,
+  "note": "run at the owner's request (2026-12-02) without passing the gate"
  }
 }

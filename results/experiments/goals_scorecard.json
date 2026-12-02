@@ -50,8 +50,8 @@
   "R9_one_a_month_stop15",
   "Z20_regime_age_campaign",
   "AB25_vol_target_campaign",
-  "U15_meta_label_campaign",
-  "T15_wavelet_campaign"
+  "AE28_triple_barrier_campaign",
+  "U15_meta_label_campaign"
  ],
  "top10": [
   {
@@ -70,28 +70,28 @@
    "reason": "Overall rank 3"
   },
   {
-   "id": "U15_meta_label_campaign",
+   "id": "AE28_triple_barrier_campaign",
    "place": 4,
    "reason": "Overall rank 4"
   },
   {
-   "id": "T15_wavelet_campaign",
+   "id": "U15_meta_label_campaign",
    "place": 5,
    "reason": "Overall rank 5"
   },
   {
-   "id": "Y20_lstm_campaign",
+   "id": "T15_wavelet_campaign",
    "place": 6,
    "reason": "Overall rank 6"
   },
   {
    "id": "R1_peer_fusion_gbm",
    "place": 7,
-   "reason": "Best on profit per trade (not above); overall rank 10",
+   "reason": "Best on profit per trade (not above); overall rank 13",
    "goal": "G"
   },
   {
-   "id": "AA21_guarded_pyramid",
+   "id": "Y20_lstm_campaign",
    "place": 8,
    "reason": "Best on win rate (not above); overall rank 7",
    "goal": "WR"
@@ -99,13 +99,13 @@
   {
    "id": "R14_dip_campaign",
    "place": 9,
-   "reason": "Best on steady months (not above); overall rank 9",
+   "reason": "Best on steady months (not above); overall rank 12",
    "goal": "S"
   },
   {
-   "id": "RuleOrModel",
+   "id": "AA21_guarded_pyramid",
    "place": 10,
-   "reason": "Best on monthly profit (not above); overall rank 22",
+   "reason": "Best on monthly profit (not above); overall rank 8",
    "goal": "GM"
   }
  ],
@@ -114,8 +114,8 @@
   "R9_one_a_month_stop15",
   "Z20_regime_age_campaign",
   "AB25_vol_target_campaign",
-  "U15_meta_label_campaign",
-  "T15_wavelet_campaign"
+  "AE28_triple_barrier_campaign",
+  "U15_meta_label_campaign"
  ],
  "level1_on_all_four": [],
  "level1_on_all_three": [
@@ -136,6 +136,9 @@
    "AA21_guarded_pyramid",
    "AB25_vol_target_campaign",
    "AC25_capped_daily",
+   "AE28_triple_barrier_campaign",
+   "AF30_oilvol_filter_campaign",
+   "AG32_semivar_filter_campaign",
    "R10_monthly_campaign_four_goals",
    "R13_two_buys_stop15",
    "R14_dip_campaign",
@@ -153,7 +156,7 @@
  },
  "leaders": {
   "G": "R6_one_a_month",
-  "GM": "Z20_regime_age_campaign",
+  "GM": "AE28_triple_barrier_campaign",
   "S_worst_year": "R6_one_a_month",
   "WR": "Z20_regime_age_campaign",
   "S": "R6_one_a_month"
@@ -274,7 +277,7 @@
    "keeps_strict_loss_limit": true,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 32
+   "rank": 35
   },
   {
    "id": "V2",
@@ -391,7 +394,7 @@
    "keeps_strict_loss_limit": true,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 31
+   "rank": 34
   },
   {
    "id": "V3",
@@ -508,7 +511,7 @@
    "keeps_strict_loss_limit": true,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 30
+   "rank": 33
   },
   {
    "id": "V4",
@@ -625,7 +628,7 @@
    "keeps_strict_loss_limit": true,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 29
+   "rank": 32
   },
   {
    "id": "V5",
@@ -742,7 +745,7 @@
    "keeps_strict_loss_limit": true,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 28
+   "rank": 31
   },
   {
    "id": "V6",
@@ -859,7 +862,7 @@
    "keeps_strict_loss_limit": true,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 27
+   "rank": 30
   },
   {
    "id": "V7_wf",
@@ -976,7 +979,7 @@
    "keeps_strict_loss_limit": true,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 24
+   "rank": 27
   },
   {
    "id": "V7.1_wf",
@@ -1093,7 +1096,7 @@
    "keeps_strict_loss_limit": true,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 25
+   "rank": 28
   },
   {
    "id": "RuleOrModel",
@@ -1210,7 +1213,7 @@
    "keeps_strict_loss_limit": true,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 22
+   "rank": 25
   },
   {
    "id": "V7.1_pct",
@@ -1327,7 +1330,7 @@
    "keeps_strict_loss_limit": true,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 23
+   "rank": 26
   },
   {
    "id": "Donchian_long",
@@ -1560,7 +1563,7 @@
    "keeps_strict_loss_limit": false,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 33
+   "rank": 36
   },
   {
    "id": "A_spring_release",
@@ -1677,7 +1680,7 @@
    "keeps_strict_loss_limit": false,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 26
+   "rank": 29
   },
   {
    "id": "B_field_fusion_gbm",
@@ -1794,7 +1797,7 @@
    "keeps_strict_loss_limit": false,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 19
+   "rank": 22
   },
   {
    "id": "C_transformer_probe",
@@ -1911,7 +1914,7 @@
    "keeps_strict_loss_limit": false,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 18
+   "rank": 21
   },
   {
    "id": "D_fusion_gate",
@@ -2028,7 +2031,7 @@
    "keeps_strict_loss_limit": false,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 21
+   "rank": 24
   },
   {
    "id": "R1_peer_fusion_gbm",
@@ -2145,7 +2148,7 @@
    "keeps_strict_loss_limit": false,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 10
+   "rank": 13
   },
   {
    "id": "R2_peer_oil_spring",
@@ -2262,7 +2265,7 @@
    "keeps_strict_loss_limit": false,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 20
+   "rank": 23
   },
   {
    "id": "R3_fusion_ensemble",
@@ -2379,7 +2382,7 @@
    "keeps_strict_loss_limit": false,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 16
+   "rank": 19
   },
   {
    "id": "R4_goal_shaped_exits",
@@ -2496,7 +2499,7 @@
    "keeps_strict_loss_limit": true,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 15
+   "rank": 18
   },
   {
    "id": "R5_first_passage",
@@ -2845,7 +2848,7 @@
    "keeps_strict_loss_limit": true,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 12
+   "rank": 15
   },
   {
    "id": "R8_peer_fusion_stop5",
@@ -2962,7 +2965,7 @@
    "keeps_strict_loss_limit": true,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 14
+   "rank": 17
   },
   {
    "id": "R9_one_a_month_stop15",
@@ -3196,7 +3199,7 @@
    "keeps_strict_loss_limit": false,
    "trades_beyond_loss_limit": 9,
    "enough_trades_to_rank": true,
-   "rank": 11
+   "rank": 14
   },
   {
    "id": "R13_two_buys_stop15",
@@ -3313,7 +3316,7 @@
    "keeps_strict_loss_limit": false,
    "trades_beyond_loss_limit": 10,
    "enough_trades_to_rank": true,
-   "rank": 8
+   "rank": 10
   },
   {
    "id": "R14_dip_campaign",
@@ -3430,7 +3433,7 @@
    "keeps_strict_loss_limit": false,
    "trades_beyond_loss_limit": 8,
    "enough_trades_to_rank": true,
-   "rank": 9
+   "rank": 12
   },
   {
    "id": "T15_wavelet_campaign",
@@ -3547,7 +3550,7 @@
    "keeps_strict_loss_limit": false,
    "trades_beyond_loss_limit": 5,
    "enough_trades_to_rank": true,
-   "rank": 5
+   "rank": 6
   },
   {
    "id": "U15_meta_label_campaign",
@@ -3664,7 +3667,7 @@
    "keeps_strict_loss_limit": false,
    "trades_beyond_loss_limit": 2,
    "enough_trades_to_rank": true,
-   "rank": 4
+   "rank": 5
   },
   {
    "id": "V16_sector_anchor",
@@ -3781,7 +3784,7 @@
    "keeps_strict_loss_limit": true,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 17
+   "rank": 20
   },
   {
    "id": "Y20_lstm_campaign",
@@ -3898,7 +3901,7 @@
    "keeps_strict_loss_limit": false,
    "trades_beyond_loss_limit": 4,
    "enough_trades_to_rank": true,
-   "rank": 6
+   "rank": 7
   },
   {
    "id": "Z20_regime_age_campaign",
@@ -4132,7 +4135,7 @@
    "keeps_strict_loss_limit": false,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 7
+   "rank": 8
   },
   {
    "id": "AB25_vol_target_campaign",
@@ -4366,7 +4369,7 @@
    "keeps_strict_loss_limit": true,
    "trades_beyond_loss_limit": 0,
    "enough_trades_to_rank": true,
-   "rank": 13
+   "rank": 16
   },
   {
    "id": "AD25_vol_sized",
@@ -4483,6 +4486,357 @@
    "keeps_strict_loss_limit": false,
    "trades_beyond_loss_limit": 2,
    "enough_trades_to_rank": false
+  },
+  {
+   "id": "AE28_triple_barrier_campaign",
+   "name": "AE. Triple-barrier campaign",
+   "family": "Swing ML model + change points",
+   "holding": "up to 60 days",
+   "stage": 28,
+   "settings": "walk-forward on 2020-2023; run without passing the training gate",
+   "trades": 62,
+   "trades_per_year": 21.5,
+   "gross_pct_per_trade": 0.9969,
+   "dollars_per_trade": 9.97,
+   "gross_pct_per_trade_ci95": [
+    -0.73,
+    2.24
+   ],
+   "worst_trade_pct": -16.39,
+   "best_trade_pct": 4.81,
+   "median_pct_per_trade": 3.0,
+   "win_rate": 88.7,
+   "wins": 55,
+   "losses": 7,
+   "scratches": 0,
+   "wins_share_of_all_trades": 88.7,
+   "cost_1c_dollars_per_trade": 0.282,
+   "cost_1c_dollars_total": 17.47,
+   "shares_per_1000_avg": 28.2,
+   "profit_factor": 1.57,
+   "gross_pct_total": 61.81,
+   "dollars_total": 618.09,
+   "net_pct_per_trade_after_1c": 0.9687,
+   "dollars_per_trade_after_1c": 9.69,
+   "dollars_total_after_1c": 600.62,
+   "profitable_after_1c": true,
+   "months_above_1pct_total": 27,
+   "months_total": 35,
+   "months_with_trades": 31,
+   "best_month_avg_pct_per_trade": 3.9069,
+   "months_above_1pct_avg_per_12": 9.3,
+   "months_above_1pct_worst_year_per_12": 8.0,
+   "avg_month_sum_gross_pct": 1.766,
+   "months_total_5pct_all": 27,
+   "months_total_5pct_worst_year_per_12": 8.0,
+   "gm_months_counted_worst_year_per_12": 0.0,
+   "months_negative_all": 4,
+   "months_negative_worst_year": 3,
+   "years_without_negative_month": 1,
+   "years_that_count_for_gm": 1,
+   "best_month_total_pct": 7.81,
+   "by_year": {
+    "2024": {
+     "trades": 22,
+     "gross_pct_per_trade": 1.34,
+     "win_rate": 90.9,
+     "months": 12,
+     "months_above_1pct": 10,
+     "months_total_5pct": 10,
+     "months_positive": 10,
+     "months_no_trades": 1,
+     "months_negative": 1,
+     "worst_month_total_pct": -32.56,
+     "gm_year_counts": false,
+     "best_month_avg_pct_per_trade": 3.9069,
+     "gross_pct_year": 29.48,
+     "dollars_year": 294.81
+    },
+    "2025": {
+     "trades": 22,
+     "gross_pct_per_trade": -1.08,
+     "win_rate": 77.3,
+     "months": 12,
+     "months_above_1pct": 8,
+     "months_total_5pct": 8,
+     "months_positive": 8,
+     "months_no_trades": 1,
+     "months_negative": 3,
+     "worst_month_total_pct": -30.0,
+     "gm_year_counts": false,
+     "best_month_avg_pct_per_trade": 3.1203,
+     "gross_pct_year": -23.76,
+     "dollars_year": -237.59
+    },
+    "2026": {
+     "trades": 18,
+     "gross_pct_per_trade": 3.1159,
+     "win_rate": 100.0,
+     "months": 11,
+     "months_above_1pct": 9,
+     "months_total_5pct": 9,
+     "months_positive": 9,
+     "months_no_trades": 2,
+     "months_negative": 0,
+     "worst_month_total_pct": 0.0,
+     "gm_year_counts": true,
+     "best_month_avg_pct_per_trade": 3.9032,
+     "gross_pct_year": 56.09,
+     "dollars_year": 560.87
+    }
+   },
+   "G_level": 0,
+   "WR_level": 3,
+   "S_level": 1,
+   "GM_level": 0,
+   "levels_total": 4,
+   "progress": {
+    "G": 0.332,
+    "WR": 1.0,
+    "S": 0.773,
+    "GM": 0.273,
+    "overall": 0.594,
+    "overall_if_scratch_is_not_a_win": 0.59444
+   },
+   "keeps_loss_limit": true,
+   "keeps_strict_loss_limit": false,
+   "trades_beyond_loss_limit": 7,
+   "enough_trades_to_rank": true,
+   "rank": 4
+  },
+  {
+   "id": "AF30_oilvol_filter_campaign",
+   "name": "AF. Oil-volatility filter",
+   "family": "Swing ML model + change points",
+   "holding": "up to 60 days",
+   "stage": 30,
+   "settings": "walk-forward on 2020-2023; run without passing the training gate",
+   "trades": 50,
+   "trades_per_year": 17.4,
+   "gross_pct_per_trade": 0.5305,
+   "dollars_per_trade": 5.31,
+   "gross_pct_per_trade_ci95": [
+    -1.34,
+    2.06
+   ],
+   "worst_trade_pct": -16.6,
+   "best_trade_pct": 4.81,
+   "median_pct_per_trade": 3.0,
+   "win_rate": 86.0,
+   "wins": 43,
+   "losses": 7,
+   "scratches": 0,
+   "wins_share_of_all_trades": 86.0,
+   "cost_1c_dollars_per_trade": 0.285,
+   "cost_1c_dollars_total": 14.26,
+   "shares_per_1000_avg": 28.5,
+   "profit_factor": 1.25,
+   "gross_pct_total": 26.53,
+   "dollars_total": 265.26,
+   "net_pct_per_trade_after_1c": 0.502,
+   "dollars_per_trade_after_1c": 5.02,
+   "dollars_total_after_1c": 251.0,
+   "profitable_after_1c": true,
+   "months_above_1pct_total": 21,
+   "months_total": 35,
+   "months_with_trades": 25,
+   "best_month_avg_pct_per_trade": 3.9032,
+   "months_above_1pct_avg_per_12": 7.2,
+   "months_above_1pct_worst_year_per_12": 6.5,
+   "avg_month_sum_gross_pct": 0.758,
+   "months_total_5pct_all": 21,
+   "months_total_5pct_worst_year_per_12": 6.5,
+   "gm_months_counted_worst_year_per_12": 0.0,
+   "months_negative_all": 4,
+   "months_negative_worst_year": 2,
+   "years_without_negative_month": 0,
+   "years_that_count_for_gm": 0,
+   "best_month_total_pct": 7.81,
+   "by_year": {
+    "2024": {
+     "trades": 16,
+     "gross_pct_per_trade": 0.6839,
+     "win_rate": 87.5,
+     "months": 12,
+     "months_above_1pct": 7,
+     "months_total_5pct": 7,
+     "months_positive": 7,
+     "months_no_trades": 4,
+     "months_negative": 1,
+     "worst_month_total_pct": -31.6,
+     "gm_year_counts": false,
+     "best_month_avg_pct_per_trade": 3.1441,
+     "gross_pct_year": 10.94,
+     "dollars_year": 109.43
+    },
+    "2025": {
+     "trades": 20,
+     "gross_pct_per_trade": 0.3068,
+     "win_rate": 85.0,
+     "months": 12,
+     "months_above_1pct": 8,
+     "months_total_5pct": 8,
+     "months_positive": 8,
+     "months_no_trades": 2,
+     "months_negative": 2,
+     "worst_month_total_pct": -30.0,
+     "gm_year_counts": false,
+     "best_month_avg_pct_per_trade": 3.0685,
+     "gross_pct_year": 6.14,
+     "dollars_year": 61.37
+    },
+    "2026": {
+     "trades": 14,
+     "gross_pct_per_trade": 0.6747,
+     "win_rate": 85.7,
+     "months": 11,
+     "months_above_1pct": 6,
+     "months_total_5pct": 6,
+     "months_positive": 6,
+     "months_no_trades": 4,
+     "months_negative": 1,
+     "worst_month_total_pct": -30.21,
+     "gm_year_counts": false,
+     "best_month_avg_pct_per_trade": 3.9032,
+     "gross_pct_year": 9.45,
+     "dollars_year": 94.46
+    }
+   },
+   "G_level": 0,
+   "WR_level": 3,
+   "S_level": 0,
+   "GM_level": 0,
+   "levels_total": 3,
+   "progress": {
+    "G": 0.177,
+    "WR": 1.0,
+    "S": 0.598,
+    "GM": 0.0,
+    "overall": 0.444,
+    "overall_if_scratch_is_not_a_win": 0.44383
+   },
+   "keeps_loss_limit": true,
+   "keeps_strict_loss_limit": false,
+   "trades_beyond_loss_limit": 6,
+   "enough_trades_to_rank": true,
+   "rank": 11
+  },
+  {
+   "id": "AG32_semivar_filter_campaign",
+   "name": "AG. Downside-swing filter",
+   "family": "Swing ML model + change points",
+   "holding": "up to 60 days",
+   "stage": 32,
+   "settings": "walk-forward on 2020-2023; run without passing the training gate",
+   "trades": 40,
+   "trades_per_year": 13.9,
+   "gross_pct_per_trade": 0.7649,
+   "dollars_per_trade": 7.65,
+   "gross_pct_per_trade_ci95": [
+    -1.13,
+    2.58
+   ],
+   "worst_trade_pct": -16.6,
+   "best_trade_pct": 4.35,
+   "median_pct_per_trade": 3.0,
+   "win_rate": 87.5,
+   "wins": 35,
+   "losses": 5,
+   "scratches": 0,
+   "wins_share_of_all_trades": 87.5,
+   "cost_1c_dollars_per_trade": 0.284,
+   "cost_1c_dollars_total": 11.37,
+   "shares_per_1000_avg": 28.4,
+   "profit_factor": 1.4,
+   "gross_pct_total": 30.6,
+   "dollars_total": 305.96,
+   "net_pct_per_trade_after_1c": 0.7365,
+   "dollars_per_trade_after_1c": 7.36,
+   "dollars_total_after_1c": 294.6,
+   "profitable_after_1c": true,
+   "months_above_1pct_total": 17,
+   "months_total": 35,
+   "months_with_trades": 20,
+   "best_month_avg_pct_per_trade": 3.6769,
+   "months_above_1pct_avg_per_12": 5.8,
+   "months_above_1pct_worst_year_per_12": 4.0,
+   "avg_month_sum_gross_pct": 0.874,
+   "months_total_5pct_all": 17,
+   "months_total_5pct_worst_year_per_12": 4.0,
+   "gm_months_counted_worst_year_per_12": 0.0,
+   "months_negative_all": 3,
+   "months_negative_worst_year": 2,
+   "years_without_negative_month": 1,
+   "years_that_count_for_gm": 1,
+   "best_month_total_pct": 7.35,
+   "by_year": {
+    "2024": {
+     "trades": 10,
+     "gross_pct_per_trade": -0.7251,
+     "win_rate": 80.0,
+     "months": 12,
+     "months_above_1pct": 4,
+     "months_total_5pct": 4,
+     "months_positive": 4,
+     "months_no_trades": 7,
+     "months_negative": 1,
+     "worst_month_total_pct": -31.6,
+     "gm_year_counts": false,
+     "best_month_avg_pct_per_trade": 3.1441,
+     "gross_pct_year": -7.25,
+     "dollars_year": -72.51
+    },
+    "2025": {
+     "trades": 18,
+     "gross_pct_per_trade": 0.0,
+     "win_rate": 83.3,
+     "months": 12,
+     "months_above_1pct": 7,
+     "months_total_5pct": 7,
+     "months_positive": 7,
+     "months_no_trades": 3,
+     "months_negative": 2,
+     "worst_month_total_pct": -30.0,
+     "gm_year_counts": false,
+     "best_month_avg_pct_per_trade": 3.0,
+     "gross_pct_year": 0.0,
+     "dollars_year": 0.0
+    },
+    "2026": {
+     "trades": 12,
+     "gross_pct_per_trade": 3.154,
+     "win_rate": 100.0,
+     "months": 11,
+     "months_above_1pct": 6,
+     "months_total_5pct": 6,
+     "months_positive": 6,
+     "months_no_trades": 5,
+     "months_negative": 0,
+     "worst_month_total_pct": 0.0,
+     "gm_year_counts": true,
+     "best_month_avg_pct_per_trade": 3.6769,
+     "gross_pct_year": 37.85,
+     "dollars_year": 378.48
+    }
+   },
+   "G_level": 0,
+   "WR_level": 3,
+   "S_level": 0,
+   "GM_level": 0,
+   "levels_total": 3,
+   "progress": {
+    "G": 0.255,
+    "WR": 1.0,
+    "S": 0.487,
+    "GM": 0.182,
+    "overall": 0.481,
+    "overall_if_scratch_is_not_a_win": 0.48104
+   },
+   "keeps_loss_limit": true,
+   "keeps_strict_loss_limit": false,
+   "trades_beyond_loss_limit": 5,
+   "enough_trades_to_rank": true,
+   "rank": 9
   }
  ]
 }

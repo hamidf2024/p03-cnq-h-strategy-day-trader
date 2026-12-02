@@ -1,0 +1,51 @@
+{
+ "frozen_on": "2026-12-02 22:26:09.543973+00:00",
+ "cutoff": "2023-12-29",
+ "gate_passed": false,
+ "note": "run at the owner's request (2026-12-02: 'test top of 3 models from stage 28 to 35 on unseen years'; 'Best of 3 stages') without passing the gate",
+ "models": {
+  "AE28_triple_barrier_campaign": {
+   "artefact": "stage35b_frozen_AE28.pkl",
+   "sha256": "3723cc296319b818f7c6e72f74aaec95b4d8f8d16c94a420a5318cf2e6b85d14",
+   "setting": {
+    "barrier": "z",
+    "weights": "unique",
+    "drift": false,
+    "regime": true
+   },
+   "training": {
+    "n": 36,
+    "G": 2.989,
+    "WR": 97.2
+   }
+  },
+  "AF30_oilvol_filter_campaign": {
+   "base_artefact": "stage20_frozen_Z20.pkl",
+   "base_sha256": "fed0ae5fd9768282ffb5a01896f57e505de98f44c27facbe8fcb8683cd262e0f",
+   "setting": {
+    "measure": "oilvol",
+    "mode": "next",
+    "worst": 0.2
+   },
+   "training": {
+    "n": 52,
+    "G": 2.13,
+    "WR": 94.2
+   }
+  },
+  "AG32_semivar_filter_campaign": {
+   "base_artefact": "stage20_frozen_Z20.pkl",
+   "base_sha256": "fed0ae5fd9768282ffb5a01896f57e505de98f44c27facbe8fcb8683cd262e0f",
+   "setting": {
+    "level": 0.2,
+    "measure": "semivar",
+    "stop": "fix15"
+   },
+   "training": {
+    "n": 54,
+    "G": 2.096,
+    "WR": 94.4
+   }
+  }
+ }
+}
