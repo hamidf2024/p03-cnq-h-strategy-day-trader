@@ -249,6 +249,16 @@ WR3).** Both fell short of their training results (T: +2.79%, 92.9%). U's 2025
 goal 4. Ranking now M, U, T, O, P. The pre-trained models wait for the owner to
 download their weights. `docs/14`.
 
+**Stage 16, model V (2026-12-02).** A new design: CNQ traded against the
+sector fund XLE (buy CNQ, sell short a Kalman-beta amount of XLE) when CNQ has
+fallen behind its sector, with 2-3% targets and stops on the hedged result. On
+the training years it is the first design whose losing months stay within the
+rule in every year (8 of 48 settings; e.g. +1.09% per trade, 73.4% winners,
+losing months 0 / 0 / 2), but it traded in only 17 of 34 months (months of +5%:
+2 / 2 / 1), and the same engine fails on all five peers. Not run on 2024-2026.
+Goal 4 needs a monthly mean-to-spread ratio of about 1.5; tested models reach
+about 0.3. `docs/15`.
+
 **The fourth goal, GM, with the losing-month rule.** No model reaches GM1.
 Model O has the most months of 5% or more (8 / 10 / 8 of 11) but 3, 2 and 3
 negative months, the worst about -30%, so none of its years counts. Only M
