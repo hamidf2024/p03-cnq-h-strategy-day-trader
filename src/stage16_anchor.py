@@ -377,5 +377,98 @@ def select2():
               open(f'{RES}/stage16_anchor_v2_selection.json', 'w'), indent=1, default=str)
 
 
+# ------------------------------------------------------------------ one run on 2024-2026 at the owner's request
+NAME = 'V16_sector_anchor'
+ART = 'stage16_frozen_V16.json'
+BLIND_YEARS = [2024, 2025, 2026]; BLIND_MONTHS = {2024: 12, 2025: 12, 2026: 11}
+# choice rule, stated to the owner before the run: among the settings that kept the losing-month rule in all
+# three training years, the most months of +5% in the worst year, then the most S months in the worst year,
+# then the highest G.
+
+
+def _choose(res):
+    keep = {k: v for k, v in res.items() if 'G' in v and all(n <= 2 for n in v['losing_months']) and min(v['worst_month']) >= -3}
+    return max(keep, key=lambda k: (min(keep[k]['GM']), min(keep[k]['S']), keep[k]['G']))
+
+
+def _noise(y, x, cal, start):
+    m = (cal < start) & y.notna().values & x.notna().values
+    bo = np.polyfit(x.values[m], y.values[m], 1)[0]
+    return float(np.var(y.values[m] - bo * x.values[m]))
+
+
+def freeze():
+    import hashlib
+    cut = os.environ.get('S13_CUTOFF', ''); assert cut == '2023-12-29'
+    res = json.load(open(f'{RES}/stage16_anchor_selection.json'))['settings']; ck = _choose(res); cfg = json.loads(ck)
+    dt = Data(['CNQ', 'XLE', 'XOP', 'SU', 'CVE', 'IMO']); assert dt.cal.max() <= pd.Timestamp('2023-12-29')
+    folds = [dt.cal[dt.cal.year == y][0] for y in YEARS]; m = Model(dt, 'CNQ', folds)
+    t = m.run(cfg, last_day=dt.days[-HOLD - 2]); first = m.z('XLE', 20).loc['2021-01-01':].dropna().index[0]
+    per = stats(t, {2021: 12 - first.month + 1, 2022: 12, 2023: 12}); rec = res[ck]
+    got = (int(len(t)), round(float(t.ret.mean()), 3), [p['S'] for p in per.values()], [p['GM'] for p in per.values()], [p['neg'] for p in per.values()])
+    assert got == (rec['n'], rec['G'], rec['S'], rec['GM'], rec['losing_months']), (got, rec)
+    R = _noise(dt.r('CNQ'), dt.r('XLE'), dt.cal, pd.Timestamp('2024-01-01'))
+    art = dict(name=NAME, setting=cfg, choice_rule='keeps the losing-month rule in all training years; most GM months in the worst year, then S, then G',
+               kalman_noise_R_for_2024_on=R, training_result=rec, gate_passed=False, frozen_on=str(pd.Timestamp.now()),
+               note="run at the owner's request (2026-12-02) without passing the gate")
+    blob = json.dumps(art, sort_keys=True, default=str).encode(); open(f'{RES}/{ART}', 'wb').write(blob)
+    print('frozen', cfg, 'reproduces', got, 'R', R, 'sha', hashlib.sha256(blob).hexdigest()[:16], flush=True)
+
+
+def run_blind(verify=False, dry=False):
+    import hashlib
+    logf = f'{RES}/stage13_BLIND_RUN_LOG.json'; resf = f'{RES}/stage13_blind_results.json'
+    log = json.load(open(logf)) if os.path.exists(logf) else {}; allres = json.load(open(resf)) if os.path.exists(resf) else {}
+    if not dry and (NAME in log) != verify:
+        sys.exit('Refused: model V has already had its one run on 2024-2026 (use verify).' if not verify else 'Nothing to verify.')
+    assert bool(os.environ.get('S13_CUTOFF')) == dry
+    blob = open(f'{RES}/{ART}', 'rb').read(); sha = hashlib.sha256(blob).hexdigest(); fz = json.loads(blob); cfg = fz['setting']
+    dt = Data(['CNQ', 'XLE', 'XOP', 'SU', 'CVE', 'IMO'])
+    if dry:
+        yrs, months, folds = [2023], {2023: 9}, [dt.cal[dt.cal.year == y][0] for y in YEARS]; last = pd.Timestamp('2023-09-29')
+    else:
+        assert dt.cal.max() >= pd.Timestamp('2026-11-18')
+        assert abs(_noise(dt.r('CNQ'), dt.r('XLE'), dt.cal, pd.Timestamp('2024-01-01')) - fz['kalman_noise_R_for_2024_on']) < 1e-15, 'training rows differ'
+        yrs, months = BLIND_YEARS, BLIND_MONTHS; last = pd.Timestamp(L.BLIND_END)
+        folds = [dt.cal[dt.cal.year == y][0] for y in YEARS] + [dt.cal[dt.cal.year == 2024][0]]
+    m = Model(dt, 'CNQ', folds)
+    t = m.run(cfg, years=yrs, last_day=last)
+    if dry:
+        t = t[t.entry_date <= last]
+    per = {}
+    for y in yrs:
+        ty = t[t.entry_date.dt.year == y]; g = ty.groupby(ty.entry_date.dt.month).ret; tot = g.sum(); need = int(np.ceil(8 / 12 * months[y]))
+        per[y] = dict(n=int(len(ty)), G=round(float(ty.ret.mean()), 3) if len(ty) else None, WR=round(float((ty.ret > 0).mean() * 100), 1) if len(ty) else None,
+                      S=int((g.mean() > 1).sum()), GM=int((tot >= 5).sum()), losing_months=int((tot.round(2) < 0).sum()),
+                      worst_month=round(float(tot.min()), 2) if len(tot) else 0.0, months_with_trades=int(len(tot)), need=need, total_pct=round(float(ty.ret.sum()), 1))
+    r = t.ret.values; rng = np.random.default_rng(0); bs = [rng.choice(r, len(r)).mean() for _ in range(5000)] if len(r) else [np.nan]
+    ev = m.run(cfg, years=yrs, every_day=True, last_day=last); evy = ev.groupby(ev.entry_date.dt.year).ret.mean()
+    un = m.run(cfg, years=yrs, hedge=False, last_day=last)
+    upm = un.groupby(un.entry_date.dt.to_period('M')).ret.sum() if len(un) else pd.Series(dtype=float)
+    st = dict(setting=cfg, n=int(len(t)), G=round(float(r.mean()), 3) if len(r) else None, WR=round(float((r > 0).mean() * 100), 1) if len(r) else None,
+              S=[per[y]['S'] for y in yrs], GM=[per[y]['GM'] for y in yrs], losing_months=[per[y]['losing_months'] for y in yrs],
+              worst_month=[per[y]['worst_month'] for y in yrs], per_year=per, G_ci95=[round(float(np.percentile(bs, 2.5)), 2), round(float(np.percentile(bs, 97.5)), 2)],
+              worst_trade=round(float(r.min()), 2) if len(r) else None, best_trade=round(float(r.max()), 2) if len(r) else None, exits=t.reason.value_counts().to_dict(),
+              sides=t.side.value_counts().to_dict(), every_day_line_by_year={int(k): round(float(v), 3) for k, v in evy.items()},
+              excess_over_every_day=round(float(np.mean([x - evy[y] for x, y in zip(t.ret, t.entry_date.dt.year)])), 3) if len(t) else None,
+              unhedged_same_entries=dict(G=round(float(un.ret.mean()), 3) if len(un) else None, losing_months=int((upm.round(2) < 0).sum()), worst_month=round(float(upm.min()), 2) if len(upm) else None),
+              cost_note='two legs: a 1-cent-per-share cost applies to each leg')
+    payload = json.dumps(st, sort_keys=True, default=str)
+    if dry:
+        print('DRY 2023 Jan-Sep', {k: st[k] for k in ('n', 'G', 'WR', 'S', 'GM', 'losing_months', 'worst_month', 'exits')}, flush=True); return
+    if verify:
+        print('VERIFY', NAME, 'identical' if json.dumps(allres[NAME], sort_keys=True, default=str) == payload else 'DIFFERENT', flush=True); return
+    allres[NAME] = json.loads(payload)
+    log[NAME] = dict(frozen_artefact=ART, frozen_sha256=sha, ran_on=str(pd.Timestamp.now()), blind_window=[L.BLIND_START, L.BLIND_END], blind_look_number=len(log) + 1,
+                     project_test_run_number=25, result_sha256=hashlib.sha256(payload.encode()).hexdigest(), gate_passed=False,
+                     note="run at the owner's request (2026-12-02) without passing the gate")
+    json.dump(allres, open(resf, 'w'), indent=1); json.dump(log, open(logf, 'w'), indent=1)
+    t = t.assign(model=NAME, entry_time='16:00')
+    t[['model', 'signal_day', 'entry_date', 'entry_time', 'exit_date', 'anchor', 'side', 'beta', 'ret', 'reason']].to_csv(f'{RES}/stage16_blind_trades.csv', index=False)
+    t.assign(method=NAME, entry_price=t.entry, pnl=t.ret / 100 * t.entry)[['method', 'entry_date', 'entry_time', 'entry_price', 'pnl']].to_csv(f'{RES}/stage16_blind_trades_LOCAL_ONLY.csv', index=False)
+    print(NAME, {k: st[k] for k in ('n', 'G', 'WR', 'S', 'GM', 'losing_months', 'worst_month', 'G_ci95', 'worst_trade', 'exits', 'sides', 'excess_over_every_day', 'unhedged_same_entries')}, flush=True)
+    print('   by year', {y: (p['n'], p['G'], p['WR'], p['S'], p['GM'], p['losing_months'], p['worst_month'], p['months_with_trades'], p['total_pct']) for y, p in per.items()}, flush=True)
+
+
 if __name__ == '__main__':
-    {'select': select, 'select2': select2}.get(sys.argv[1] if len(sys.argv) > 1 else '', lambda: print(__doc__))()
+    {'select': select, 'select2': select2, 'freeze': freeze, 'dry': lambda: run_blind(dry=True), 'blind': run_blind, 'verify': lambda: run_blind(verify=True)}.get(sys.argv[1] if len(sys.argv) > 1 else '', lambda: print(__doc__))()

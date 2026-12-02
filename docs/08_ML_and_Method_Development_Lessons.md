@@ -865,4 +865,9 @@ nothing was run on 2024-2026.*
   mean-to-spread ratio of about 1.5 (annual Sharpe about 5); the best tested
   models reach about 0.3. Compute this before designing, so the size of the
   gap is known.
+- **(After run 25) Loss control on training years is a hypothesis, not a
+  property.** Model V kept every training year within the losing-month rule;
+  on 2024-2026 it had 3-4 losing months a year (worst -8.8%). The hedge still
+  cut the worst month from about -30% to about -9% and kept the average trade
+  positive, so the mechanism is real but weaker than the training years said.
 

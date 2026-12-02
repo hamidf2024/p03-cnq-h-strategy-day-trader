@@ -3,9 +3,11 @@
 Owner's request: "based on what you have learned, specifically based on top 5 models, can you innovate
 completely unique and new model which not existed before but can help to reach our goals".
 
-**Result: model V solves the half of goal 4 that every earlier model failed (it keeps losing months small,
-in every training year), but it trades too rarely for the months-of-+5% half, and the same engine does not
-work on the five peer stocks. It did not pass the gate, so it was not run on 2024-2026 (still 24 runs).**
+**Result: on the training years model V solved the half of goal 4 that every earlier model failed (it kept
+losing months small in every year), but it traded too rarely for the months-of-+5% half, and the same engine
+did not work on the five peer stocks. It did not pass the gate. At the owner's request it was then run once
+on 2024-2026 anyway (run 25, Section 5): +0.50% per trade, 61.8% winners, worst month -8.8% (against -30% for
+M, U, T), but 3-4 losing months a year and 2-3 months of +5%.**
 
 ## 1. What the top five taught, and the design that follows
 
@@ -59,9 +61,36 @@ stocks would raise the ratio only if the extra stocks had an edge, and they do n
 - Forward test of the frozen models M, O, L (and now T, U) on trades after 2026-11-20.
 - Goal 4 as written asks for a monthly ratio about five times what any tested model reaches.
 
+## 5. The run on 2024-2026 (owner's request, 2026-12-02)
+
+Setting chosen by the rule stated before the run (among the 8 settings that kept the losing-month rule in all
+training years: most months of +5% in the worst year, then S, then G): XLE anchor, 20-session window,
+threshold 1.0, +2% / -2%, both sides. `src/stage16_anchor.py freeze` (training data only) reproduced the
+training result exactly and stored the setting and the Kalman noise level for 2024 onward
+(`stage16_frozen_V16.json`, sha256 bbe20639975118b9...); `dry` rehearsed on Jan-Sep 2023; `blind` ran once;
+`verify` reproduced it; a second run is refused. Logged as test run 25, `gate_passed: false`.
+
+| | 2024 | 2025 | 2026 (11 months) | All |
+|---|---|---|---|---|
+| Trades | 50 | 50 | 31 | 131 |
+| G, % per trade (CNQ leg) | +0.44% | +0.64% | +0.35% | **+0.50%** (95% range +0.15 to +0.83) |
+| Win rate | 58.0% | 68.0% | 58.1% | **61.8%** |
+| S months | 3 | 4 | 4 | |
+| Months of +5% | 3 | 3 | 2 | |
+| Losing months (worst) | 3 (-8.8%) | 3 (-8.2%) | 4 (-7.2%) | |
+
+Exits: 76 targets, 45 stops, 10 time limits; 69 long-CNQ and 62 short-CNQ trades; worst trade -3.5%. The
+same entries without the hedge: +0.08% per trade, 18 losing months, worst -11.7%. Levels: WR1 only; inside
+the strict 5% loss limit. Scoreboard rank 11 of 31 (top five unchanged: M, U, T, O, P).
+
+Reading: the hedge kept losses far smaller than any CNQ-only campaign and the average trade stayed positive
+in every year, but the training-year control of losing months did not hold (3-4 a year, to -9%), and the
+per-trade edge halved (+1.09% to +0.50%). Each hedged trade has two legs, so trading costs are about double
+the 1-cent-per-share allowance used on the scoreboard.
+
 ## Code and results
 
-`src/stage16_anchor.py`; `results/experiments/stage16_anchor_selection.json` (V),
+`src/stage16_anchor.py` (select, select2, freeze, dry, blind, verify); `results/experiments/stage16_anchor_selection.json` (V),
 `stage16_anchor_v2_selection.json` (V2), `stage16_anchor_checks.json` (peers, six-stock account, monthly
-ratios, goal-4 requirement). Statistics only, no prices. A short sale needs a margin account at the
+ratios, goal-4 requirement), `stage16_frozen_V16.json`, `stage16_blind_trades.csv` (no prices). Statistics only, no prices. A short sale needs a margin account at the
 owner's broker; the goals do not price the short leg.

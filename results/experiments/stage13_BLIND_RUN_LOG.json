@@ -160,5 +160,19 @@
   "result_sha256": "f61130db9b7f1abb0fc8dc7c6a731a1b0441ba65a50cf81e449aebe403fb869d",
   "gate_passed": false,
   "note": "run at the owner's request (2026-12-02) without passing the Stage 15 gate"
+ },
+ "V16_sector_anchor": {
+  "frozen_artefact": "stage16_frozen_V16.json",
+  "frozen_sha256": "bbe20639975118b984911851dfa4f0a111cf3699b7af987e7af986c57d839c73",
+  "ran_on": "2026-12-02 03:11:14.135901",
+  "blind_window": [
+   "2024-01-01",
+   "2026-11-18"
+  ],
+  "blind_look_number": 15,
+  "project_test_run_number": 25,
+  "result_sha256": "1cc38cb42e91084f64f956e05837e487b12c6a7590fe6e0eb3c04c282a14ed72",
+  "gate_passed": false,
+  "note": "run at the owner's request (2026-12-02) without passing the gate"
  }
 }
