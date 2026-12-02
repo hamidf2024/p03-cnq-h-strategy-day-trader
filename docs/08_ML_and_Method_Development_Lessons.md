@@ -884,3 +884,8 @@ nothing was run on 2024-2026.*
   bets a year gives about 1-2. Without more independent bets or a much stronger
   forecast, no model design can close that gap.
 
+- **(Goal 4 eased to -10%, 2026-12-02) Relaxing one half of a two-sided goal
+  exposes the other.** With the loss floor at -10%, no model or training-year
+  design reaches GM1; the eight months of +5% a year became the binding half.
+  Re-run the upper-bound search after every goal change before promising
+  anything.

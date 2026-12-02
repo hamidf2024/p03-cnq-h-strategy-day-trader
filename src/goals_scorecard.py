@@ -93,7 +93,7 @@ GM_MONTH_TOTAL_PCT = 5.0
 # owner's rule of 2026-11-24 (third form): a year counts toward GM only if it has at most TWO negative months
 # and each of them is no worse than -3%
 GM_MAX_NEGATIVE_MONTHS = 2
-GM_WORST_NEGATIVE_MONTH_PCT = -3.0
+GM_WORST_NEGATIVE_MONTH_PCT = -10.0     # owner 2026-12-02 (fourth form): losing months allowed down to -10% (was -3%)
 MONTHS_IN_YEAR = {2024: 12, 2025: 12, 2026: 11}      # data ends 2026-11-18
 MIN_TRADES_FOR_RANK = 15
 # owner's risk rule (2026-11-23): two levels for the worst trade, 5% (strict) and 15% (wide)
