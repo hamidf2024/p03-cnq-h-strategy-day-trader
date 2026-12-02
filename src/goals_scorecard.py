@@ -119,9 +119,10 @@ def top10(ranked):
     return out
 
 
-STOP_AT_STRICT = {'R4_goal_shaped_exits', 'R7_one_a_month_stop5', 'R8_peer_fusion_stop5', 'V16_sector_anchor'}
+STOP_AT_STRICT = {'R4_goal_shaped_exits', 'R7_one_a_month_stop5', 'R8_peer_fusion_stop5', 'V16_sector_anchor', 'AC25_capped_daily'}
 STOP_AT_LIMIT = STOP_AT_STRICT | {'R9_one_a_month_stop15', 'R10_monthly_campaign_four_goals', 'R13_two_buys_stop15', 'R14_dip_campaign',
-                                  'T15_wavelet_campaign', 'U15_meta_label_campaign', 'Y20_lstm_campaign', 'Z20_regime_age_campaign', 'AA21_guarded_pyramid'}
+                                  'T15_wavelet_campaign', 'U15_meta_label_campaign', 'Y20_lstm_campaign', 'Z20_regime_age_campaign', 'AA21_guarded_pyramid',
+                                  'AB25_vol_target_campaign'}   # AD25 sizes trades up to 2x: its stake-basis losses can pass 15%, so it is judged by its worst trade
 
 META = {   # id: (display name, family, holding, stage, how the settings were chosen)
     'V1': ('V1', 'Intraday zone rule', 'same day', 1, 'original hand-set rules'),
@@ -161,6 +162,9 @@ META = {   # id: (display name, family, holding, stage, how the settings were ch
     'Y20_lstm_campaign': ('Y. LSTM campaign', 'Swing deep-learning model', 'up to 60 days', 20, 'walk-forward on 2020-2023; run without passing the training gate'),
     'Z20_regime_age_campaign': ('Z. Regime-age campaign', 'Swing ML model + change points', 'up to 60 days', 20, 'walk-forward on 2020-2023; run without passing the training gate'),
     'AA21_guarded_pyramid': ('AA. Guarded pyramid', 'Swing ML ensemble', 'up to 60 days', 21, 'walk-forward on 2020-2023; run without passing the training gate'),
+    'AB25_vol_target_campaign': ('AB. Volatility-sized target', 'Swing ML model + change points', 'up to 60 days', 25, 'walk-forward on 2020-2023; run without passing the training gate'),
+    'AC25_capped_daily': ('AC. Capped many-trade engine', 'Swing ML ensemble', 'up to 10 days', 25, 'walk-forward on 2020-2023; run without passing the training gate'),
+    'AD25_vol_sized': ('AD. Volatility-sized stakes', 'Swing ML model + change points', 'up to 60 days', 25, 'walk-forward on 2020-2023; run without passing the training gate; profit per $1,000 of stake'),
 }
 
 

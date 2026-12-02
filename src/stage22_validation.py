@@ -30,7 +30,8 @@ LEDGER = [
     ('Stage 14', 'model R', 8), ('Stage 14', 'goal-4 feasibility', 8627), ('Stage 14', 'hedged feasibility', 3882),
     ('Stage 15', 'research-list methods', 1640), ('Stage 16', 'model V (two families)', 72), ('Stage 17', 'model W', 48),
     ('Stage 18', 'one shot a month (model X)', 405), ('Stage 19', 'basket of six stocks', 384),
-    ('Stage 20', '36 forecasts x 40 bench settings, RL', 1442), ('Stage 21', 'model AA and AA2', 120)]
+    ('Stage 20', '36 forecasts x 40 bench settings, RL', 1442), ('Stage 21', 'model AA and AA2', 120),
+    ('Stage 24', 'month accounting', 24), ('Stage 25', 'adaptive exits', 24), ('Stage 25b', 'checks, capped engine, sizing', 35)]
 
 
 def main():
