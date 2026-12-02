@@ -1,0 +1,2870 @@
+{
+ "model": "V. Sector-anchored hedged reversion (Stage 16)",
+ "cutoff": "2023-12-29",
+ "family_size": 48,
+ "months_available": {
+  "2021": 10,
+  "2022": 12,
+  "2023": 12
+ },
+ "gate": "A. CNQ, each of 2021-2023: S >= need + 1, GM >= need + 1, at most two losing months,\nnone worse than -3%; G >= 1.25%, WR >= 55%. B. Above \"enter every day with the same pair and exit\" in every\nyear. C. The same setting with each peer (SU, CVE, IMO, XOM, CVX) as the traded stock against XLE: level 1\non S and GM in at least 14 of 18 stock-years (CNQ included), G >= 1.0%. D. Entries moved to 10:00 the next\nsession still level 1 on S and GM with G >= 1.0%. E. The hedge earns its place: the same entries without the\nhedge have more losing months in their worst year or a deeper worst month.",
+ "summary": {
+  "settings": 48,
+  "passes": 0,
+  "gate_A": 0,
+  "level1_three": 0,
+  "level1_four": 0,
+  "keep_losing_month_rule_all_years": 8,
+  "most_GM_months_worst_year": 3,
+  "best_G": 2.104
+ },
+ "settings": {
+  "{\"T\": 2.0, \"anchors\": \"XLE\", \"k\": 1.0, \"s\": 2.0, \"sides\": \"long\", \"w\": 10}": {
+   "n": 39,
+   "G": 0.836,
+   "WR": 66.7,
+   "stops": 11,
+   "worst_trade": -2.27,
+   "S": [
+    2,
+    4,
+    3
+   ],
+   "GM": [
+    1,
+    1,
+    1
+   ],
+   "losing_months": [
+    0,
+    3,
+    1
+   ],
+   "worst_month": [
+    2.04,
+    -6.67,
+    -0.74
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    6,
+    23,
+    10
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 2.13,
+    "2022": 0.58,
+    "2023": 1.13
+   },
+   "unhedged": {
+    "G": 0.596,
+    "losing_months": [
+     0,
+     3,
+     3
+    ],
+    "worst_month": [
+     2.14,
+     -3.58,
+     -8.28
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 2.0, \"anchors\": \"XLE\", \"k\": 1.0, \"s\": 2.0, \"sides\": \"both\", \"w\": 10}": {
+   "n": 73,
+   "G": 0.551,
+   "WR": 60.3,
+   "stops": 25,
+   "worst_trade": -2.77,
+   "S": [
+    2,
+    5,
+    3
+   ],
+   "GM": [
+    1,
+    1,
+    3
+   ],
+   "losing_months": [
+    1,
+    3,
+    3
+   ],
+   "worst_month": [
+    -8.35,
+    -6.67,
+    -4.77
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    14,
+    25,
+    34
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 0.65,
+    "2022": 0.73,
+    "2023": 0.34
+   },
+   "unhedged": {
+    "G": -0.069,
+    "losing_months": [
+     2,
+     3,
+     6
+    ],
+    "worst_month": [
+     -9.49,
+     -3.58,
+     -8.52
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"XLE\", \"k\": 1.0, \"s\": 3.0, \"sides\": \"long\", \"w\": 10}": {
+   "n": 42,
+   "G": 1.193,
+   "WR": 66.7,
+   "stops": 9,
+   "worst_trade": -3.37,
+   "S": [
+    2,
+    5,
+    3
+   ],
+   "GM": [
+    1,
+    2,
+    2
+   ],
+   "losing_months": [
+    0,
+    3,
+    0
+   ],
+   "worst_month": [
+    3.01,
+    -12.87,
+    3.05
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    6,
+    25,
+    11
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 2.73,
+    "2022": 0.77,
+    "2023": 1.66
+   },
+   "unhedged": {
+    "G": 0.523,
+    "losing_months": [
+     0,
+     4,
+     2
+    ],
+    "worst_month": [
+     3.05,
+     -7.61,
+     -6.81
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"XLE\", \"k\": 1.0, \"s\": 3.0, \"sides\": \"both\", \"w\": 10}": {
+   "n": 77,
+   "G": 0.661,
+   "WR": 59.7,
+   "stops": 23,
+   "worst_trade": -3.59,
+   "S": [
+    2,
+    6,
+    4
+   ],
+   "GM": [
+    1,
+    2,
+    4
+   ],
+   "losing_months": [
+    1,
+    3,
+    2
+   ],
+   "worst_month": [
+    -10.81,
+    -12.87,
+    -13.19
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    15,
+    27,
+    35
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 0.75,
+    "2022": 0.98,
+    "2023": 0.01
+   },
+   "unhedged": {
+    "G": -0.132,
+    "losing_months": [
+     2,
+     4,
+     6
+    ],
+    "worst_month": [
+     -12.58,
+     -7.61,
+     -9.38
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"XLE\", \"k\": 1.0, \"s\": 2.0, \"sides\": \"long\", \"w\": 10}": {
+   "n": 37,
+   "G": 1.009,
+   "WR": 59.5,
+   "stops": 13,
+   "worst_trade": -2.27,
+   "S": [
+    2,
+    4,
+    3
+   ],
+   "GM": [
+    1,
+    1,
+    2
+   ],
+   "losing_months": [
+    0,
+    4,
+    1
+   ],
+   "worst_month": [
+    3.01,
+    -6.18,
+    -0.74
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    6,
+    21,
+    10
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 2.02,
+    "2022": 0.67,
+    "2023": 1.59
+   },
+   "unhedged": {
+    "G": 0.418,
+    "losing_months": [
+     0,
+     4,
+     2
+    ],
+    "worst_month": [
+     3.05,
+     -3.58,
+     -8.28
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"XLE\", \"k\": 1.0, \"s\": 2.0, \"sides\": \"both\", \"w\": 10}": {
+   "n": 68,
+   "G": 0.452,
+   "WR": 50.0,
+   "stops": 31,
+   "worst_trade": -2.77,
+   "S": [
+    2,
+    5,
+    3
+   ],
+   "GM": [
+    1,
+    1,
+    3
+   ],
+   "losing_months": [
+    1,
+    4,
+    4
+   ],
+   "worst_month": [
+    -8.35,
+    -6.18,
+    -9.03
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    12,
+    23,
+    33
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 0.29,
+    "2022": 0.92,
+    "2023": 0.12
+   },
+   "unhedged": {
+    "G": -0.279,
+    "losing_months": [
+     2,
+     4,
+     6
+    ],
+    "worst_month": [
+     -9.49,
+     -4.23,
+     -8.52
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 2.0, \"anchors\": \"XLE\", \"k\": 1.5, \"s\": 2.0, \"sides\": \"long\", \"w\": 10}": {
+   "n": 20,
+   "G": 1.472,
+   "WR": 85.0,
+   "stops": 3,
+   "worst_trade": -2.25,
+   "S": [
+    1,
+    4,
+    3
+   ],
+   "GM": [
+    0,
+    2,
+    0
+   ],
+   "losing_months": [
+    0,
+    2,
+    0
+   ],
+   "worst_month": [
+    4.12,
+    -2.11,
+    1.28
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    2,
+    15,
+    3
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 1.98,
+    "2022": 1.63,
+    "2023": 1.75
+   },
+   "unhedged": {
+    "G": 1.027,
+    "losing_months": [
+     0,
+     1,
+     2
+    ],
+    "worst_month": [
+     0.64,
+     -2.02,
+     -2.16
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 2.0, \"anchors\": \"XLE\", \"k\": 1.5, \"s\": 2.0, \"sides\": \"both\", \"w\": 10}": {
+   "n": 41,
+   "G": 1.38,
+   "WR": 80.5,
+   "stops": 6,
+   "worst_trade": -2.25,
+   "S": [
+    2,
+    5,
+    5
+   ],
+   "GM": [
+    2,
+    2,
+    1
+   ],
+   "losing_months": [
+    0,
+    2,
+    0
+   ],
+   "worst_month": [
+    5.63,
+    -2.11,
+    0.74
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    7,
+    16,
+    18
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 1.65,
+    "2022": 1.68,
+    "2023": 1.03
+   },
+   "unhedged": {
+    "G": 0.327,
+    "losing_months": [
+     1,
+     1,
+     5
+    ],
+    "worst_month": [
+     -4.99,
+     -2.02,
+     -6.75
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"XLE\", \"k\": 1.5, \"s\": 3.0, \"sides\": \"long\", \"w\": 10}": {
+   "n": 19,
+   "G": 1.82,
+   "WR": 78.9,
+   "stops": 3,
+   "worst_trade": -3.37,
+   "S": [
+    1,
+    3,
+    3
+   ],
+   "GM": [
+    1,
+    2,
+    0
+   ],
+   "losing_months": [
+    0,
+    3,
+    0
+   ],
+   "worst_month": [
+    6.23,
+    -3.6,
+    1.28
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    2,
+    14,
+    3
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 2.74,
+    "2022": 2.0,
+    "2023": 1.89
+   },
+   "unhedged": {
+    "G": 0.816,
+    "losing_months": [
+     0,
+     2,
+     2
+    ],
+    "worst_month": [
+     0.64,
+     -9.35,
+     -3.49
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"XLE\", \"k\": 1.5, \"s\": 3.0, \"sides\": \"both\", \"w\": 10}": {
+   "n": 42,
+   "G": 1.407,
+   "WR": 71.4,
+   "stops": 8,
+   "worst_trade": -3.37,
+   "S": [
+    2,
+    4,
+    6
+   ],
+   "GM": [
+    2,
+    2,
+    1
+   ],
+   "losing_months": [
+    0,
+    3,
+    2
+   ],
+   "worst_month": [
+    6.15,
+    -3.6,
+    -5.23
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    8,
+    15,
+    19
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 1.92,
+    "2022": 2.11,
+    "2023": 0.29
+   },
+   "unhedged": {
+    "G": 0.349,
+    "losing_months": [
+     1,
+     2,
+     5
+    ],
+    "worst_month": [
+     -6.65,
+     -9.35,
+     -3.49
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"XLE\", \"k\": 1.5, \"s\": 2.0, \"sides\": \"long\", \"w\": 10}": {
+   "n": 19,
+   "G": 1.621,
+   "WR": 73.7,
+   "stops": 5,
+   "worst_trade": -2.28,
+   "S": [
+    1,
+    3,
+    3
+   ],
+   "GM": [
+    1,
+    2,
+    0
+   ],
+   "losing_months": [
+    0,
+    3,
+    0
+   ],
+   "worst_month": [
+    6.23,
+    -6.61,
+    1.28
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    2,
+    14,
+    3
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 2.9,
+    "2022": 1.65,
+    "2023": 2.2
+   },
+   "unhedged": {
+    "G": 0.789,
+    "losing_months": [
+     0,
+     2,
+     2
+    ],
+    "worst_month": [
+     0.64,
+     -2.12,
+     -2.16
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"XLE\", \"k\": 1.5, \"s\": 2.0, \"sides\": \"both\", \"w\": 10}": {
+   "n": 38,
+   "G": 1.357,
+   "WR": 68.4,
+   "stops": 10,
+   "worst_trade": -2.28,
+   "S": [
+    2,
+    4,
+    5
+   ],
+   "GM": [
+    2,
+    2,
+    1
+   ],
+   "losing_months": [
+    0,
+    3,
+    1
+   ],
+   "worst_month": [
+    6.15,
+    -6.61,
+    -3.72
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    6,
+    15,
+    17
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 2.01,
+    "2022": 1.77,
+    "2023": 0.77
+   },
+   "unhedged": {
+    "G": 0.275,
+    "losing_months": [
+     1,
+     2,
+     4
+    ],
+    "worst_month": [
+     -3.96,
+     -2.12,
+     -6.75
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 2.0, \"anchors\": \"XLE\", \"k\": 1.0, \"s\": 2.0, \"sides\": \"long\", \"w\": 20}": {
+   "n": 21,
+   "G": 1.108,
+   "WR": 76.2,
+   "stops": 4,
+   "worst_trade": -2.13,
+   "S": [
+    0,
+    4,
+    0
+   ],
+   "GM": [
+    0,
+    2,
+    0
+   ],
+   "losing_months": [
+    0,
+    0,
+    1
+   ],
+   "worst_month": [
+    0.0,
+    0.01,
+    -0.02
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    0,
+    17,
+    4
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": null,
+    "2022": 1.66,
+    "2023": -0.04
+   },
+   "unhedged": {
+    "G": -0.504,
+    "losing_months": [
+     0,
+     5,
+     1
+    ],
+    "worst_month": [
+     0.0,
+     -2.6,
+     -0.06
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 2.0, \"anchors\": \"XLE\", \"k\": 1.0, \"s\": 2.0, \"sides\": \"both\", \"w\": 20}": {
+   "n": 64,
+   "G": 1.088,
+   "WR": 73.4,
+   "stops": 14,
+   "worst_trade": -2.67,
+   "S": [
+    3,
+    5,
+    3
+   ],
+   "GM": [
+    2,
+    2,
+    1
+   ],
+   "losing_months": [
+    0,
+    0,
+    2
+   ],
+   "worst_month": [
+    4.21,
+    2.02,
+    -2.83
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    12,
+    19,
+    33
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 2.04,
+    "2022": 1.74,
+    "2023": 0.27
+   },
+   "unhedged": {
+    "G": 0.157,
+    "losing_months": [
+     0,
+     5,
+     4
+    ],
+    "worst_month": [
+     -0.0,
+     -2.6,
+     -5.5
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"XLE\", \"k\": 1.0, \"s\": 3.0, \"sides\": \"long\", \"w\": 20}": {
+   "n": 17,
+   "G": 2.092,
+   "WR": 88.2,
+   "stops": 1,
+   "worst_trade": -3.37,
+   "S": [
+    0,
+    4,
+    1
+   ],
+   "GM": [
+    0,
+    2,
+    1
+   ],
+   "losing_months": [
+    0,
+    1,
+    1
+   ],
+   "worst_month": [
+    0.0,
+    -0.25,
+    -0.39
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    0,
+    13,
+    4
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": null,
+    "2022": 2.81,
+    "2023": 0.83
+   },
+   "unhedged": {
+    "G": -0.301,
+    "losing_months": [
+     0,
+     4,
+     1
+    ],
+    "worst_month": [
+     0.0,
+     -5.65,
+     -0.07
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"XLE\", \"k\": 1.0, \"s\": 3.0, \"sides\": \"both\", \"w\": 20}": {
+   "n": 59,
+   "G": 1.309,
+   "WR": 71.2,
+   "stops": 10,
+   "worst_trade": -3.37,
+   "S": [
+    3,
+    5,
+    3
+   ],
+   "GM": [
+    1,
+    2,
+    3
+   ],
+   "losing_months": [
+    0,
+    1,
+    4
+   ],
+   "worst_month": [
+    4.25,
+    -0.25,
+    -4.63
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    13,
+    15,
+    31
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 1.52,
+    "2022": 2.91,
+    "2023": -0.06
+   },
+   "unhedged": {
+    "G": 0.352,
+    "losing_months": [
+     1,
+     4,
+     4
+    ],
+    "worst_month": [
+     -0.57,
+     -5.65,
+     -10.75
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"XLE\", \"k\": 1.0, \"s\": 2.0, \"sides\": \"long\", \"w\": 20}": {
+   "n": 18,
+   "G": 1.062,
+   "WR": 66.7,
+   "stops": 5,
+   "worst_trade": -2.28,
+   "S": [
+    0,
+    3,
+    0
+   ],
+   "GM": [
+    0,
+    1,
+    0
+   ],
+   "losing_months": [
+    0,
+    1,
+    1
+   ],
+   "worst_month": [
+    0.0,
+    -4.36,
+    -0.39
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    0,
+    14,
+    4
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": null,
+    "2022": 1.76,
+    "2023": -0.16
+   },
+   "unhedged": {
+    "G": -0.086,
+    "losing_months": [
+     0,
+     4,
+     0
+    ],
+    "worst_month": [
+     0.0,
+     -2.6,
+     0.88
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"XLE\", \"k\": 1.0, \"s\": 2.0, \"sides\": \"both\", \"w\": 20}": {
+   "n": 54,
+   "G": 0.999,
+   "WR": 63.0,
+   "stops": 15,
+   "worst_trade": -2.67,
+   "S": [
+    1,
+    5,
+    4
+   ],
+   "GM": [
+    0,
+    1,
+    2
+   ],
+   "losing_months": [
+    0,
+    1,
+    4
+   ],
+   "worst_month": [
+    1.01,
+    -4.36,
+    -2.76
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    8,
+    16,
+    30
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 0.98,
+    "2022": 1.97,
+    "2023": 0.37
+   },
+   "unhedged": {
+    "G": 0.265,
+    "losing_months": [
+     1,
+     5,
+     4
+    ],
+    "worst_month": [
+     -3.09,
+     -2.6,
+     -5.35
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 2.0, \"anchors\": \"XLE\", \"k\": 1.5, \"s\": 2.0, \"sides\": \"long\", \"w\": 20}": {
+   "n": 2,
+   "passes": false
+  },
+  "{\"T\": 2.0, \"anchors\": \"XLE\", \"k\": 1.5, \"s\": 2.0, \"sides\": \"both\", \"w\": 20}": {
+   "n": 19,
+   "G": 1.861,
+   "WR": 89.5,
+   "stops": 1,
+   "worst_trade": -2.0,
+   "S": [
+    2,
+    2,
+    5
+   ],
+   "GM": [
+    1,
+    0,
+    2
+   ],
+   "losing_months": [
+    0,
+    0,
+    0
+   ],
+   "worst_month": [
+    2.1,
+    2.02,
+    2.06
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    3,
+    3,
+    13
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 2.49,
+    "2022": 2.4,
+    "2023": 1.39
+   },
+   "unhedged": {
+    "G": 1.379,
+    "losing_months": [
+     0,
+     1,
+     1
+    ],
+    "worst_month": [
+     -0.0,
+     -0.02,
+     -1.26
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"XLE\", \"k\": 1.5, \"s\": 3.0, \"sides\": \"long\", \"w\": 20}": {
+   "n": 2,
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"XLE\", \"k\": 1.5, \"s\": 3.0, \"sides\": \"both\", \"w\": 20}": {
+   "n": 20,
+   "G": 2.104,
+   "WR": 80.0,
+   "stops": 1,
+   "worst_trade": -3.08,
+   "S": [
+    2,
+    2,
+    3
+   ],
+   "GM": [
+    1,
+    1,
+    2
+   ],
+   "losing_months": [
+    0,
+    0,
+    2
+   ],
+   "worst_month": [
+    3.04,
+    3.06,
+    -0.19
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    3,
+    3,
+    14
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 2.68,
+    "2022": 3.77,
+    "2023": 1.06
+   },
+   "unhedged": {
+    "G": 1.683,
+    "losing_months": [
+     0,
+     0,
+     2
+    ],
+    "worst_month": [
+     3.03,
+     0.02,
+     -3.45
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"XLE\", \"k\": 1.5, \"s\": 2.0, \"sides\": \"long\", \"w\": 20}": {
+   "n": 2,
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"XLE\", \"k\": 1.5, \"s\": 2.0, \"sides\": \"both\", \"w\": 20}": {
+   "n": 19,
+   "G": 2.104,
+   "WR": 78.9,
+   "stops": 1,
+   "worst_trade": -2.0,
+   "S": [
+    2,
+    2,
+    3
+   ],
+   "GM": [
+    1,
+    1,
+    2
+   ],
+   "losing_months": [
+    0,
+    0,
+    2
+   ],
+   "worst_month": [
+    3.04,
+    3.06,
+    -0.19
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    3,
+    3,
+    13
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 2.84,
+    "2022": 3.69,
+    "2023": 1.33
+   },
+   "unhedged": {
+    "G": 1.694,
+    "losing_months": [
+     0,
+     0,
+     2
+    ],
+    "worst_month": [
+     1.03,
+     1.02,
+     -2.07
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 2.0, \"anchors\": \"five\", \"k\": 1.0, \"s\": 2.0, \"sides\": \"long\", \"w\": 10}": {
+   "n": 83,
+   "G": 0.466,
+   "WR": 57.8,
+   "stops": 30,
+   "worst_trade": -2.55,
+   "S": [
+    4,
+    3,
+    3
+   ],
+   "GM": [
+    1,
+    2,
+    3
+   ],
+   "losing_months": [
+    0,
+    5,
+    2
+   ],
+   "worst_month": [
+    2.02,
+    -6.67,
+    -8.32
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    12,
+    33,
+    38
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 1.32,
+    "2022": 0.36,
+    "2023": 0.3
+   },
+   "unhedged": {
+    "G": 0.238,
+    "losing_months": [
+     0,
+     4,
+     6
+    ],
+    "worst_month": [
+     2.14,
+     -5.99,
+     -10.34
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 2.0, \"anchors\": \"five\", \"k\": 1.0, \"s\": 2.0, \"sides\": \"both\", \"w\": 10}": {
+   "n": 188,
+   "G": 0.36,
+   "WR": 56.9,
+   "stops": 75,
+   "worst_trade": -3.83,
+   "S": [
+    3,
+    0,
+    4
+   ],
+   "GM": [
+    2,
+    4,
+    4
+   ],
+   "losing_months": [
+    1,
+    5,
+    6
+   ],
+   "worst_month": [
+    -2.17,
+    -6.67,
+    -8.32
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    40,
+    68,
+    80
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 0.81,
+    "2022": 0.5,
+    "2023": 0.01
+   },
+   "unhedged": {
+    "G": -0.16,
+    "losing_months": [
+     3,
+     6,
+     8
+    ],
+    "worst_month": [
+     -8.88,
+     -7.43,
+     -10.59
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"five\", \"k\": 1.0, \"s\": 3.0, \"sides\": \"long\", \"w\": 10}": {
+   "n": 74,
+   "G": 0.402,
+   "WR": 54.1,
+   "stops": 23,
+   "worst_trade": -3.38,
+   "S": [
+    4,
+    2,
+    5
+   ],
+   "GM": [
+    1,
+    1,
+    4
+   ],
+   "losing_months": [
+    0,
+    6,
+    2
+   ],
+   "worst_month": [
+    3.01,
+    -15.51,
+    -11.39
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    10,
+    31,
+    33
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 2.13,
+    "2022": -0.39,
+    "2023": 0.39
+   },
+   "unhedged": {
+    "G": 0.229,
+    "losing_months": [
+     0,
+     5,
+     5
+    ],
+    "worst_month": [
+     3.05,
+     -17.24,
+     -9.2
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"five\", \"k\": 1.0, \"s\": 3.0, \"sides\": \"both\", \"w\": 10}": {
+   "n": 176,
+   "G": 0.438,
+   "WR": 56.2,
+   "stops": 52,
+   "worst_trade": -3.53,
+   "S": [
+    2,
+    3,
+    6
+   ],
+   "GM": [
+    1,
+    4,
+    6
+   ],
+   "losing_months": [
+    2,
+    6,
+    5
+   ],
+   "worst_month": [
+    -2.62,
+    -15.51,
+    -15.33
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    31,
+    66,
+    79
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 0.68,
+    "2022": 0.74,
+    "2023": -0.23
+   },
+   "unhedged": {
+    "G": -0.077,
+    "losing_months": [
+     3,
+     8,
+     7
+    ],
+    "worst_month": [
+     -13.09,
+     -17.24,
+     -10.2
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"five\", \"k\": 1.0, \"s\": 2.0, \"sides\": \"long\", \"w\": 10}": {
+   "n": 69,
+   "G": 0.24,
+   "WR": 43.5,
+   "stops": 33,
+   "worst_trade": -2.55,
+   "S": [
+    3,
+    1,
+    3
+   ],
+   "GM": [
+    1,
+    1,
+    2
+   ],
+   "losing_months": [
+    0,
+    7,
+    3
+   ],
+   "worst_month": [
+    3.01,
+    -5.6,
+    -8.32
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    10,
+    28,
+    31
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 1.35,
+    "2022": -0.11,
+    "2023": 0.23
+   },
+   "unhedged": {
+    "G": 0.186,
+    "losing_months": [
+     0,
+     6,
+     6
+    ],
+    "worst_month": [
+     3.05,
+     -10.53,
+     -10.34
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"five\", \"k\": 1.0, \"s\": 2.0, \"sides\": \"both\", \"w\": 10}": {
+   "n": 152,
+   "G": 0.288,
+   "WR": 48.7,
+   "stops": 71,
+   "worst_trade": -2.77,
+   "S": [
+    1,
+    3,
+    2
+   ],
+   "GM": [
+    1,
+    3,
+    4
+   ],
+   "losing_months": [
+    3,
+    6,
+    5
+   ],
+   "worst_month": [
+    -4.23,
+    -4.57,
+    -8.32
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    26,
+    59,
+    67
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": -0.03,
+    "2022": 0.88,
+    "2023": -0.11
+   },
+   "unhedged": {
+    "G": -0.04,
+    "losing_months": [
+     4,
+     8,
+     7
+    ],
+    "worst_month": [
+     -7.49,
+     -10.53,
+     -10.59
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 2.0, \"anchors\": \"five\", \"k\": 1.5, \"s\": 2.0, \"sides\": \"long\", \"w\": 10}": {
+   "n": 40,
+   "G": 0.81,
+   "WR": 70.0,
+   "stops": 11,
+   "worst_trade": -2.65,
+   "S": [
+    2,
+    4,
+    3
+   ],
+   "GM": [
+    1,
+    1,
+    2
+   ],
+   "losing_months": [
+    0,
+    3,
+    1
+   ],
+   "worst_month": [
+    2.06,
+    -9.3,
+    -6.25
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    7,
+    18,
+    15
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 2.01,
+    "2022": 0.55,
+    "2023": 0.67
+   },
+   "unhedged": {
+    "G": 0.849,
+    "losing_months": [
+     0,
+     2,
+     3
+    ],
+    "worst_month": [
+     2.39,
+     -6.49,
+     -2.16
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 2.0, \"anchors\": \"five\", \"k\": 1.5, \"s\": 2.0, \"sides\": \"both\", \"w\": 10}": {
+   "n": 108,
+   "G": 0.708,
+   "WR": 64.8,
+   "stops": 34,
+   "worst_trade": -2.65,
+   "S": [
+    2,
+    4,
+    6
+   ],
+   "GM": [
+    2,
+    5,
+    3
+   ],
+   "losing_months": [
+    1,
+    4,
+    4
+   ],
+   "worst_month": [
+    -4.2,
+    -9.3,
+    -8.32
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    24,
+    41,
+    43
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 0.98,
+    "2022": 1.01,
+    "2023": 0.29
+   },
+   "unhedged": {
+    "G": -0.021,
+    "losing_months": [
+     3,
+     5,
+     8
+    ],
+    "worst_month": [
+     -4.99,
+     -6.49,
+     -10.59
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"five\", \"k\": 1.5, \"s\": 3.0, \"sides\": \"long\", \"w\": 10}": {
+   "n": 41,
+   "G": 0.66,
+   "WR": 61.0,
+   "stops": 12,
+   "worst_trade": -4.0,
+   "S": [
+    2,
+    3,
+    3
+   ],
+   "GM": [
+    1,
+    1,
+    3
+   ],
+   "losing_months": [
+    0,
+    4,
+    1
+   ],
+   "worst_month": [
+    3.11,
+    -13.4,
+    -11.51
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    7,
+    18,
+    16
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 2.77,
+    "2022": -0.1,
+    "2023": 0.4
+   },
+   "unhedged": {
+    "G": 0.846,
+    "losing_months": [
+     0,
+     3,
+     1
+    ],
+    "worst_month": [
+     3.32,
+     -16.77,
+     -7.16
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"five\", \"k\": 1.5, \"s\": 3.0, \"sides\": \"both\", \"w\": 10}": {
+   "n": 101,
+   "G": 0.727,
+   "WR": 62.4,
+   "stops": 27,
+   "worst_trade": -4.0,
+   "S": [
+    1,
+    5,
+    5
+   ],
+   "GM": [
+    1,
+    4,
+    5
+   ],
+   "losing_months": [
+    2,
+    4,
+    4
+   ],
+   "worst_month": [
+    -3.03,
+    -13.4,
+    -15.33
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    19,
+    39,
+    43
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 0.89,
+    "2022": 1.28,
+    "2023": -0.14
+   },
+   "unhedged": {
+    "G": -0.008,
+    "losing_months": [
+     2,
+     6,
+     6
+    ],
+    "worst_month": [
+     -6.65,
+     -16.77,
+     -12.35
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"five\", \"k\": 1.5, \"s\": 2.0, \"sides\": \"long\", \"w\": 10}": {
+   "n": 39,
+   "G": 0.669,
+   "WR": 56.4,
+   "stops": 16,
+   "worst_trade": -2.65,
+   "S": [
+    2,
+    2,
+    3
+   ],
+   "GM": [
+    1,
+    1,
+    3
+   ],
+   "losing_months": [
+    0,
+    5,
+    1
+   ],
+   "worst_month": [
+    3.11,
+    -9.3,
+    -6.25
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    7,
+    17,
+    15
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 2.21,
+    "2022": -0.28,
+    "2023": 1.13
+   },
+   "unhedged": {
+    "G": 0.645,
+    "losing_months": [
+     0,
+     3,
+     2
+    ],
+    "worst_month": [
+     3.32,
+     -6.49,
+     -6.99
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"five\", \"k\": 1.5, \"s\": 2.0, \"sides\": \"both\", \"w\": 10}": {
+   "n": 96,
+   "G": 0.762,
+   "WR": 58.3,
+   "stops": 36,
+   "worst_trade": -2.65,
+   "S": [
+    1,
+    4,
+    5
+   ],
+   "GM": [
+    1,
+    4,
+    5
+   ],
+   "losing_months": [
+    2,
+    5,
+    4
+   ],
+   "worst_month": [
+    -4.2,
+    -9.3,
+    -6.71
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    19,
+    38,
+    39
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 0.38,
+    "2022": 1.19,
+    "2023": 0.56
+   },
+   "unhedged": {
+    "G": 0.018,
+    "losing_months": [
+     3,
+     6,
+     7
+    ],
+    "worst_month": [
+     -5.38,
+     -6.49,
+     -10.59
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 2.0, \"anchors\": \"five\", \"k\": 1.0, \"s\": 2.0, \"sides\": \"long\", \"w\": 20}": {
+   "n": 67,
+   "G": 0.421,
+   "WR": 56.7,
+   "stops": 29,
+   "worst_trade": -2.54,
+   "S": [
+    1,
+    1,
+    7
+   ],
+   "GM": [
+    0,
+    1,
+    5
+   ],
+   "losing_months": [
+    0,
+    5,
+    2
+   ],
+   "worst_month": [
+    2.37,
+    -9.19,
+    -8.65
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    9,
+    23,
+    35
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 0.64,
+    "2022": -0.29,
+    "2023": 0.78
+   },
+   "unhedged": {
+    "G": -0.203,
+    "losing_months": [
+     0,
+     6,
+     6
+    ],
+    "worst_month": [
+     4.65,
+     -7.3,
+     -6.48
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 2.0, \"anchors\": \"five\", \"k\": 1.0, \"s\": 2.0, \"sides\": \"both\", \"w\": 20}": {
+   "n": 182,
+   "G": 0.425,
+   "WR": 58.8,
+   "stops": 71,
+   "worst_trade": -6.26,
+   "S": [
+    3,
+    1,
+    6
+   ],
+   "GM": [
+    3,
+    1,
+    7
+   ],
+   "losing_months": [
+    2,
+    6,
+    4
+   ],
+   "worst_month": [
+    -5.27,
+    -9.19,
+    -10.33
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    35,
+    45,
+    102
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 0.73,
+    "2022": 0.05,
+    "2023": 0.35
+   },
+   "unhedged": {
+    "G": -0.107,
+    "losing_months": [
+     1,
+     10,
+     7
+    ],
+    "worst_month": [
+     -0.08,
+     -7.3,
+     -10.44
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"five\", \"k\": 1.0, \"s\": 3.0, \"sides\": \"long\", \"w\": 20}": {
+   "n": 61,
+   "G": 1.637,
+   "WR": 72.1,
+   "stops": 13,
+   "worst_trade": -4.0,
+   "S": [
+    2,
+    4,
+    7
+   ],
+   "GM": [
+    1,
+    3,
+    7
+   ],
+   "losing_months": [
+    0,
+    3,
+    2
+   ],
+   "worst_month": [
+    3.11,
+    -13.35,
+    -12.46
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    7,
+    23,
+    31
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 2.75,
+    "2022": 1.51,
+    "2023": 1.18
+   },
+   "unhedged": {
+    "G": 0.372,
+    "losing_months": [
+     0,
+     6,
+     4
+    ],
+    "worst_month": [
+     6.67,
+     -8.71,
+     -8.01
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"five\", \"k\": 1.0, \"s\": 3.0, \"sides\": \"both\", \"w\": 20}": {
+   "n": 155,
+   "G": 1.127,
+   "WR": 67.1,
+   "stops": 32,
+   "worst_trade": -4.0,
+   "S": [
+    3,
+    5,
+    5
+   ],
+   "GM": [
+    3,
+    5,
+    7
+   ],
+   "losing_months": [
+    2,
+    4,
+    4
+   ],
+   "worst_month": [
+    -9.45,
+    -13.35,
+    -6.2
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    25,
+    47,
+    83
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 1.16,
+    "2022": 1.54,
+    "2023": 0.46
+   },
+   "unhedged": {
+    "G": -0.27,
+    "losing_months": [
+     1,
+     9,
+     8
+    ],
+    "worst_month": [
+     -7.41,
+     -12.88,
+     -13.86
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"five\", \"k\": 1.0, \"s\": 2.0, \"sides\": \"long\", \"w\": 20}": {
+   "n": 63,
+   "G": 0.723,
+   "WR": 52.4,
+   "stops": 30,
+   "worst_trade": -2.54,
+   "S": [
+    1,
+    2,
+    6
+   ],
+   "GM": [
+    1,
+    1,
+    5
+   ],
+   "losing_months": [
+    0,
+    5,
+    2
+   ],
+   "worst_month": [
+    1.4,
+    -9.19,
+    -8.65
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    9,
+    23,
+    31
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 0.65,
+    "2022": 0.13,
+    "2023": 1.15
+   },
+   "unhedged": {
+    "G": 0.05,
+    "losing_months": [
+     0,
+     6,
+     5
+    ],
+    "worst_month": [
+     6.67,
+     -7.3,
+     -6.48
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"five\", \"k\": 1.0, \"s\": 2.0, \"sides\": \"both\", \"w\": 20}": {
+   "n": 159,
+   "G": 0.674,
+   "WR": 53.5,
+   "stops": 67,
+   "worst_trade": -5.06,
+   "S": [
+    2,
+    3,
+    4
+   ],
+   "GM": [
+    2,
+    3,
+    5
+   ],
+   "losing_months": [
+    2,
+    4,
+    5
+   ],
+   "worst_month": [
+    -4.2,
+    -9.19,
+    -4.21
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    24,
+    48,
+    87
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 1.06,
+    "2022": 0.85,
+    "2023": 0.36
+   },
+   "unhedged": {
+    "G": -0.387,
+    "losing_months": [
+     3,
+     9,
+     9
+    ],
+    "worst_month": [
+     -4.34,
+     -7.3,
+     -10.44
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": true,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 2.0, \"anchors\": \"five\", \"k\": 1.5, \"s\": 2.0, \"sides\": \"long\", \"w\": 20}": {
+   "n": 20,
+   "G": -0.77,
+   "WR": 35.0,
+   "stops": 13,
+   "worst_trade": -3.73,
+   "S": [
+    1,
+    0,
+    4
+   ],
+   "GM": [
+    0,
+    0,
+    0
+   ],
+   "losing_months": [
+    0,
+    2,
+    2
+   ],
+   "worst_month": [
+    2.06,
+    -11.06,
+    -8.65
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    1,
+    10,
+    9
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 1.98,
+    "2022": -1.2,
+    "2023": -0.48
+   },
+   "unhedged": {
+    "G": -0.685,
+    "losing_months": [
+     0,
+     3,
+     2
+    ],
+    "worst_month": [
+     2.39,
+     -7.3,
+     -6.48
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 2.0, \"anchors\": \"five\", \"k\": 1.5, \"s\": 2.0, \"sides\": \"both\", \"w\": 20}": {
+   "n": 86,
+   "G": 0.36,
+   "WR": 55.8,
+   "stops": 37,
+   "worst_trade": -3.73,
+   "S": [
+    2,
+    2,
+    4
+   ],
+   "GM": [
+    2,
+    1,
+    2
+   ],
+   "losing_months": [
+    1,
+    3,
+    5
+   ],
+   "worst_month": [
+    -2.0,
+    -11.06,
+    -10.36
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    15,
+    30,
+    41
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 1.08,
+    "2022": 0.71,
+    "2023": -0.2
+   },
+   "unhedged": {
+    "G": -0.179,
+    "losing_months": [
+     0,
+     7,
+     4
+    ],
+    "worst_month": [
+     6.39,
+     -8.78,
+     -10.26
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"five\", \"k\": 1.5, \"s\": 3.0, \"sides\": \"long\", \"w\": 20}": {
+   "n": 24,
+   "G": -0.302,
+   "WR": 41.7,
+   "stops": 12,
+   "worst_trade": -3.73,
+   "S": [
+    1,
+    1,
+    4
+   ],
+   "GM": [
+    0,
+    1,
+    1
+   ],
+   "losing_months": [
+    0,
+    2,
+    2
+   ],
+   "worst_month": [
+    3.11,
+    -13.87,
+    -12.46
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    1,
+    10,
+    13
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 2.73,
+    "2022": -0.09,
+    "2023": -0.93
+   },
+   "unhedged": {
+    "G": -0.549,
+    "losing_months": [
+     0,
+     3,
+     1
+    ],
+    "worst_month": [
+     3.32,
+     -13.44,
+     -7.77
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"five\", \"k\": 1.5, \"s\": 3.0, \"sides\": \"both\", \"w\": 20}": {
+   "n": 80,
+   "G": 0.581,
+   "WR": 56.2,
+   "stops": 25,
+   "worst_trade": -5.78,
+   "S": [
+    2,
+    3,
+    4
+   ],
+   "GM": [
+    2,
+    3,
+    3
+   ],
+   "losing_months": [
+    1,
+    4,
+    6
+   ],
+   "worst_month": [
+    -12.12,
+    -13.87,
+    -12.39
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    13,
+    27,
+    40
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 1.04,
+    "2022": 1.8,
+    "2023": -0.77
+   },
+   "unhedged": {
+    "G": -0.263,
+    "losing_months": [
+     0,
+     6,
+     5
+    ],
+    "worst_month": [
+     3.03,
+     -13.44,
+     -12.95
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": false
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"five\", \"k\": 1.5, \"s\": 2.0, \"sides\": \"long\", \"w\": 20}": {
+   "n": 20,
+   "G": -0.293,
+   "WR": 35.0,
+   "stops": 13,
+   "worst_trade": -3.73,
+   "S": [
+    1,
+    0,
+    4
+   ],
+   "GM": [
+    0,
+    0,
+    1
+   ],
+   "losing_months": [
+    0,
+    2,
+    2
+   ],
+   "worst_month": [
+    3.11,
+    -11.06,
+    -8.65
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    1,
+    10,
+    9
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 2.89,
+    "2022": -0.88,
+    "2023": 0.17
+   },
+   "unhedged": {
+    "G": -0.482,
+    "losing_months": [
+     0,
+     3,
+     2
+    ],
+    "worst_month": [
+     3.32,
+     -10.04,
+     -6.48
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": true
+   },
+   "passes": false
+  },
+  "{\"T\": 3.0, \"anchors\": \"five\", \"k\": 1.5, \"s\": 2.0, \"sides\": \"both\", \"w\": 20}": {
+   "n": 78,
+   "G": 0.371,
+   "WR": 46.2,
+   "stops": 38,
+   "worst_trade": -5.06,
+   "S": [
+    2,
+    1,
+    4
+   ],
+   "GM": [
+    2,
+    1,
+    3
+   ],
+   "losing_months": [
+    1,
+    5,
+    6
+   ],
+   "worst_month": [
+    -10.76,
+    -11.06,
+    -8.2
+   ],
+   "need": [
+    7,
+    8,
+    8
+   ],
+   "trades_by_year": [
+    14,
+    28,
+    36
+   ],
+   "level1_three_goals": false,
+   "level1_four_goals": false,
+   "excess_vs_every_day": {
+    "2021": 1.19,
+    "2022": 0.54,
+    "2023": -0.12
+   },
+   "unhedged": {
+    "G": -0.141,
+    "losing_months": [
+     0,
+     7,
+     5
+    ],
+    "worst_month": [
+     4.08,
+     -10.04,
+     -10.26
+    ]
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "E": true
+   },
+   "passes": false
+  }
+ }
+}

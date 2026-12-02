@@ -1,0 +1,191 @@
+{
+ "setting": {
+  "anchors": "XLE",
+  "w": 20,
+  "k": 1.0,
+  "T": 2.0,
+  "s": 2.0,
+  "sides": "both"
+ },
+ "note": "exploratory check after the family was scored; training years only",
+ "per_stock": {
+  "CNQ": {
+   "n": 64,
+   "G": 1.088,
+   "WR": 73.4,
+   "S": [
+    3,
+    5,
+    3
+   ],
+   "GM": [
+    2,
+    2,
+    1
+   ],
+   "losing_months": [
+    0,
+    0,
+    2
+   ],
+   "worst_month": [
+    4.21,
+    2.02,
+    -2.83
+   ]
+  },
+  "SU": {
+   "n": 106,
+   "G": 0.035,
+   "WR": 54.7,
+   "S": [
+    1,
+    4,
+    4
+   ],
+   "GM": [
+    0,
+    3,
+    3
+   ],
+   "losing_months": [
+    2,
+    2,
+    6
+   ],
+   "worst_month": [
+    -11.32,
+    -13.71,
+    -18.52
+   ]
+  },
+  "CVE": {
+   "n": 62,
+   "G": -0.43,
+   "WR": 40.3,
+   "S": [
+    0,
+    3,
+    2
+   ],
+   "GM": [
+    0,
+    1,
+    0
+   ],
+   "losing_months": [
+    2,
+    2,
+    7
+   ],
+   "worst_month": [
+    -4.27,
+    -4.15,
+    -9.1
+   ]
+  },
+  "IMO": {
+   "n": 126,
+   "G": 0.459,
+   "WR": 57.1,
+   "S": [
+    1,
+    4,
+    5
+   ],
+   "GM": [
+    0,
+    4,
+    4
+   ],
+   "losing_months": [
+    4,
+    2,
+    5
+   ],
+   "worst_month": [
+    -6.74,
+    -2.03,
+    -10.95
+   ]
+  },
+  "XOM": {
+   "n": 102,
+   "G": 0.084,
+   "WR": 53.9,
+   "S": [
+    1,
+    3,
+    3
+   ],
+   "GM": [
+    1,
+    2,
+    1
+   ],
+   "losing_months": [
+    1,
+    4,
+    5
+   ],
+   "worst_month": [
+    -4.88,
+    -10.48,
+    -10.66
+   ]
+  },
+  "CVX": {
+   "n": 92,
+   "G": -0.254,
+   "WR": 41.3,
+   "S": [
+    0,
+    2,
+    0
+   ],
+   "GM": [
+    0,
+    1,
+    0
+   ],
+   "losing_months": [
+    1,
+    4,
+    7
+   ],
+   "worst_month": [
+    -4.18,
+    -7.68,
+    -10.84
+   ]
+  }
+ },
+ "six_stock_account": {
+  "n": 552,
+  "G": 0.163,
+  "monthly_mean": 2.64,
+  "monthly_sd": 12.72,
+  "ratio": 0.21
+ },
+ "cnq_monthly": {
+  "mean": 2.05,
+  "sd": 3.53,
+  "ratio": 0.58,
+  "months_with_trades": 17,
+  "months": 34
+ },
+ "goal4_requirement": {
+  "note": "normal approximation: P(month>=5%)>=0.70 and P(month<-3%)<=1.8% (about an 80% chance of no such month in a year)",
+  "monthly_sd_at_most": 5.1,
+  "monthly_mean_at_least": 7.6,
+  "mean_over_sd": 1.5
+ },
+ "tested_models_monthly_mean_over_sd": {
+  "M": 0.3,
+  "U": 0.26,
+  "T": 0.27,
+  "O": 0.03,
+  "P": -0.03,
+  "E": 0.31
+ }
+}
