@@ -66,7 +66,8 @@ def nm(c): return SHORT.get(c['id'], c['name'])
 
 
 ORDER = sorted(d['methods'], key=lambda c: (c.get('rank', 99), -c['progress']['overall']))
-TOP5 = [M[i] for i in d['top5']]
+TOP10 = [(M[t['id']], t) for t in d['top10']]      # owner, 2026-12-02: places 1-6 by overall rank, 7-10 the best on G, WR, S, GM not already listed
+TOP5 = [c for c, _ in TOP10]
 STRICT5 = [M[i]['name'] for i in d['top5_if_scratch_is_not_a_win']]
 
 G_MAX, WR_MAX, S_MAX = 3.5, 100.0, 12.0
@@ -178,12 +179,14 @@ goals_html = (
                 [('8 of 12', 'months'), ('10 of 12', 'months'), ('12 of 12', 'every month')],
                 'Months whose trades together make 5% or more, which is $50 or more at $1,000 per trade. A year counts only if at most two of its months end below zero, and neither loses more than 10% (rule set December 2, 2026; it was 3%). Trades opened at exactly the same time count once. A level must hold in every year tested.'))
 
-# ------------------------------------------------------------------ top 5
-def top_row(c):
+# ------------------------------------------------------------------ top 10
+def top_row(c, t):
     g, wr = c['gross_pct_per_trade'], c['win_rate']
-    return f'''<li class="card toprow">
-      <div class="rank" aria-label="Rank {c['rank']}">{c['rank']}</div>
-      <div class="tw"><h3>{E(c['name'])}{NEWTAG(c)}</h3><div class="meta"><span class="kind">{KIND[c['id']]}</span><span>{c['trades']:,} trades</span></div><p>{E(DESC[c['id']])}</p></div>
+    why = (f'<span class="why goalpick">{E(t["reason"].split(" (")[0])} &middot; overall rank {c["rank"]}</span>' if t.get('goal')
+           else f'<span class="why">Overall rank {c["rank"]}</span>')
+    return f'''<li class="card toprow{' goalrow' if t.get('goal') else ''}">
+      <div class="rank" aria-label="Place {t['place']}">{t['place']}</div>
+      <div class="tw"><h3>{E(c['name'])}{NEWTAG(c)}</h3><div class="meta"><span class="kind">{KIND[c['id']]}</span><span>{c['trades']:,} trades</span>{why}</div><p>{E(DESC[c['id']])}</p></div>
       <div class="meters">
         <div class="m"><div class="m-top"><span class="m-name">Profit per trade</span><span class="m-val">{pct(g)}</span>{chip('G', c['G_level'])}</div>{meter('G', g, c['G_level'])}</div>
         <div class="m"><div class="m-top"><span class="m-name">Win rate</span><span class="m-val">{wr:.1f}%</span>{chip('WR', c['WR_level'])}</div>{meter('WR', wr, c['WR_level'])}</div>
@@ -194,7 +197,7 @@ def top_row(c):
     </li>'''
 
 
-top_html = ''.join(top_row(c) for c in TOP5)
+top_html = ''.join(top_row(c, t) for c, t in TOP10[:6]) + '<li class="goalhead">Best on each goal, among the models not listed above</li>' + ''.join(top_row(c, t) for c, t in TOP10[6:])
 
 # ------------------------------------------------------------------ all models table
 def by_year_list(c):
@@ -371,8 +374,9 @@ if SHOW_STOP_SECTION and os.path.exists(_sf):
 LOOKS = int(sys.argv[4]) if len(sys.argv) > 4 else 8
 # ---- Stage 14: new information (training years only); left out if the files are absent
 S14_SECTION = ''
+SHOW_S14_SECTION = False         # owner, 2026-12-02 ("clean the website page"): Stage 14 detail lives in the research record
 _i14 = f'{SRC}/stage14_information_test.json'; _m14 = f'{SRC}/stage14_macro_fusion_selection.json'
-if os.path.exists(_i14) and os.path.exists(_m14):
+if SHOW_S14_SECTION and os.path.exists(_i14) and os.path.exists(_m14):
     _i = json.load(open(_i14))['summary']; _m = json.load(open(_m14))
     def _ir(lbl, key):
         o, n = _i[key]['OLD'], _i[key]['NEW']; dlt = n['all'] - o['all']; up = dlt >= 0.03
@@ -427,7 +431,7 @@ if os.path.exists(_i14) and os.path.exists(_m14):
 # a model can lead the ranking and still lose money: say so when it happens
 _losers = [c for c in TOP5 if c['gross_pct_per_trade'] < 0]
 RANK_NOTE = ('<li><strong>Rank is not profit.</strong> ' + ' '.join(
-    f"{E(c['name'])} is ranked {TOP5.index(c) + 1} because of its win rate and its months on S and GM, but its average trade lost "
+    f"{E(c['name'])} is in the top 10 (overall rank {c['rank']}) because of its win rate and its months on S and GM, but its average trade lost "
     f"{abs(c['gross_pct_per_trade']):.2f}% and it lost {usd(abs(c['dollars_total']), 0, False)} in all at $1,000 a trade." for c in _losers)
     + ' The ranking measures progress toward the four goals, not money made.</li>') if _losers else \
     '<li><strong>Rank is not profit.</strong> The ranking measures progress toward the four goals, not money made; check the profit column as well.</li>'
@@ -463,21 +467,6 @@ if all3:
 HERO_TAG = (f'<span class="tag good">Level 1 reached on G, WR and S within the 15% loss limit: {", ".join(E(c["name"]) for c in all3)}</span> ' + ('' if any(c['GM_level'] for c in OKM) else '<span class="tag warn">GM1 not reached yet</span> ')
             + ('' if d.get('level1_on_all_three_within_5pct') else '<span class="tag warn">Not yet within the 5% limit</span>') if all3
             else '<span class="tag warn">No model reaches level 1 on all goals within the loss limits yet</span>')
-# the model with the most months of 5% or more (model O), and what it showed about M
-THREE_NOTES = {
- 'R13_two_buys_stop15': [
-  'What it is. Model M’s signal and exit with two $1,000 buys on the day after the signal, at 10:00 and at 1:00 pm.',
-  'What it reaches. S 9 / 10 / 8 of 11, a 78.6% win rate, and the most months of 5% or more of any model: 8 / 10 / 8 of 11.',
-  'Why it is not GM1. A year counts for goal 4 only if it has at most two losing months, and neither loses more than 10% (since December 2, 2026; 3% before). O has 3, 2 and 3 losing months, most of them months in which both buys were stopped (−30%).',
-  'What else it misses. Its average trade made +0.23%; G1 needs 1%. 13 of its 70 trades were stopped at 15%, and the likely range of the average runs from about −1.6% to +1.9%.',
-  'What it shows about model M. O buys a few hours after M on the same signals. In 7 of 35 months M’s trade reached +4% while at least one of O’s did not. In three of them (January 2025, February 2025, June 2026) M won on an overnight jump, and both of O’s buys, made after the jump, were stopped. M’s 88.6% win rate depends on its exact entry price.',
-  'How it was run. It reached level 1 on the training years with no spare month, which did not pass the stricter training test; it was run once at the owner’s standing instruction to test each trained model. This was run 22 on the test years.',
- ]}
-_noted = [M[i] for i in THREE_NOTES if i in M]
-if _noted:
-    _lv = lambda c: ', '.join(f'{k}{c[k + "_level"]}' for k in ('G', 'WR', 'S', 'GM') if c[k + '_level']) or 'no level'
-    _b = ''.join(f'<h3>{E(c["name"])}: {_lv(c)}</h3><ul>' + ''.join(f'<li>{t}</li>' for t in THREE_NOTES[c['id']]) + '</ul>' for c in _noted)
-    ALL3_CARD += f'<div class="note2 rule"><div class="eyebrow" style="margin-bottom:6px">Most months of 5% or more, but with losing months</div>{_b}</div>'
 if not d.get('level1_on_all_four'):
     HERO_TAG += ' <span class="tag warn">No model reaches level 1 on all four goals yet</span>'
 # combinations put together after the test (not results), re-scored with the no-losing-month rule
@@ -555,7 +544,7 @@ html = f'''<!doctype html>
     <h1>{n_models} trading models, scored against four goals</h1>
     <p class="lede">Every model and method built in this project for trading Canadian Natural Resources (CNQ) is scored here on the same four goals. Scores use January 2024 to November 2026, years the models were not trained on. Dollar figures assume $1,000 invested in each trade.</p>
     <p style="margin-top:14px">{HERO_TAG} <a class="tag" href="project-03-research-phase.html" style="text-decoration:none">Research phase summary &rarr;</a> <span class="tag muted">Research only, hypothetical backtests</span> <span class="tag muted">Updated Dec 2, 2026</span></p>
-    <nav class="toc" aria-label="On this page"><a href="#goals">The goals</a><a href="#top5">Top 5</a><a href="#all">All {n_models} models</a><a href="#months">Steady months</a><a href="#gm-months">Monthly profit</a>{'<a href="#stops">Stop size</a>' if STOP_SECTION else ''}{'<a href="#stage14">New data</a>' if S14_SECTION else ''}<a href="#money">$1,000 per trade</a><a href="#measure">How it is measured</a><a href="project-03-research-phase.html">Research phase</a><a href="project-03-research.html">Research record</a></nav>
+    <nav class="toc" aria-label="On this page"><a href="#goals">The goals</a><a href="#top10">Top 10</a><a href="#all">All {n_models} models</a><a href="#months">Steady months</a><a href="#gm-months">Monthly profit</a>{'<a href="#stops">Stop size</a>' if STOP_SECTION else ''}{'<a href="#stage14">New data</a>' if S14_SECTION else ''}<a href="#money">$1,000 per trade</a><a href="#measure">How it is measured</a><a href="project-03-research-phase.html">Research phase</a><a href="project-03-research.html">Research record</a></nav>
   </section>
 
   <section id="goals">
@@ -572,9 +561,9 @@ html = f'''<!doctype html>
     </div>
   </section>
 
-  <section id="top5">
-    <h2>Top 5 models</h2>
-    <p class="sub">Ranked by overall progress: how far a model is toward the top level of each goal (3% per trade, 75% win rate, and 12 of 12 months on each of the two month goals), averaged over the four. For goal 4 a year counts as zero unless it has at most two losing months of no more than 10% each. Only models inside the 15% loss limit are ranked; the table shows which also keep 5%. The marks on each bar are levels 1, 2 and 3.</p>
+  <section id="top10">
+    <h2>Top 10 models</h2>
+    <p class="sub">Places 1 to 6 are the six highest-ranked models; places 7 to 10 are the best model on each goal (profit per trade, win rate, steady months, monthly profit) among those not already listed. Ranked by overall progress: how far a model is toward the top level of each goal (3% per trade, 75% win rate, and 12 of 12 months on each of the two month goals), averaged over the four. For goal 4 a year counts as zero unless it has at most two losing months of no more than 10% each. Only models inside the 15% loss limit are ranked; the table shows which also keep 5%. The marks on each bar are levels 1, 2 and 3.</p>
     <ol class="top5">{top_html}</ol>
     <div class="note2">
       <h3>Four things to know before relying on this ranking</h3>
@@ -582,7 +571,7 @@ html = f'''<!doctype html>
         {RANK_NOTE}
         <li><strong>Few trades.</strong> {FEW_NOTE}</li>
         <li><strong>Costs.</strong> The same-day models make about $0.20 per $1,000 trade. A cost of 1&cent; per share is about $0.28 per trade, so they lose money once it is charged. The models that keep a profit after costs are {', '.join(E(c['name']) for c in ORDER if c['profitable_after_1c'])}.</li>
-        <li><strong>Break-even trades.</strong> The win rate leaves out trades that end within half a cent of the entry price. The same-day models have many of these: {E(pctm['name'])} wins {pctm['win_rate']:.0f}% of decided trades but {pctm['wins_share_of_all_trades']:.0f}% of all trades. If a break-even trade is not counted as a win, the top five becomes {', '.join(E(n) for n in STRICT5)}.</li>
+        <li><strong>Break-even trades.</strong> The win rate leaves out trades that end within half a cent of the entry price. The same-day models have many of these: {E(pctm['name'])} wins {pctm['win_rate']:.0f}% of decided trades but {pctm['wins_share_of_all_trades']:.0f}% of all trades. If a break-even trade is not counted as a win, the first five places become {', '.join(E(n) for n in STRICT5)}.</li>
       </ul>
     </div>
   </section>
@@ -656,19 +645,9 @@ html = f'''<!doctype html>
         <li>Few trades for the multi-day models. {E(gbest['name'])} has {gbest['trades']} trades in almost three years. Its average of {pct(gbest['gross_pct_per_trade'])} per trade has a likely range of {pct(gbest['gross_pct_per_trade_ci95'][0], 1, True)} to {pct(gbest['gross_pct_per_trade_ci95'][1], 1, True)}.</li>
         <li>The test years have now been looked at {LOOKS} times by different models. Each extra look makes a lucky result more likely, so the newest results need confirming on data after November 2026.</li>
         <li>A rising stock helps long trades. CNQ rose about 39% over the test period, and a randomly timed 5-day purchase made +0.35% on average.</li>
-        <li>Higher levels. A search of 135 settings on the 2021 to 2023 training years, with the test years removed from the data, found none that reaches level 2 on all three goals in every year, and none that reaches level 3. No new model was run on the test years for those levels.</li>
-        <li>Level 1 on all four goals. After model N a new model must pass its training-years test with a margin of one month on S and on GM, and the same rule must hold on the five peer stocks. 1,620 settings were tried on 2021 to 2023 with the test years removed, with stops from 1% to 15%. None passed, so nothing new was run on the test years.</li>
-        <li>Trades opened at the same time. By the owner's rule, trades opened at exactly the same time count as one trade; trades opened at different times count separately, even on the same day. No score on this page changed when the rule was applied.</li>
-        <li>Model P, run once and not level 1. P passed a stricter training-years test by a wide margin (95.6% of its trades won there) and was then run once on the test years, the twenty-first such run. There 80% won, which is below the 83% it needs to break even with a +3% target and a 15% stop. Waiting for a dip added nothing on the test years.</li>
-        <li>Forward test. Models M, O and L, and one arrangement that puts M&rsquo;s and O&rsquo;s buys together, were frozen on November 23, 2026. They will be scored on trades opened after that date when new price data is added. Nothing about them may be changed in the meantime.</li>
-        <li>Goal 4 as it now stands. Before building another model, 8,627 designs with many trades a month were tried on the 2021 to 2023 training years, choosing and scoring on the same years (the most favourable test). None reached level 1 on all four goals, and none kept goal 4 for two years, under the one-month rule (no more than 2%), the two-month rule (no more than 3% each) or the current rule (two losing months of no more than 10% each; 116 designs keep it in one year): their losing months were far larger, often a whole stopped trade. Holding CNQ had three months below &minus;2% in each of those years. No model was run on the test years.</li>
-        <li>Hedged trades. Buying CNQ while selling short the oil-sector fund halves the swings of each trade but also removes most of the profit. In 3,882 hedged and unhedged designs on the training years, the ones that kept their losing months small traded too little for eight months of +5%. None reached level 1 on all four goals.</li>
-        <li>Stage 15 methods. Conformal prediction, quantile forecasts, meta-labelling, hidden Markov regimes, Hawkes jumps, wavelets, transfer entropy, a Kalman oil beta and model-predictive exits were each tested on the training years (1,640 settings). None passed the test for a run on 2024&ndash;2026: their losing months were about &minus;30%, far below what goal 4 allows (&minus;3% then, &minus;10% now). The two closest, T (wavelets) and U (meta-labelling), were run once anyway at the owner&rsquo;s request (runs 23 and 24) and are in the tables above. See the <a href="project-03-research-phase.html#stage15">research phase summary</a>.</li>
-        <li>Model V (Stage 16) is a hedged pair: CNQ against the sector fund XLE. On the training years it was the first design whose losing months stayed within &minus;3% (the limit at the time) in every year, but it traded in only half the months and failed on the five peer stocks, so it did not pass the test; it was run once anyway at the owner&rsquo;s request (run 25). Its profit is a % of the $1,000 CNQ leg; the short leg needs a margin account. Goal 4 needs a monthly mean about 1.5 times its spread; the tested models reach about 0.3.</li>
-        <li>Models Y and Z (Stage 20). Fourteen more methods were tested on the training years (deep sequence models, reinforcement learning, chart-picture CNNs, symbolic regression, Gaussian processes, bandits, change points, synthetic data, order flow), and a test showed more data did not help on the data at hand. None passed. The two closest, Y (an LSTM network) and Z (model R traded only in price regimes at least 20 sessions old), each met all four goals in two of the three training years and were run once at the owner&rsquo;s request (runs 26 and 27). See the <a href="project-03-research-phase.html#stage20">research phase summary</a>.</li>
-        <li>Model W, not run (Stage 17). Three engines (CNQ against oil, against its sector, and the month-ahead forecast) averaged by rank, hedged against XLE when the forecast expects a weak sector. It beat each engine alone in many settings but none passed the test: losing months reached &minus;40% and worse. By a standard rule of portfolio theory, goal 4 asks for about 170 independent bets a year at this forecast quality; one stock offers 12&ndash;25.</li>
-        <li>Model R, not run. A campaign timed by a month-ahead forecast that uses the new data did better on the training years than the same campaign with the old forecast, but no setting passed all five checks, so it was not run on the test years.</li>
-        <li>Model Q, not run. A version that sells short when the trend is down was tested on the training years. None of its 24 settings passed, and most did worse than always buying, so it was not run on the test years.</li>
+        <li>Forward test. Models M, O and L were frozen on November 23, 2026. They will be scored on trades opened after that date when new price data is added. Nothing about them may be changed.</li>
+        <li>Goal 4. No model reaches level 1 on monthly profit in every year. Only two years of any model keep its rule: U&rsquo;s 2025 and Z&rsquo;s 2026. The usual cause is a month in which two buys are stopped at 15% each.</li>
+        <li>Run without passing the training test. Models O, T, U, V, Y and Z did not pass their training-years test and were run once on the test years at the owner&rsquo;s request; they are marked as such. Every stage, including the many designs tested on the training years and never run, is in the <a href="project-03-research-phase.html">research phase summary</a>.</li>
         <li>2026 has 11 months of data. Its months are judged on the same fractions (8/12, 10/12, 12/12).</li>
       </ul>
     </div>

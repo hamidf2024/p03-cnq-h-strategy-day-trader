@@ -347,7 +347,18 @@ month, +4% target, 2021-2023): stop 5%: G +0.57%, WR 62.5%, S 7 / 7 / 6.
 8%: +0.62%, 71.9%, 7 / 8 / 8. 10%: +0.93%, 78.1%, 8 / 9 / 8. 15%: +1.44%,
 84.4%, 9 / 9 / 9. None: +2.80%, 87.5%, 9 / 10 / 9.
 
-**Top five** (models inside the 15% limit; rule otherwise unchanged): M. One-a-month, 15% stop, E. Peer-Fusion GBM, K. One-a-month, 5% stop, L. Peer-Fusion GBM, 5% stop, H. Peer-Fusion, target and stop.
+**Top 10 (owner, 2026-12-02; replaces the Top five).** Models inside the 15%
+limit. Places 1-6: the six highest-ranked models by overall progress. Places
+7, 8, 9, 10: the best model on G, WR, S and GM respectively, judged by that
+goal's own progress fraction, among ranked models not already listed (ties:
+higher overall rank). Computed by `src/goals_scorecard.py` (`top10`). As of
+2026-12-02: 1 M. One-a-month, 15% stop; 2 Z. Regime-age campaign; 3 U.
+Meta-labelled campaign; 4 T. Wavelet-feature campaign; 5 Y. LSTM campaign;
+6 O. One-a-month, two buys; 7 E. Peer-Fusion GBM (best on profit per trade);
+8 P. Dip-timed campaign (best on win rate); 9 K. One-a-month, 5% stop (best on
+steady months); 10 Rule OR Model (best on monthly profit: three years that keep
+the losing-month rule, with 0 / 1 / 4 months of +5%). (The Top five as first
+set on 2026-11-23 was M, E, K, L, H.)
 
 **Other cautions.** Every same-day model loses money after the 1 cent cost.
 Nineteen walk-forward models have now been run on 2024-2026.

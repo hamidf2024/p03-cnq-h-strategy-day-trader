@@ -100,6 +100,25 @@ MIN_TRADES_FOR_RANK = 15
 MAX_LOSS_PCT = 15.0           # a method is ranked, and its levels count, inside the wide level
 STRICT_LOSS_PCT = 5.0
 # methods that carry a stop at the level or tighter by design (a gap through the stop can still exceed it)
+TOP10_RULE = ('Top 10 (owner, 2026-12-02): places 1-6 are the six highest-ranked models by overall progress; places 7, 8, 9 '
+              'and 10 are the best model on G (profit per trade), WR (win rate), S (steady months) and GM (monthly profit) '
+              'respectively, judged by that goal\'s own progress fraction, among ranked models not already listed (ties: higher overall rank).')
+TOP10_GOALS = [('G', 'Best on profit per trade'), ('WR', 'Best on win rate'), ('S', 'Best on steady months'), ('GM', 'Best on monthly profit')]
+
+
+def top10(ranked):
+    """Places 1-6 by overall rank; places 7-10 the best on G, WR, S, GM among the ranked models not already listed."""
+    out = [dict(id=c['id'], place=i + 1, reason=f"Overall rank {c['rank']}") for i, c in enumerate(ranked[:6])]
+    taken = {c['id'] for c in ranked[:6]}
+    for k, (g, label) in enumerate(TOP10_GOALS):
+        rest = [c for c in ranked if c['id'] not in taken]
+        if not rest:
+            break
+        c = max(rest, key=lambda c: (c['progress'][g], -c['rank']))
+        taken.add(c['id']); out.append(dict(id=c['id'], place=7 + k, reason=f"{label} (not above); overall rank {c['rank']}", goal=g))
+    return out
+
+
 STOP_AT_STRICT = {'R4_goal_shaped_exits', 'R7_one_a_month_stop5', 'R8_peer_fusion_stop5', 'V16_sector_anchor'}
 STOP_AT_LIMIT = STOP_AT_STRICT | {'R9_one_a_month_stop15', 'R10_monthly_campaign_four_goals', 'R13_two_buys_stop15', 'R14_dip_campaign',
                                   'T15_wavelet_campaign', 'U15_meta_label_campaign', 'Y20_lstm_campaign', 'Z20_regime_age_campaign'}
@@ -355,8 +374,8 @@ def score(paths, stage11, stage12, outdir):
         goals=dict(G=dict(name='Average gross % per trade', levels=['>= 1%', '>= 2%', '> 3%']),
                    WR=dict(name='Win rate', levels=['>= 50%', '>= 65%', '> 75%']),
                    S=dict(name='Months per year in which the average gross % per trade is above 1%', levels=['8 of 12', '10 of 12', '12 of 12']),
-                   GM=dict(name="Months per year whose trades add up to 5% or more (the month's total gross %), in a year with at most two negative months, each no worse than -3%",
-                           levels=['8 of 12', '10 of 12', '12 of 12'], negative_month_rule='a year counts only if at most two of its months end below 0% and each of them is no worse than -3%; a month with no trades is not negative',
+                   GM=dict(name="Months per year whose trades add up to 5% or more (the month's total gross %), in a year with at most two negative months, each no worse than -10%",
+                           levels=['8 of 12', '10 of 12', '12 of 12'], negative_month_rule='a year counts only if at most two of its months end below 0% and each of them is no worse than -10%; a month with no trades is not negative',
                            max_negative_months=GM_MAX_NEGATIVE_MONTHS, worst_negative_month_pct=GM_WORST_NEGATIVE_MONTH_PCT)),
         basis=dict(period='blind 2024-01-02 to 2026-11-18', stake_per_trade=STAKE, months_counted=MONTHS_IN_YEAR,
                    ranking='overall progress = average of four fractions: gross % per trade / 3%, win rate / 75%, '
@@ -364,6 +383,8 @@ def score(paths, stage11, stage12, outdir):
                            '(each capped at 1); methods with fewer than '
                            f'{MIN_TRADES_FOR_RANK} blind trades are not ranked'),
         top5=[c['id'] for c in ranked[:5]],
+        top10=top10(ranked),
+        top10_rule=TOP10_RULE,
         top5_if_scratch_is_not_a_win=[c['id'] for c in strict[:5]],
         level1_on_all_four=[c['id'] for c in cards if min(c['G_level'], c['WR_level'], c['S_level'], c['GM_level']) >= 1 and c['keeps_loss_limit']],
         level1_on_all_three=[c['id'] for c in cards if min(c['G_level'], c['WR_level'], c['S_level']) >= 1 and c['keeps_loss_limit']],
@@ -388,7 +409,7 @@ def score(paths, stage11, stage12, outdir):
                                                 'net_pct_per_trade_after_1c', 'dollars_total')},
                           'overall': c['progress']['overall'], 'rank': c.get('rank')} for c in cards])
     print(show.to_string(index=False))
-    print('top 5:', out['top5'], '| strict:', out['top5_if_scratch_is_not_a_win'], '| leaders:', out['leaders'])
+    print('top 10:', [(t['place'], t['id']) for t in out['top10']], '| top 5:', out['top5'], '| strict:', out['top5_if_scratch_is_not_a_win'], '| leaders:', out['leaders'])
 
 
 if __name__ == '__main__':

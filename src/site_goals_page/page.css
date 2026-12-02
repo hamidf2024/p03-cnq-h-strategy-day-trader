@@ -1,4 +1,4 @@
-/* Layout: the three goals first, then a ranked top five, one scoreboard table,
+/* Layout: the three goals first, then a ranked top ten, one scoreboard table,
    one month grid and one money chart. Colours come from ../style.css tokens. */
 :root{--pale:#b5d3cf;--track:#e9e6df}
 @media (prefers-color-scheme:dark){:root{--pale:#2c504d;--track:#2a2e33}}
@@ -46,7 +46,7 @@ td.neg,strong.neg{color:var(--bad);font-weight:700}
 .m-ticks span{position:absolute;transform:translateX(-50%);font-size:10px;color:var(--muted);font-weight:600}
 .m-ticks span.end{transform:translateX(-100%)}
 
-/* top five */
+/* top ten */
 .top5{list-style:none;margin:0;padding:0;display:grid;gap:12px}
 .toprow{display:grid;grid-template-columns:40px minmax(0,1.05fr) minmax(0,1.5fr) minmax(170px,.75fr);gap:22px;align-items:center;margin:0}
 .rank{font-family:var(--serif);font-size:36px;font-weight:600;color:var(--accent);line-height:1;text-align:center}
@@ -204,3 +204,8 @@ table.score{min-width:1228px}
 table.score th:nth-child(6){width:226px}
 table.score{min-width:1276px}
 #afterfact td.neg{color:var(--bad);font-weight:700}
+/* Top 10 (2026-12-02): places 7-10 are the best on each goal */
+.toprow .why{font-size:12px;color:var(--muted)}
+.toprow .why.goalpick{color:var(--accent);font-weight:600}
+.top5 .goalhead{list-style:none;margin:10px 0 0;font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.toprow.goalrow .rank{color:var(--muted)}

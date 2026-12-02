@@ -25,13 +25,13 @@
    ]
   },
   "GM": {
-   "name": "Months per year whose trades add up to 5% or more (the month's total gross %), in a year with at most two negative months, each no worse than -3%",
+   "name": "Months per year whose trades add up to 5% or more (the month's total gross %), in a year with at most two negative months, each no worse than -10%",
    "levels": [
     "8 of 12",
     "10 of 12",
     "12 of 12"
    ],
-   "negative_month_rule": "a year counts only if at most two of its months end below 0% and each of them is no worse than -3%; a month with no trades is not negative",
+   "negative_month_rule": "a year counts only if at most two of its months end below 0% and each of them is no worse than -10%; a month with no trades is not negative",
    "max_negative_months": 2,
    "worst_negative_month_pct": -10.0
   }
@@ -53,6 +53,63 @@
   "T15_wavelet_campaign",
   "Y20_lstm_campaign"
  ],
+ "top10": [
+  {
+   "id": "R9_one_a_month_stop15",
+   "place": 1,
+   "reason": "Overall rank 1"
+  },
+  {
+   "id": "Z20_regime_age_campaign",
+   "place": 2,
+   "reason": "Overall rank 2"
+  },
+  {
+   "id": "U15_meta_label_campaign",
+   "place": 3,
+   "reason": "Overall rank 3"
+  },
+  {
+   "id": "T15_wavelet_campaign",
+   "place": 4,
+   "reason": "Overall rank 4"
+  },
+  {
+   "id": "Y20_lstm_campaign",
+   "place": 5,
+   "reason": "Overall rank 5"
+  },
+  {
+   "id": "R13_two_buys_stop15",
+   "place": 6,
+   "reason": "Overall rank 6"
+  },
+  {
+   "id": "R1_peer_fusion_gbm",
+   "place": 7,
+   "reason": "Best on profit per trade (not above); overall rank 8",
+   "goal": "G"
+  },
+  {
+   "id": "R14_dip_campaign",
+   "place": 8,
+   "reason": "Best on win rate (not above); overall rank 7",
+   "goal": "WR"
+  },
+  {
+   "id": "R7_one_a_month_stop5",
+   "place": 9,
+   "reason": "Best on steady months (not above); overall rank 10",
+   "goal": "S"
+  },
+  {
+   "id": "RuleOrModel",
+   "place": 10,
+   "reason": "Best on monthly profit (not above); overall rank 19",
+   "goal": "GM"
+  }
+ ],
+ "top10_rule": "Top 10 (owner, 2026-12-02): places 1-6 are the six highest-ranked models by overall progress; places 7, 8, 9 and 10 are the best model on G (profit per trade), WR (win rate), S (steady months) and GM (monthly profit) respectively, judged by that goal's own progress fraction, among ranked models not already listed (ties: higher overall rank).",
  "top5_if_scratch_is_not_a_win": [
   "R9_one_a_month_stop15",
   "Z20_regime_age_campaign",
