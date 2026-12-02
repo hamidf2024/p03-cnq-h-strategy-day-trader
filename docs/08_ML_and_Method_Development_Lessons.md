@@ -983,3 +983,18 @@ nothing was run on 2024-2026.*
   +0.1% to +0.55% per trade, against +2.13% for Z's one-campaign setting, and
   open trades pushed months to -21% to -33%. Scale-out raised the average trade
   but cost months. Fix the trades first; accounting rules only fine-tune them.
+
+## 19. Stage 25 addition (adaptive exits, 2026-12-02)
+
+- **A stop inside the daily noise kills the edge.** CNQ moves 2-2.5% a day.
+  Stops of 3-5% (sized to keep two stopped buys within the -10% floor) were hit
+  before the +3% target so often that the win rate fell by about 25 points and
+  the average trade went to about zero. Gaps still produced -15% months.
+- **Breakeven stops are the same mistake in another form.** Moving the stop to
+  entry after a partial gain turned most winners into flat trades: the win rate
+  fell by 26 points and the months of +5% fell by about nine over three years.
+- **A volatility-sized target helps the per-trade goals, not goal 4.** 1.25 x the
+  20-day range gave +2.62% a trade and the best chance yet of a year passing G,
+  WR and S (0.83) on the training years, but fewer months of +5% in calm years.
+- **Report PBO with the effect sizes.** PBO was low (0.01) only because the 24
+  settings differ by a lot, not because any of them beats the reference.
