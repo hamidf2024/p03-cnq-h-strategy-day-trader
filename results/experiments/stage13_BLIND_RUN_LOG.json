@@ -132,5 +132,33 @@
   "result_sha256": "c6a84eb8ab7d65e5482459aecb2fee4c0c1598ac9e0cb815c033081259429df6",
   "gate_passed": false,
   "note": "did not pass the training gate (zero spare months in 2021); run under the owner's standing instruction to test each trained model on 2024-2026; model M twice, so a good result is expected and adds little independent evidence"
+ },
+ "T15_wavelet_campaign": {
+  "frozen_artefact": "stage15_frozen_T15.pkl",
+  "frozen_sha256": "99ec167ffea692b245310d546d497a985c645649a3749b08ca0376cd1d22cbe5",
+  "ran_on": "2026-12-02 02:36:52.213862",
+  "blind_window": [
+   "2024-01-01",
+   "2026-11-18"
+  ],
+  "blind_look_number": 13,
+  "project_test_run_number": 23,
+  "result_sha256": "86672435d181dd9aebcca5eaad7bd54ea1b9bee970ba6c9c4ab65b183d6727dd",
+  "gate_passed": false,
+  "note": "run at the owner's request (2026-12-02) without passing the Stage 15 gate"
+ },
+ "U15_meta_label_campaign": {
+  "frozen_artefact": "stage15_frozen_U15.pkl",
+  "frozen_sha256": "1a4f9ae0b2d3345339a198fcfbc51fff90f82fbede029cb426ca6b58e0dff7fd",
+  "ran_on": "2026-12-02 02:36:52.330713",
+  "blind_window": [
+   "2024-01-01",
+   "2026-11-18"
+  ],
+  "blind_look_number": 14,
+  "project_test_run_number": 24,
+  "result_sha256": "f61130db9b7f1abb0fc8dc7c6a731a1b0441ba65a50cf81e449aebe403fb869d",
+  "gate_passed": false,
+  "note": "run at the owner's request (2026-12-02) without passing the Stage 15 gate"
  }
 }

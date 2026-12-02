@@ -74,33 +74,35 @@ Months are listed as 2024 / 2025 / 2026 (2026 has 11 months).
 | Rank | Model | Trades | G: avg gross %/trade | WR | S: months averaging above 1% per trade | GM: months totalling 5% or more | Negative months (a GM level allows two, each no worse than -3%) | Levels | Worst trade and limit kept | $ per trade after 1 cent |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | M. One-a-month, 15% stop | 35 | +1.85% | 88.6% | 10 / 12 / 9 | 0 / 1 / 0 | 2 / 0 / 2 | G1 WR3 S1 GM0 | -15.7%, within 15% | +$18.18 |
-| 2 | O. One-a-month, two buys | 70 | +0.23% | 78.6% | 9 / 10 / 8 | 8 / 10 / 8 | 3 / 2 / 3 | G0 WR3 S1 GM0 | -15.1%, within 15% | +$1.97 |
-| 3 | P. Dip-timed campaign | 70 | -0.21% | 80.0% | 7 / 10 / 10 | 7 / 10 / 10 | 5 / 2 / 1 | G0 WR3 S0 GM0 | -15.0%, within 15% | -$2.34 |
-| 4 | N. Two-a-month campaign | 68 | +0.74% | 70.6% | 6 / 8 / 5 | 6 / 8 / 5 | 5 / 3 / 6 | G0 WR2 S0 GM0 | -15.7%, within 15% | +$7.10 |
-| 5 | E. Peer-Fusion GBM | 39 | +1.41% | 60.5% | 6 / 4 / 4 | 3 / 2 / 2 | 4 / 3 / 2 | G1 WR1 S0 GM0 | -7.1%, within 15% | +$13.77 |
-| 6 | K. One-a-month, 5% stop | 35 | +0.02% | 71.4% | 8 / 10 / 7 | 0 / 0 / 0 | 4 / 2 / 4 | G0 WR2 S0 GM0 | -5.4%, within 5% | -$0.12 |
-| 7 | L. Peer-Fusion GBM, 5% stop | 39 | +1.05% | 60.5% | 6 / 4 / 3 | 3 / 3 / 1 | 4 / 3 / 3 | G1 WR1 S0 GM0 | -5.0%, within 5% | +$10.17 |
-| 8 | H. Peer-Fusion, target and stop | 38 | +0.85% | 55.3% | 6 / 3 / 2 | 3 / 3 / 1 | 3 / 3 / 2 | G0 WR1 S0 GM0 | -5.0%, within 5% | +$8.22 |
-| 9 | G. Fusion ensemble | 38 | +0.81% | 56.8% | 1 / 3 / 3 | 1 / 3 / 2 | 3 / 2 / 3 | G0 WR1 S0 GM0 | -7.5%, within 15% | +$7.85 |
-| 10 | C. Transformer probe | 51 | +0.64% | 51.0% | 3 / 3 / 5 | 1 / 2 / 4 | 5 / 4 / 3 | G0 WR1 S0 GM0 | -7.3%, within 15% | +$6.09 |
-| 11 | F. Peer-and-oil spring | 56 | +0.43% | 50.9% | 3 / 6 / 4 | 1 / 3 / 3 | 7 / 4 / 4 | G0 WR1 S0 GM0 | -8.0%, within 15% | +$4.04 |
-| 12 | B. Field-Fusion GBM | 25 | +0.99% | 48.0% | 3 / 2 / 2 | 1 / 0 / 1 | 1 / 3 / 3 | G0 WR0 S0 GM0 | -7.3%, within 15% | +$9.65 |
-| 13 | D. Fusion gate | 19 | +0.52% | 55.6% | 4 / 2 / 2 | 1 / 0 / 1 | 1 / 2 / 3 | G0 WR1 S0 GM0 | -7.7%, within 15% | +$4.88 |
-| 14 | V7.1 percent-scaled | 1,411 | +0.02% | 70.2% | 0 / 0 / 0 | 0 / 1 / 0 | 5 / 4 / 4 | G0 WR2 S0 GM0 | -2.0%, within 5% | -$0.08 |
-| 15 | V7 | 1,834 | +0.02% | 59.9% | 0 / 0 / 0 | 0 / 0 / 0 | 3 / 4 / 3 | G0 WR1 S0 GM0 | -0.6%, within 5% | -$0.10 |
-| 16 | Rule OR Model | 3,890 | +0.02% | 59.9% | 0 / 0 / 0 | 0 / 1 / 4 | 2 / 2 / 1 | G0 WR1 S0 GM0 | -0.6%, within 5% | -$0.10 |
-| 17 | V7.1 | 1,597 | +0.02% | 59.4% | 0 / 0 / 0 | 0 / 0 / 0 | 4 / 4 / 4 | G0 WR1 S0 GM0 | -0.6%, within 5% | -$0.08 |
-| 18 | V6 | 1,794 | +0.02% | 56.2% | 0 / 0 / 0 | 0 / 0 / 0 | 5 / 4 / 3 | G0 WR1 S0 GM0 | -0.6%, within 5% | -$0.13 |
-| 19 | V5 | 2,284 | +0.01% | 55.0% | 0 / 0 / 0 | 0 / 0 / 1 | 4 / 4 / 4 | G0 WR1 S0 GM0 | -0.6%, within 5% | -$0.18 |
-| 20 | A. Spring-release | 21 | -0.70% | 40.0% | 4 / 1 / 2 | 1 / 0 / 1 | 1 / 3 / 5 | G0 WR0 S0 GM0 | -9.9%, within 15% | -$7.32 |
-| 21 | V4 | 2,188 | +0.01% | 49.3% | 0 / 0 / 0 | 0 / 1 / 1 | 4 / 4 / 6 | G0 WR0 S0 GM0 | -0.6%, within 5% | -$0.16 |
-| 22 | V3 | 2,741 | +0.01% | 49.3% | 0 / 0 / 0 | 0 / 1 / 1 | 3 / 4 / 5 | G0 WR0 S0 GM0 | -0.6%, within 5% | -$0.16 |
-| 23 | V2 | 2,124 | +0.01% | 49.1% | 0 / 0 / 0 | 0 / 0 / 0 | 3 / 5 / 6 | G0 WR0 S0 GM0 | -0.6%, within 5% | -$0.18 |
-| 24 | V1 | 1,654 | +0.02% | 38.0% | 0 / 0 / 0 | 0 / 1 / 0 | 3 / 6 / 5 | G0 WR0 S0 GM0 | -0.6%, within 5% | -$0.13 |
-| 25 | Donchian swing, long+short | 17 | -1.59% | 18.8% | 2 / 0 / 1 | 0 / 0 / 1 | 3 / 6 / 3 | G0 WR0 S0 GM0 | -7.2%, within 15% | -$16.16 |
-| not ranked | J. One-a-month campaign | 35 | +2.24% | 88.6% | 10 / 12 / 9 | 0 / 1 / 0 | 2 / 0 / 2 | G2 WR3 S1 GM0 | -17.3%, OVER 15% | +$22.14 |
-| not ranked | I. First-passage campaign | 78 | +0.59% | 84.6% | 6 / 7 / 9 | 3 / 1 / 4 | 3 / 2 / 2 | G0 WR3 S0 GM0 | -17.3%, OVER 15% | +$5.65 |
+| 2 | U. Meta-labelled campaign | 48 | +1.56% | 81.2% | 5 / 8 / 6 | 4 / 8 / 5 | 2 / 0 / 3 | G1 WR3 S0 GM0 | -15.3%, within 15% | +$15.31 |
+| 3 | T. Wavelet-feature campaign | 58 | +1.48% | 82.8% | 5 / 10 / 7 | 4 / 10 / 7 | 3 / 1 / 3 | G1 WR3 S0 GM0 | -16.6%, within 15% | +$14.53 |
+| 4 | O. One-a-month, two buys | 70 | +0.23% | 78.6% | 9 / 10 / 8 | 8 / 10 / 8 | 3 / 2 / 3 | G0 WR3 S1 GM0 | -15.1%, within 15% | +$1.97 |
+| 5 | P. Dip-timed campaign | 70 | -0.21% | 80.0% | 7 / 10 / 10 | 7 / 10 / 10 | 5 / 2 / 1 | G0 WR3 S0 GM0 | -15.0%, within 15% | -$2.34 |
+| 6 | N. Two-a-month campaign | 68 | +0.74% | 70.6% | 6 / 8 / 5 | 6 / 8 / 5 | 5 / 3 / 6 | G0 WR2 S0 GM0 | -15.7%, within 15% | +$7.10 |
+| 7 | E. Peer-Fusion GBM | 39 | +1.41% | 60.5% | 6 / 4 / 4 | 3 / 2 / 2 | 4 / 3 / 2 | G1 WR1 S0 GM0 | -7.1%, within 15% | +$13.77 |
+| 8 | K. One-a-month, 5% stop | 35 | +0.02% | 71.4% | 8 / 10 / 7 | 0 / 0 / 0 | 4 / 2 / 4 | G0 WR2 S0 GM0 | -5.4%, within 5% | -$0.12 |
+| 9 | L. Peer-Fusion GBM, 5% stop | 39 | +1.05% | 60.5% | 6 / 4 / 3 | 3 / 3 / 1 | 4 / 3 / 3 | G1 WR1 S0 GM0 | -5.0%, within 5% | +$10.17 |
+| 10 | H. Peer-Fusion, target and stop | 38 | +0.85% | 55.3% | 6 / 3 / 2 | 3 / 3 / 1 | 3 / 3 / 2 | G0 WR1 S0 GM0 | -5.0%, within 5% | +$8.22 |
+| 11 | G. Fusion ensemble | 38 | +0.81% | 56.8% | 1 / 3 / 3 | 1 / 3 / 2 | 3 / 2 / 3 | G0 WR1 S0 GM0 | -7.5%, within 15% | +$7.85 |
+| 12 | C. Transformer probe | 51 | +0.64% | 51.0% | 3 / 3 / 5 | 1 / 2 / 4 | 5 / 4 / 3 | G0 WR1 S0 GM0 | -7.3%, within 15% | +$6.09 |
+| 13 | F. Peer-and-oil spring | 56 | +0.43% | 50.9% | 3 / 6 / 4 | 1 / 3 / 3 | 7 / 4 / 4 | G0 WR1 S0 GM0 | -8.0%, within 15% | +$4.04 |
+| 14 | B. Field-Fusion GBM | 25 | +0.99% | 48.0% | 3 / 2 / 2 | 1 / 0 / 1 | 1 / 3 / 3 | G0 WR0 S0 GM0 | -7.3%, within 15% | +$9.65 |
+| 15 | D. Fusion gate | 19 | +0.52% | 55.6% | 4 / 2 / 2 | 1 / 0 / 1 | 1 / 2 / 3 | G0 WR1 S0 GM0 | -7.7%, within 15% | +$4.88 |
+| 16 | V7.1 percent-scaled | 1,411 | +0.02% | 70.2% | 0 / 0 / 0 | 0 / 1 / 0 | 5 / 4 / 4 | G0 WR2 S0 GM0 | -2.0%, within 5% | -$0.08 |
+| 17 | Rule OR Model | 3,890 | +0.02% | 59.9% | 0 / 0 / 0 | 0 / 1 / 4 | 2 / 2 / 1 | G0 WR1 S0 GM0 | -0.6%, within 5% | -$0.10 |
+| 18 | V7 | 1,834 | +0.02% | 59.9% | 0 / 0 / 0 | 0 / 0 / 0 | 3 / 4 / 3 | G0 WR1 S0 GM0 | -0.6%, within 5% | -$0.10 |
+| 19 | V7.1 | 1,597 | +0.02% | 59.4% | 0 / 0 / 0 | 0 / 0 / 0 | 4 / 4 / 4 | G0 WR1 S0 GM0 | -0.6%, within 5% | -$0.08 |
+| 20 | V6 | 1,794 | +0.02% | 56.2% | 0 / 0 / 0 | 0 / 0 / 0 | 5 / 4 / 3 | G0 WR1 S0 GM0 | -0.6%, within 5% | -$0.13 |
+| 21 | V5 | 2,284 | +0.01% | 55.0% | 0 / 0 / 0 | 0 / 0 / 1 | 4 / 4 / 4 | G0 WR1 S0 GM0 | -0.6%, within 5% | -$0.18 |
+| 22 | A. Spring-release | 21 | -0.70% | 40.0% | 4 / 1 / 2 | 1 / 0 / 1 | 1 / 3 / 5 | G0 WR0 S0 GM0 | -9.9%, within 15% | -$7.32 |
+| 23 | V4 | 2,188 | +0.01% | 49.3% | 0 / 0 / 0 | 0 / 1 / 1 | 4 / 4 / 6 | G0 WR0 S0 GM0 | -0.6%, within 5% | -$0.16 |
+| 24 | V3 | 2,741 | +0.01% | 49.3% | 0 / 0 / 0 | 0 / 1 / 1 | 3 / 4 / 5 | G0 WR0 S0 GM0 | -0.6%, within 5% | -$0.16 |
+| 25 | V2 | 2,124 | +0.01% | 49.1% | 0 / 0 / 0 | 0 / 0 / 0 | 3 / 5 / 6 | G0 WR0 S0 GM0 | -0.6%, within 5% | -$0.18 |
+| 26 | V1 | 1,654 | +0.02% | 38.0% | 0 / 0 / 0 | 0 / 1 / 0 | 3 / 6 / 5 | G0 WR0 S0 GM0 | -0.6%, within 5% | -$0.13 |
+| 27 | Donchian swing, long+short | 17 | -1.59% | 18.8% | 2 / 0 / 1 | 0 / 0 / 1 | 3 / 6 / 3 | G0 WR0 S0 GM0 | -7.2%, within 15% | -$16.16 |
 | not ranked | Donchian swing, long-only | 9 | -0.05% | 22.2% | 1 / 0 / 1 | 1 / 0 / 1 | 1 / 4 / 2 | G0 WR0 S0 GM0 | -5.0%, within 5% | -$0.75 |
+| not ranked | I. First-passage campaign | 78 | +0.59% | 84.6% | 6 / 7 / 9 | 3 / 1 / 4 | 3 / 2 / 2 | G0 WR3 S0 GM0 | -17.3%, OVER 15% | +$5.65 |
+| not ranked | J. One-a-month campaign | 35 | +2.24% | 88.6% | 10 / 12 / 9 | 0 / 1 / 0 | 2 / 0 / 2 | G2 WR3 S1 GM0 | -17.3%, OVER 15% | +$22.14 |
 
 **Attempt at level 1 on all four goals (model N, 2026-11-23).** Two trades a
 month (one in each half), +6% target, 15% stop, 60-day limit; chosen on
@@ -235,11 +237,16 @@ that keep losing months small trade too little for eight months of +5%.
 quantile forecasts, meta-labelling, hidden Markov regimes, Hawkes jumps,
 wavelets, transfer entropy, a Kalman oil beta and model-predictive exits were
 each scored on the training years on one shared bench with one gate (1,640
-settings). None passed, so none was run on 2024-2026 (still 22 runs). Several
-reached level 1 on G, WR and S (best: wavelet features, +2.79% per trade, 92.9%
-winners, S 8/10/8, GM 8/10/8, losing months 1/1/0), but in each case a losing
-month of about -30% (both buys stopped at 15%) broke goal 4. The pre-trained
-models (TimesFM, Chronos, Moirai, Lag-Llama, TabPFN) wait for the owner to
+settings). None passed. Several reached level 1 on G, WR and S on the training
+years, but in each case a losing month of about -30% (both buys stopped at 15%)
+broke goal 4. At the owner's request the two closest were run once on
+2024-2026 anyway, recorded as runs made without passing the gate (runs 23 and
+24): **T, wavelet-feature campaign: 58 trades, +1.48%, 82.8%, S 5 / 10 / 7, GM
+4 / 10 / 7, losing months 3 / 1 / 3 (G1, WR3); U, meta-labelled campaign: 48
+trades, +1.56%, 81.2%, S 5 / 8 / 6, GM 4 / 8 / 5, losing months 2 / 0 / 3 (G1,
+WR3).** Both fell short of their training results (T: +2.79%, 92.9%). U's 2025
+(8 months of +5%, no losing month) is the only year of any model that meets
+goal 4. Ranking now M, U, T, O, P. The pre-trained models wait for the owner to
 download their weights. `docs/14`.
 
 **The fourth goal, GM, with the losing-month rule.** No model reaches GM1.
@@ -252,13 +259,18 @@ a year whose losing months are all within -3%; their losing months run from
 about -4% to -30%. With a 15% stop, one stopped trade in a month with one or
 two trades loses far more than 3%. The ranking counts
 a year that breaks the rule as zero for goal 4; the order is in the table
-above (M, O, P, N, E).
+above (M, U, T, O, P since the Stage 15 runs; before them M, O, P, N, E).
+Model U's 2025 (Stage 15, run 24) is the one year of any model with 8 months
+of +5% and no losing month.
 
 **Where the project stands.**
 
 - **No model reaches level 1 on all four goals.** M has G, WR and S; O has
   WR and S (it misses G at +0.23%, and GM under the losing-month rule); see the sections above for O, P, Q
   and Stage 14.
+- **Stage 15's T and U (runs 23 and 24, run without passing the gate)** reach
+  G1 and WR3 (+1.48% / 82.8% and +1.56% / 81.2%) but only 5 steady months in
+  2024; they rank second and third behind M.
 - **Inside the 15% limit, model M reaches level 1 on G, WR and S** (its
   result is fragile to the entry time; see model O above):
   one trade a month, +4% target, 15% stop, 60-day limit. 35 trades, +1.85%
