@@ -262,6 +262,14 @@ Run once on 2024-2026 anyway at the owner's request (run 25): 131 trades,
 3 / 3 / 4, worst month -8.8%** (WR1; rank 11). Goal 4 needs a monthly
 mean-to-spread ratio of about 1.5; tested models reach about 0.3. `docs/15`.
 
+**Stage 17, model W (2026-12-02).** Oil, sector and macro engines averaged by
+rank, with a hedge switch (CNQ against XLE when the macro engine expects a weak
+sector). 48 settings on the training years: none passes the gate; best +2.00%
+per trade with 79-84% winners but S 3 / 6 / 7 and a worst month of -41% or
+worse. Not run. By the fundamental law (annual ratio ~ IC x sqrt(independent
+bets)), goal 4 needs an annual ratio near 5; one stock offers about 1-2.
+`docs/16`.
+
 **The fourth goal, GM, with the losing-month rule.** No model reaches GM1.
 Model O has the most months of 5% or more (8 / 10 / 8 of 11) but 3, 2 and 3
 negative months, the worst about -30%, so none of its years counts. Only M

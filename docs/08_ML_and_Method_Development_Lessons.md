@@ -871,3 +871,16 @@ nothing was run on 2024-2026.*
   cut the worst month from about -30% to about -9% and kept the average trade
   positive, so the mechanism is real but weaker than the training years said.
 
+## 14. Stage 17 additions (model W, three-engine ensemble, 2026-12-02)
+
+- **Combine engines that use different information, with fixed weights.**
+  Equal-weight ranks of the oil, sector and macro engines beat each engine
+  alone in 18 of 48 settings without fitting any weight.
+- **Choose how to hold, not only whether to trade.** Hedging with XLE only
+  when the macro engine expects the sector to be weak raised profit per trade
+  in 21 of 24 pairs of settings.
+- **Use the fundamental law before designing.** Annual ratio ~ IC x sqrt(independent
+  bets). Goal 4 needs about 5; one stock with IC 0.3-0.4 and 12-25 independent
+  bets a year gives about 1-2. Without more independent bets or a much stronger
+  forecast, no model design can close that gap.
+
