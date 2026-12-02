@@ -1022,5 +1022,103 @@
   ],
   "worst_month_total_pct": -25.4,
   "worst_trade": -15.29
+ },
+ "V16_sector_anchor": {
+  "G": 0.495,
+  "GM": [
+   3,
+   3,
+   2
+  ],
+  "G_ci95": [
+   0.15,
+   0.83
+  ],
+  "S": [
+   3,
+   4,
+   4
+  ],
+  "WR": 61.8,
+  "best_trade": 3.43,
+  "cost_note": "two legs: a 1-cent-per-share cost applies to each leg",
+  "every_day_line_by_year": {
+   "2024": -0.021,
+   "2025": 0.107,
+   "2026": 0.014
+  },
+  "excess_over_every_day": 0.459,
+  "exits": {
+   "stop": 45,
+   "target": 76,
+   "time": 10
+  },
+  "losing_months": [
+   3,
+   3,
+   4
+  ],
+  "n": 131,
+  "per_year": {
+   "2024": {
+    "G": 0.439,
+    "GM": 3,
+    "S": 3,
+    "WR": 58.0,
+    "losing_months": 3,
+    "months_with_trades": 10,
+    "n": 50,
+    "need": 8,
+    "total_pct": 22.0,
+    "worst_month": -8.8
+   },
+   "2025": {
+    "G": 0.643,
+    "GM": 3,
+    "S": 4,
+    "WR": 68.0,
+    "losing_months": 3,
+    "months_with_trades": 12,
+    "n": 50,
+    "need": 8,
+    "total_pct": 32.2,
+    "worst_month": -8.16
+   },
+   "2026": {
+    "G": 0.346,
+    "GM": 2,
+    "S": 4,
+    "WR": 58.1,
+    "losing_months": 4,
+    "months_with_trades": 9,
+    "n": 31,
+    "need": 8,
+    "total_pct": 10.7,
+    "worst_month": -7.2
+   }
+  },
+  "setting": {
+   "T": 2.0,
+   "anchors": "XLE",
+   "k": 1.0,
+   "s": 2.0,
+   "sides": "both",
+   "w": 20
+  },
+  "sides": {
+   "-1": 62,
+   "1": 69
+  },
+  "unhedged_same_entries": {
+   "G": 0.077,
+   "losing_months": 18,
+   "worst_month": -11.69
+  },
+  "worst_month": [
+   -8.8,
+   -8.16,
+   -7.2
+  ],
+  "worst_trade": -3.5
  }
 }
