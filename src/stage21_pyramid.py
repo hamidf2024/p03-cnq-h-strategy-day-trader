@@ -82,12 +82,14 @@ def month_campaign(tape, sd, cfg, shift=False):
         d1, k1 = sd, len(tape.bars[sd][0]) - 1
     e1 = float(tape.bars[d1][4][k1]); month = (d1.year, d1.month)
     r1 = walk(tape, d1, k1, e1, cfg['T'], e1 * (1 - cfg['s'] / 100), HOLD, trig=e1 * (1 + cfg['a'] / 100), month=month)
-    rows = [dict(signal_day=sd, entry_date=d1, exit_date=r1['exit_day'], ret=(r1['exit_px'] / e1 - 1) * 100, reason=r1['reason'], leg=1)]
+    rows = [dict(signal_day=sd, entry_date=d1, exit_date=r1['exit_day'], ret=(r1['exit_px'] / e1 - 1) * 100, reason=r1['reason'], leg=1,
+                 entry_price=e1, entry_min=int(tape.bars[d1][0][k1]) + 5)]
     if r1['trig'] is not None:
         d2, b2, e2 = r1['trig']
         if b2 < len(tape.bars[d2][0]) - 1 or tape.pos[d2] < len(tape.days) - 1:
             r2 = walk_from(tape, d2, b2, e2, cfg['T'], cfg['s'], HOLD)
-            rows.append(dict(signal_day=sd, entry_date=d2, exit_date=r2['exit_day'], ret=(r2['exit_px'] / e2 - 1) * 100, reason=r2['reason'], leg=2))
+            rows.append(dict(signal_day=sd, entry_date=d2, exit_date=r2['exit_day'], ret=(r2['exit_px'] / e2 - 1) * 100, reason=r2['reason'], leg=2,
+                             entry_price=float(e2), entry_min=int(tape.bars[d2][0][b2]) + 5))
     return rows
 
 
@@ -137,7 +139,7 @@ def trades_for(bench, s, score, age, cfg, shift=False, every_day=False):
             rows += r; done += 1; last_exit = max(x['exit_date'] for x in r); total += sum(x['ret'] for x in r)
             if done == 1 and not cfg.get('repeat'):
                 break
-    t = pd.DataFrame(rows, columns=['signal_day', 'entry_date', 'exit_date', 'ret', 'reason', 'leg'])
+    t = pd.DataFrame(rows, columns=['signal_day', 'entry_date', 'exit_date', 'ret', 'reason', 'leg', 'entry_price', 'entry_min'])
     return t, first
 
 

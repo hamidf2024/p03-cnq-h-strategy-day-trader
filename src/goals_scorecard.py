@@ -121,7 +121,7 @@ def top10(ranked):
 
 STOP_AT_STRICT = {'R4_goal_shaped_exits', 'R7_one_a_month_stop5', 'R8_peer_fusion_stop5', 'V16_sector_anchor'}
 STOP_AT_LIMIT = STOP_AT_STRICT | {'R9_one_a_month_stop15', 'R10_monthly_campaign_four_goals', 'R13_two_buys_stop15', 'R14_dip_campaign',
-                                  'T15_wavelet_campaign', 'U15_meta_label_campaign', 'Y20_lstm_campaign', 'Z20_regime_age_campaign'}
+                                  'T15_wavelet_campaign', 'U15_meta_label_campaign', 'Y20_lstm_campaign', 'Z20_regime_age_campaign', 'AA21_guarded_pyramid'}
 
 META = {   # id: (display name, family, holding, stage, how the settings were chosen)
     'V1': ('V1', 'Intraday zone rule', 'same day', 1, 'original hand-set rules'),
@@ -160,6 +160,7 @@ META = {   # id: (display name, family, holding, stage, how the settings were ch
     'V16_sector_anchor': ('V. CNQ against its sector (hedged)', 'Swing pair, hedged', 'up to 10 days', 16, 'walk-forward on 2020-2023; run without passing the training gate'),
     'Y20_lstm_campaign': ('Y. LSTM campaign', 'Swing deep-learning model', 'up to 60 days', 20, 'walk-forward on 2020-2023; run without passing the training gate'),
     'Z20_regime_age_campaign': ('Z. Regime-age campaign', 'Swing ML model + change points', 'up to 60 days', 20, 'walk-forward on 2020-2023; run without passing the training gate'),
+    'AA21_guarded_pyramid': ('AA. Guarded pyramid', 'Swing ML ensemble', 'up to 60 days', 21, 'walk-forward on 2020-2023; run without passing the training gate'),
 }
 
 
