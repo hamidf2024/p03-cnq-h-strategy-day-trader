@@ -934,3 +934,9 @@ nothing was run on 2024-2026.*
 - **Bars-based order-flow estimates add little to a daily forecast.** Kyle's
   lambda and Amihud illiquidity carried some signal on their own (IC 0.16 and
   0.11), but added to model R they raised CNQ's IC only from 0.166 to 0.182.
+- **(Runs 26-27) The regime-age filter held up best out of sample.** Model R
+  traded only in price regimes at least 20 sessions old kept a 90.7% win rate
+  and +1.38% a trade on 2024-2026 (training +2.13%), and its 2026 met goal 4.
+  The LSTM kept its steady months (9 / 8 / 8) but its profit per trade fell to
+  +0.80%. Simple filters built on an existing forecast degrade less than a new
+  deep network chosen among many settings.

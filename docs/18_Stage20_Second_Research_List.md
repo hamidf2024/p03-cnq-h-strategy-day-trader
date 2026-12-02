@@ -14,10 +14,13 @@ Owner's requests:
 - I could not show that more data helps. Longer history gave no steady gain, and pooling five more stocks made
   CNQ's forecasts worse. The 2016 download is dropped, as the owner proposed.
 - 36 forecasts and filters from 14 methods went through the Stage 15 bench and gate. Goal 4 was scored with its current
-  -10% floor. **None passed the gate, so nothing was run on 2024-2026 (still 25 runs, 31 tested models).**
+  -10% floor. **None passed the gate.**
 - Two came closer than anything before: they meet goal 4 (with goals 1 to 3) in two of the three training years.
   - The LSTM with a 5-session target.
   - Model R's forecast traded only once the current price regime has lasted 20 sessions (change-point filter).
+- At the owner's request both were then run once on 2024-2026 (runs 26 and 27, recorded as runs without passing
+  the gate; section 9). **Model Z** (regime-age filter): +1.38% per trade, 90.7% winners, and a 2026 that meets
+  goal 4; **model Y** (LSTM): +0.80%, 85.0% winners, steady months in every year. Now 33 models, 27 runs.
 - Pre-trained models, news and options data need downloads that only the owner can run (section 8).
 
 All work used the training years only. The data copies were cut at 2023-12-29 and deleted from the cloud
@@ -194,3 +197,54 @@ The cloud and the Mac sandbox cannot reach Hugging Face, Alpaca's news service, 
 
 Then each of these is tested the same way: copies cut at 2023-12-29, the same bench and gate, and one run on
 2024-2026 only if it passes or the owner asks.
+
+## 9. Runs 26 and 27: models Y and Z on 2024-2026 (owner's request, without passing the gate)
+
+Owner: "run either one once on 2024-2026"; asked which, answered "Both (runs 26 and 27)".
+`src/stage20_blind.py` (freeze / dry / blind / verify, as Stage 15). The settings are exactly the closest ones
+reported on the training years; nothing was re-selected.
+
+- `freeze` (data copies cut at 2023-12-29) rebuilt both out-of-fold scores, checked that they reproduce the
+  training-year results exactly (Y: 58 trades, +2.005%, 93.1%; Z: 56, +2.129%, 94.6%), and fitted the final
+  models on all of 2020-2023.
+  - Artefacts: `stage20_frozen_Y20.pkl` (sha 231124ae...) and `stage20_frozen_Z20.pkl` (fed0ae5f...).
+  - Manifest: `stage20_frozen_manifest.json`.
+- `dry` rehearsed the code on 2023.
+- `blind` ran each model once on the full data.
+- `verify` reproduced both results identically, and a second blind run was refused.
+- Logged in `stage13_BLIND_RUN_LOG.json` as blind looks 16 and 17, project test runs 26 and 27,
+  `gate_passed: false`.
+
+| 2024-2026 | Y. LSTM campaign | Z. Regime-age campaign |
+|---|---|---|
+| Trades | 60 | 54 |
+| Profit per trade (95% range) | +0.80% (-0.78 to +2.09) | **+1.38%** (-0.05 to +2.72) |
+| Winners | 85.0% | **90.7%** |
+| Steady months 2024 / 2025 / 2026 (need 8 / 8 / 8) | **9 / 8 / 8** | 7 / 8 / 9 |
+| Months of +5% | 8 / 8 / 8 | 7 / 8 / 9 |
+| Losing months (worst) | 2 / 1 / 2 (-30.0 / -12.0 / -18.6%) | 1 / 2 / 0 (-31.6 / -30.0 / +6.0%) |
+| Profit per trade by year | -0.36% / +2.00% / +0.99% | +0.68% / +0.31% / +3.20% |
+| Exits (target / stop / time) | 51 / 6 / 3 | 49 / 5 / 0 |
+| Excess over buying every day, same exit | +0.94% | +1.36% |
+| Forecast rank correlation on these years | 0.16 (5 sessions) | 0.26 (20 sessions) |
+| Goal levels | WR3, S1 | **G1, WR3** |
+
+**Z** reaches level 1 on profit per trade and level 3 on win rate.
+
+- Its 90.7% is the best win rate of any model inside the 15% loss limit.
+- It misses steady months by one month in 2024 (7 of 8).
+- Its 2026 meets goal 4: 9 months of +5%, no losing month, all 18 trades winners. After U's 2025, this is only
+  the second year of any model to meet goal 4.
+- By the scorecard's fixed ranking it is second of 33, behind M.
+
+**Y** reaches level 1 on steady months in every year and level 3 on win rate.
+
+- Its profit per trade is only +0.80%: it lost in 2024.
+- Its months of +5% reach 8 every year, but each year has a losing month below -10%, so goal 4 fails.
+- It ranks fifth.
+
+Both are below their training results (+2.13% and +2.01%). As for every model since Stage 13, the stopped months
+(two buys at -15% each) break goal 4. No model reaches level 1 on all four goals.
+
+The scoreboard was re-scored on the Mac with the seventh trade list,
+`data/raw/stage20_blind_trades_LOCAL_ONLY.csv`, kept local only. New ranking: M, Z, U, T, Y.

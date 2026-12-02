@@ -287,8 +287,13 @@ learning, chart-picture CNNs, symbolic regression, Gaussian processes, bandits,
 change points, synthetic data, order flow; 36 forecasts and filters, goal 4 at
 -10%): none passes the gate. Closest, all four goals in two of three training
 years: the LSTM (5-session target, +2.01%, 93% winners) and model R with a
-change-point filter (+2.13%, 94.6%). Not run; the scorecard is unchanged
-(31 models, 25 runs). `docs/18`.
+change-point filter (+2.13%, 94.6%). At the owner's request both were run once
+on 2024-2026 without passing the gate (runs 26 and 27): **Z (regime-age
+campaign) 54 trades, +1.38%, 90.7% winners (G1, WR3), S 7/8/9, months of +5%
+7/8/9, losing months 1/2/0; its 2026 meets goal 4**; Y (LSTM campaign) 60
+trades, +0.80%, 85.0% (WR3, S1 with 9/8/8), months of +5% 8/8/8 but a losing
+month below -10% every year. Ranking now M, Z, U, T, Y; 33 models, 27 runs; no
+model is level 1 on all four goals. `docs/18` Section 9.
 
 **Goal 4 eased to -10% (owner, 2026-12-02).** Re-scored from the saved trade
 lists, no model re-run: no model reaches GM1 and the ranking is unchanged (M, U,
