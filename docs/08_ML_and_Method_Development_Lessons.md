@@ -1175,3 +1175,10 @@ nothing was run on 2024-2026.*
   trained on the trade label (+3% before -10% in 20 sessions), had rank correlation
   about 0 with the label on the oil producers and -0.15 with the next 20 sessions
   on CNQ (model R about +0.3). 91-594 training days are far too few for it.
+
+## 38. Model AV addition (2026-12-03, online-learning / RL field)
+
+- **Learning from finished months cannot dodge the first crash.** An exponential-
+  weights learner over four engines settled on the best one (AQ) and inherited its
+  July 2021 month; with 60-session holds, no month was "known" until August 2021.
+  A floor needs a switch that acts on information from before the crash.
