@@ -300,5 +300,20 @@
   "result_sha256": "ab7bbaa2bb6ff1259067622cda6c7b3c4870f78be12938267f15fe4a4f190951",
   "gate_passed": false,
   "note": "run at the owner's request (2026-12-02) without passing the gate"
+ },
+ "AQ45_cnq_refiners_basket": {
+  "frozen_manifest": "stage46_frozen_manifest.json",
+  "frozen_sha256": "ad8fe5805215e60c3df8a0ab26ff4e012fc935fe743035f3a6824cba0baa79e3",
+  "added_trades_sha256": "ab2e4a1c275192f227ef839a1631967b186eececcb81540485b41862614fc8f6",
+  "ran_on": "2026-12-03 00:24:28.155940",
+  "blind_window": [
+   "2024-01-01",
+   "2026-11-18"
+  ],
+  "blind_look_number": 25,
+  "project_test_run_number": 35,
+  "result_sha256": "e720499bc71933c97ff4be96a3bc0fba5d6622e3fa467120f6097e56d43b297f",
+  "gate_passed": false,
+  "note": "run at the owner's request (2026-12-03) without passing the gate"
  }
 }

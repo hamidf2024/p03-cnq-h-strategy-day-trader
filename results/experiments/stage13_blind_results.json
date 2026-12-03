@@ -1901,5 +1901,111 @@
    6.0
   ],
   "worst_trade": -16.6
+ },
+ "AQ45_cnq_refiners_basket": {
+  "G": 1.175,
+  "GM": [
+   7,
+   9,
+   10
+  ],
+  "G_ci95": [
+   0.25,
+   1.99
+  ],
+  "S": [
+   8,
+   9,
+   10
+  ],
+  "WR": 88.9,
+  "by_stock": {
+   "CNQ": {
+    "G": 1.384,
+    "WR": 90.7,
+    "n": 54
+   },
+   "MPC": {
+    "G": 1.535,
+    "WR": 91.2,
+    "n": 34
+   },
+   "PSX": {
+    "G": 0.697,
+    "WR": 84.8,
+    "n": 33
+   },
+   "VLO": {
+    "G": 0.931,
+    "WR": 87.5,
+    "n": 32
+   }
+  },
+  "cnq_part_equals_model_Z_trades": 54,
+  "exits": {
+   "stop": 13,
+   "target": 136,
+   "time": 4
+  },
+  "losing_months": [
+   4,
+   3,
+   1
+  ],
+  "n": 153,
+  "p_year": {
+   "p_all_four": 0.1465,
+   "p_each": {
+    "G": 0.5695,
+    "GM": 0.1465,
+    "S": 0.8552,
+    "WR": 1.0
+   },
+   "p_g_wr_s": 0.5687
+  },
+  "per_year": {
+   "2024": {
+    "G": -0.5,
+    "GM": 7,
+    "S": 8,
+    "WR": 79.6,
+    "gm_counts": false,
+    "losing_months": 4,
+    "n": 49,
+    "need": 8,
+    "total_pct": -24.5,
+    "worst_month": -45.0
+   },
+   "2025": {
+    "G": 1.752,
+    "GM": 9,
+    "S": 9,
+    "WR": 92.7,
+    "gm_counts": false,
+    "losing_months": 3,
+    "n": 55,
+    "need": 8,
+    "total_pct": 96.4,
+    "worst_month": -19.44
+   },
+   "2026": {
+    "G": 2.202,
+    "GM": 10,
+    "S": 10,
+    "WR": 93.9,
+    "gm_counts": false,
+    "losing_months": 1,
+    "n": 49,
+    "need": 8,
+    "total_pct": 107.9,
+    "worst_month": -34.25
+   }
+  },
+  "worst_month": [
+   -45.0,
+   -19.44,
+   -34.25
+  ],
+  "worst_trade": -16.6
  }
 }

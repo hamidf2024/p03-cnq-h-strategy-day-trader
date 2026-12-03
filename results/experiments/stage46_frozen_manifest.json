@@ -1,0 +1,34 @@
+{
+ "frozen_on": "2026-12-03 00:23:12.426183+00:00",
+ "cutoff": "2023-12-29",
+ "gate_passed": false,
+ "setting": {
+  "engine": "one",
+  "group": "refiners",
+  "regime": false,
+  "stop": 15
+ },
+ "note": "run at the owner's request (2026-12-03: 'Run the CNQ + refiners setting once on 2024-2026') without passing the gate",
+ "artefacts": {
+  "added_forecast": {
+   "file": "stage46_frozen_AQ45_added.pkl",
+   "sha256": "0e12e3a8e1bda38c0d1a42aca3cdc2de2607117c7db3b9f0690a8055b2f2c51c",
+   "train_last": "2023-11-30"
+  },
+  "cnq_model_Z": {
+   "file": "stage20_frozen_Z20.pkl",
+   "sha256": "fed0ae5fd9768282ffb5a01896f57e505de98f44c27facbe8fcb8683cd262e0f"
+  }
+ },
+ "training": {
+  "n": 143,
+  "G": 2.238,
+  "WR": 94.4,
+  "GM5": [
+   8,
+   11,
+   9
+  ],
+  "p_all_four": 0.6675
+ }
+}

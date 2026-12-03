@@ -1,0 +1,20 @@
+{
+ "VLO": {
+  "rows": 864,
+  "inputs": 108,
+  "inputs_max_diff": 0.0,
+  "same_missing": true
+ },
+ "MPC": {
+  "rows": 864,
+  "inputs": 108,
+  "inputs_max_diff": 0.0,
+  "same_missing": true
+ },
+ "PSX": {
+  "rows": 864,
+  "inputs": 108,
+  "inputs_max_diff": 0.0,
+  "same_missing": true
+ }
+}
