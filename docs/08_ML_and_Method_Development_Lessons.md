@@ -1151,3 +1151,12 @@ nothing was run on 2024-2026.*
 - **Independence needs skill too.** Non-energy funds moved apart from CNQ (monthly
   correlation about -0.2), but model R's oil-built features had no skill on them
   (rank correlation -0.05 to -0.21) and their trades lost money.
+
+## 35. Model AS addition (2026-12-03)
+
+- **The floor and the +5% months pull against each other.** One trade slot fed
+  by CNQ and three refiners held every month near -10% at worst, but made only
+  1.7 trades a month (months of +5% 7 / 9 / 5); several slots (model AQ) gave the
+  months but broke the floor.
+- **Choosing the highest forecast across stocks loses CNQ's best day.** CNQ's
+  trades fell to +0.4% when picked on rank instead of on its first strong day.
