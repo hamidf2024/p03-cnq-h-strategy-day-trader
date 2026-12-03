@@ -69,6 +69,8 @@ In order. Each model is fixed before any result, run on 2020–2023 only, gated,
    second stake bought by a limit order below the first. *(Done: docs/55.)*
 10. **BG — Dip or confirmation** (buy-stop added to BF's limit). *(Done: docs/56.)*
 11. **BH — Dip ladder** (scaling in on noise dips, after BF). *(Done: docs/57.)*
+12. **BI — Jump-test crash exit** (Lee & Mykland 2008; bipower variation). *(Done: docs/58.)*
+13. **BJ — Common price stop with a dip stake** (risk budgeting; Kaminski & Lo 2014). *(Done: docs/59.)*
 
 The project's limits still apply to every new model:
 

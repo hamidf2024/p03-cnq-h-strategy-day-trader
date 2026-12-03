@@ -1281,3 +1281,17 @@ nothing was run on 2024-2026.*
 - **The whole remaining gap is one kind of month:** a sudden sector crash right after
   a signal.
 
+## 52. Model BI addition (2026-12-03, jump detection)
+
+- **The goal-4 crash was a staircase, not a jump.** July 14-19, 2021: four falls of
+  2-5% with rising volatility; no day crossed 3 bipower standard deviations on XLE or
+  CNQ. Jump tests catch shocks, not slides.
+
+## 53. Model BJ addition (2026-12-03, risk budgeting)
+
+- **A 10% price stop is better than 15% for model Z's first stake** (+2.66% a trade,
+  27 of 28 winners). With a dip stake under the same stop, the floor held in all
+  three years and P(G, WR, S) reached 0.94 (DSR 0.85), the best in the project.
+- **The floor and +5% months still pull apart:** a 5% dip comes in about 4 months of
+  10, so most months had one stake and could not reach +5%.
+
