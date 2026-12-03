@@ -56,6 +56,7 @@ DESC = {
  'AE28_triple_barrier_campaign': 'Stage 28. Model Z’s campaign driven by a different forecast: trees trained on whether a buy reaches +3% before falling 15% within 60 sessions (the trade’s own outcome), overlapping examples down-weighted; settled-regime filter; +3% target, 15% stop, 60 trading days. Run once at the owner’s request without passing the training test.',
  'AF30_oilvol_filter_campaign': 'Stage 30. Model Z with an oil-volatility filter: when the oil fund USO’s 20-day volatility is in its worst 20% of the past year, the month’s buy waits for the next allowed day. Run once at the owner’s request without passing the training test.',
  'AG32_semivar_filter_campaign': 'Stage 32. Model Z with a tail filter: a month’s buy is skipped when CNQ’s recent downside swings (20-day downside semi-deviation) are in their worst 20% of the past year. Run once at the owner’s request without passing the training test.',
+ 'AQ45_cnq_refiners_basket': 'Stage 45. The owner widened the scope (CNQ base): model Z on CNQ plus one buy a month in each of three refiners (VLO, MPC, PSX), each with its own forecast. Closest model on the training years (chance of a passing year 0.67), but it failed the −10% floor in one crash month. Run once at the owner’s request without passing the training test.',
  'Y20_lstm_campaign': 'Stage 20. A deep-learning (LSTM) network reads the last 60 days of 20 daily inputs for CNQ and five peer oil stocks and forecasts the next 5 sessions. Each month, the first day the forecast ranks in its top half: buys at that close and at 10:00 the next day. Sells each at +3%, at a 15% stop, or after 60 trading days. Run once at the owner’s request without passing the training test.',
  'Z20_regime_age_campaign': 'Stage 20. Model R’s month-ahead forecast, traded only when CNQ’s current price regime (found by Bayesian change-point detection on its daily moves) has lasted at least 20 sessions. Each month, the first such day the forecast ranks in its top half: buys at that close and at 10:00 the next day; sells at +3%, a 15% stop, or after 60 trading days. Run once at the owner’s request without passing the training test.',
  'V16_sector_anchor': 'Stage 16. Buys $1,000 of CNQ and sells short a matching amount of the sector fund XLE (amount from a Kalman filter) when CNQ has fallen behind its sector over 20 sessions; the reverse when it has run ahead. Closes at +2% or −2% on the combined result, or after 10 trading days. Profit is shown as a % of the $1,000 CNQ leg. Run once at the owner’s request without passing the training test.',
@@ -103,7 +104,7 @@ def usd(v, nd=0, sign=True):
     return (MIN if v < -0.5 * 10 ** -nd else ('+' if sign and v > 0 else '')) + s
 
 
-NEW_STAGES = {28, 30, 32}
+NEW_STAGES = {45}
 
 
 def NEWTAG(c):
