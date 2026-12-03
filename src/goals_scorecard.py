@@ -122,7 +122,8 @@ def top10(ranked):
 STOP_AT_STRICT = {'R4_goal_shaped_exits', 'R7_one_a_month_stop5', 'R8_peer_fusion_stop5', 'V16_sector_anchor', 'AC25_capped_daily'}
 STOP_AT_LIMIT = STOP_AT_STRICT | {'R9_one_a_month_stop15', 'R10_monthly_campaign_four_goals', 'R13_two_buys_stop15', 'R14_dip_campaign',
                                   'T15_wavelet_campaign', 'U15_meta_label_campaign', 'Y20_lstm_campaign', 'Z20_regime_age_campaign', 'AA21_guarded_pyramid',
-                                  'AB25_vol_target_campaign', 'AE28_triple_barrier_campaign', 'AF30_oilvol_filter_campaign', 'AG32_semivar_filter_campaign'}   # AD25 sizes trades up to 2x: its stake-basis losses can pass 15%, so it is judged by its worst trade
+                                  'AB25_vol_target_campaign', 'AE28_triple_barrier_campaign', 'AF30_oilvol_filter_campaign', 'AG32_semivar_filter_campaign',
+                                  'AQ45_cnq_refiners_basket'}   # AD25 sizes trades up to 2x: its stake-basis losses can pass 15%, so it is judged by its worst trade
 
 META = {   # id: (display name, family, holding, stage, how the settings were chosen)
     'V1': ('V1', 'Intraday zone rule', 'same day', 1, 'original hand-set rules'),
@@ -168,6 +169,8 @@ META = {   # id: (display name, family, holding, stage, how the settings were ch
     'AE28_triple_barrier_campaign': ('AE. Triple-barrier campaign', 'Swing ML model + change points', 'up to 60 days', 28, 'walk-forward on 2020-2023; run without passing the training gate'),
     'AF30_oilvol_filter_campaign': ('AF. Oil-volatility filter', 'Swing ML model + change points', 'up to 60 days', 30, 'walk-forward on 2020-2023; run without passing the training gate'),
     'AG32_semivar_filter_campaign': ('AG. Downside-swing filter', 'Swing ML model + change points', 'up to 60 days', 32, 'walk-forward on 2020-2023; run without passing the training gate'),
+    # Stage 45/46 (owner widened the scope, 2026-12-03). Trade list: stage46_blind_trades_LOCAL_ONLY.csv (column stock). Run without passing the gate.
+    'AQ45_cnq_refiners_basket': ('AQ. CNQ + refiners basket', 'Swing ML basket (CNQ + 3 refiners)', 'up to 60 days', 45, 'walk-forward on 2020-2023; run without passing the training gate; CNQ plus VLO, MPC and PSX'),
 }
 
 
@@ -254,7 +257,8 @@ def merge_same_time(tr):
         tr['entry_time'] = np.nan
     same_day = tr.method.map(lambda m: META.get(m, ('', '', ''))[2] == 'same day')
     key = tr.entry_time.where(tr.entry_time.notna(), 'close').astype(str)
-    dup = tr.assign(_k=key).duplicated(subset=['method', 'entry_date', '_k'], keep='first') & ~same_day
+    stock = tr['stock'].fillna('CNQ') if 'stock' in tr.columns else pd.Series('CNQ', index=tr.index)     # basket lists (Stage 46): same stock, same moment
+    dup = tr.assign(_k=key, _s=stock).duplicated(subset=['method', '_s', 'entry_date', '_k'], keep='first') & ~same_day
     SAME_TIME_MERGED.clear(); SAME_TIME_MERGED.update(tr[dup].groupby('method').size().to_dict())
     return tr[~dup].copy()
 
