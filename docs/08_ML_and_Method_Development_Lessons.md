@@ -1378,3 +1378,15 @@ nothing was run on 2024-2026.*
   year: floor held, no +5% months in 2021.
 - **Calibrated tail models and retrieval both hold the floor by trading less** (CF, CD).
 
+## 63. Runs 40-43: deep-learning settings on 2024-2026 (2026-12-03)
+
+- **Three slide detectors made no exit on the test years**; their trades equal model Z
+  with 10% stops (+1.37%, 87.0% winners, 2026 meets goal 4, May and July 2024 and
+  January 2025 below -10%). The soft-scorecard policy chose the dip ladder and deepened
+  May 2024 to -30%.
+- **Fix every random seed before trusting a training result.** CB Deep SAD's
+  floor-holding result came from an unseeded mask generator; with a seed, July 2021 was
+  -20% again.
+- **Test code paths that only appear with more data.** The PFN context builder crashed
+  at the first 2024 refit (more than 256 past signals), a case training never reached.
+

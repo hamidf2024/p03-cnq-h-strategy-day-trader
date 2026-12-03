@@ -350,6 +350,16 @@ against M's 0.632). BW (ESPER-style cloning, run 38): 59 trades, +1.28%, 86.4%, 
 2024 and 2025; its 2026 also meets goal 4; rank 6. BT2 (CMA-ES scorecard rule, run 39): +0.51%, 83.3%, months of +5%
 1/1/6; rank 17. No model reaches GM1. 45 models; 39 runs. `docs/69`.
 
+**Runs 40-43 (2026-12-03).** At the owner's request, four Stage 75 deep-learning settings were run once each on
+2024-2026 without passing the gate (signals from the frozen Stage 74 artefacts, every 2021-2023 signal and training
+trade identical on the full data; refits on schedule). CG (simulation-trained PFN, run 40), CB with the Mahalanobis
+head (run 41) and CB with the Deep SAD head (run 43, owner's choice) made no exit on the test years, so all three equal
+model Z with 10% stops: 54 trades, +1.37%, 87.0% winners, months of +5% 6/8/9, worst -21% / -20% / +6%; 2026 meets
+goal 4; ranks 5, 6 and 7 of 49. CC (soft-scorecard policy, real events, owner's choice, run 42) chose the dip ladder in
+24 of 27 months: 70 trades, +1.38%, 87.1%, months of +5% 5/8/8, worst -30% / -17% / -0.5%; rank 9. CB Deep SAD's
+training floor result did not survive a fixed random seed (July 2021 -20% when re-frozen). BM stays rank 1. No model
+reaches GM1. 49 models; 43 runs. `docs/72`.
+
 **Goal 4 eased to -10% (owner, 2026-12-02).** Re-scored from the saved trade
 lists, no model re-run: no model reaches GM1 and the ranking is unchanged (M, U,
 T, O, P). The closest year is T's 2025 (10 months of +5%, one losing month of
