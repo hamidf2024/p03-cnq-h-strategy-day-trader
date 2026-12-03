@@ -77,6 +77,15 @@ In order. Each model is fixed before any result, run on 2020–2023 only, gated,
 16. **BM — Constrained RL on the month** (CMDP; RCPO Lagrangian). *(Done: docs/62.)*
 17. **BN — Distributional goal-probability RL** (distributional RL; Dirichlet Thompson sampling). *(Done: docs/63.)*
 
+RL research review (docs/64, 2026-12-03) and the next designs, in order:
+
+18. **Dip audit** of model Z's 28 training signals: was July 2021 separable from the dips that recovered (sector moves,
+    peer breadth, CNQ against its sector) by day 2? If not, no RL design can beat about 0.62.
+19. **BO — SLIDE-GUARD** (shielding / Recovery RL): exit both stakes only on a sector-confirmed slide.
+20. **BP — BELIEF-ADD** (Bayes-adaptive / PEARL-style belief): time the second stake by the belief that a slide has started.
+21. **SAUTE-YEAR** (Saute RL): year-level planner with budget states and a hard block.
+22. **ADVERSARY-CERT** (robust adversarial RL, RAMBO, SPIBB-style certification) and **OPT-GOAL/PESS-FLOOR** (fixed BN).
+
 The project's limits still apply to every new model:
 
 - The test years have been used 36 times and cannot confirm anything new.
