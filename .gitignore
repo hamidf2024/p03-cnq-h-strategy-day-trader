@@ -11,3 +11,6 @@ __pycache__/
 
 # Stage 15: pre-trained model weights (local only)
 models/
+
+# Stage 78: scratch outputs of runs on the Mac GPU worker made on cut data (forecasts with forward returns)
+data/raw/_work*/
