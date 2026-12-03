@@ -330,5 +330,47 @@
   "result_sha256": "4c618090e3dde62a18aa37ac15377eaea9dedb0caaa989e692c66d2729c38e2c",
   "gate_passed": false,
   "note": "run at the owner's request (2026-12-03) without passing the gate"
+ },
+ "BM69_constrained_rl": {
+  "frozen_manifest": "stage74_frozen_manifest.json",
+  "frozen_sha256": "67f89e77bca7fdeabcdb53d7c32bebf6a6971a5443306887c24fd934e47a4ee1",
+  "ran_on": "2026-12-03 16:15:03.000086",
+  "blind_window": [
+   "2024-01-01",
+   "2026-11-18"
+  ],
+  "blind_look_number": 27,
+  "project_test_run_number": 37,
+  "result_sha256": "e2086c5b1e600e4b13ebf02ad8cf0744a0db6def90eac794676286d32ab6757d",
+  "gate_passed": false,
+  "note": "run at the owner's request (2026-12-03: top 3 RL models) without passing the gate"
+ },
+ "BW73_esper_clone": {
+  "frozen_manifest": "stage74_frozen_manifest.json",
+  "frozen_sha256": "67f89e77bca7fdeabcdb53d7c32bebf6a6971a5443306887c24fd934e47a4ee1",
+  "ran_on": "2026-12-03 16:15:03.000506",
+  "blind_window": [
+   "2024-01-01",
+   "2026-11-18"
+  ],
+  "blind_look_number": 28,
+  "project_test_run_number": 38,
+  "result_sha256": "933ba6ef4dadfa7a80d7526593fb6d005e739b60e8cf42b0b47ffc88f7e3fdc5",
+  "gate_passed": false,
+  "note": "run at the owner's request (2026-12-03: top 3 RL models) without passing the gate"
+ },
+ "BT73_scorecard_es": {
+  "frozen_manifest": "stage74_frozen_manifest.json",
+  "frozen_sha256": "67f89e77bca7fdeabcdb53d7c32bebf6a6971a5443306887c24fd934e47a4ee1",
+  "ran_on": "2026-12-03 16:15:03.000645",
+  "blind_window": [
+   "2024-01-01",
+   "2026-11-18"
+  ],
+  "blind_look_number": 29,
+  "project_test_run_number": 39,
+  "result_sha256": "f63c8552d2c7bcea13642169876b0efa2158b25d27f75f9092d297f1c745071f",
+  "gate_passed": false,
+  "note": "run at the owner's request (2026-12-03: top 3 RL models) without passing the gate"
  }
 }

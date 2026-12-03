@@ -1,0 +1,104 @@
+{
+ "frozen_on": "2026-12-03 16:14:26.616921+00:00",
+ "cutoff": "2023-12-29",
+ "gate_passed": false,
+ "models": {
+  "BM69_constrained_rl": {
+   "family": "BM",
+   "setting": {
+    "actions": "base",
+    "eta": 0.5,
+    "explore": 1.0
+   },
+   "src": "stage69_constrained_rl.json"
+  },
+  "BW73_esper_clone": {
+   "family": "BW",
+   "setting": {
+    "feats": "signal",
+    "k": 4,
+    "lam": 2.0
+   },
+   "src": "stage73_latest_rl_designs.json"
+  },
+  "BT73_scorecard_es": {
+   "family": "BT2",
+   "setting": {
+    "L": 30,
+    "fam": "conditional",
+    "fit": "q20"
+   },
+   "src": "stage73b_scorecard_es_event_sim.json"
+  }
+ },
+ "note": "runs at the owner's request (2026-12-03: 'choose top 3 RL models ... test them on unseen years') without passing the gate",
+ "artefacts": {
+  "cnq_and_peer_forecast_models_Z20": {
+   "file": "stage20_frozen_Z20.pkl",
+   "sha256": "fed0ae5fd9768282ffb5a01896f57e505de98f44c27facbe8fcb8683cd262e0f"
+  },
+  "frozen_rl": {
+   "file": "stage74_frozen_RL.pkl",
+   "sha256": "b5825798bcab099cf7d7e497b71b467e330f4a7a04ac3d6ddf7d62669d901d14"
+  }
+ },
+ "code": {
+  "stage74_rl_blind.py": "9df4e10e9dbeac8ab7f5c8f6b036a11d1ec9b606b4aa80652abd8a669d335969",
+  "stage73_latest_rl_designs.py": "b125f6232e90d30892120ee9cf8b1097594296ab416c108df4b310e3256026ce",
+  "stage73b_scorecard_es_event_sim.py": "bdfb6694c15f557bea5732e936014f83e12d0de48587a241f327ea10da9a9138",
+  "stage72_report_designs.py": "bfbc489830e79e24573166be5c2ce57f14485379ff3d2ce26680ec6a94b44562",
+  "stage69_constrained_rl.py": "4edd7d96961d88213aebf6b6ad27682f35e38f03669d20e73e027ced549d155e",
+  "stage62_limit_entry.py": "a99c6872a8c1fb401a51f325d820a37a66db0e366f1be4f16e92ed55e0bfb54d",
+  "stage66_common_stop_dip.py": "a880d6630aa77b461f71df27693b6e14739ce9451bfc1a8783c2665d114d0a63"
+ },
+ "training": {
+  "BM69_constrained_rl": {
+   "n": 80,
+   "G": 2.696,
+   "WR": 97.5,
+   "GM5": [
+    5,
+    9,
+    10
+   ],
+   "worst_month": [
+    -24.0,
+    6.0,
+    6.0
+   ],
+   "p_all_four": 0.6178
+  },
+  "BW73_esper_clone": {
+   "n": 54,
+   "G": 2.379,
+   "WR": 94.4,
+   "GM5": [
+    5,
+    9,
+    10
+   ],
+   "worst_month": [
+    -20.0,
+    6.0,
+    6.0
+   ],
+   "p_all_four": 0.6022
+  },
+  "BT73_scorecard_es": {
+   "n": 56,
+   "G": 1.661,
+   "WR": 91.1,
+   "GM5": [
+    7,
+    8,
+    9
+   ],
+   "worst_month": [
+    -20.0,
+    -7.25,
+    -7.46
+   ],
+   "p_all_four": 0.5855
+  }
+ }
+}
