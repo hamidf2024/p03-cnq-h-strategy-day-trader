@@ -86,6 +86,13 @@ RL research review (docs/64, 2026-12-03) and the next designs, in order:
 21. **SAUTE-YEAR** (Saute RL): year-level planner with budget states and a hard block.
 22. **ADVERSARY-CERT** (robust adversarial RL, RAMBO, SPIBB-style certification) and **OPT-GOAL/PESS-FLOOR** (fixed BN).
     *(19-22 done as BO-BS: docs/66. None passed; certification kept BM.)*
+23. **BT — SCORECARD-ES** (CMA-ES / OpenAI ES / ARS): optimise the yearly goal-4 score directly in a simulator.
+24. **BU — PRIOR-ENSEMBLE** (bootstrapped DQN with randomized priors, REDQ, SAC-N/EDAC): pessimistic second-stake gate on real pooled events.
+25. **BV — CONFORMAL-DIAL** (conformal decision theory, conformal risk control): start-safe aggressiveness dial.
+26. **BW — ESPER-CLONE** (ESPER, RvS, Decision-Transformer line): outcome-conditioned cloning with cluster-average labels.
+27. **BX — DPT-YEAR** (Decision-Pretrained Transformer, Algorithm Distillation): in-context year policy meta-trained on simulated years.
+    *(23-27 done as BT-BX: docs/67 review, docs/68 results. None passed; BM stays closest. BT re-run once as BT2 on a
+    corrected, signal-anchored simulator.)*
 
 The project's limits still apply to every new model:
 

@@ -1340,3 +1340,16 @@ nothing was run on 2024-2026.*
 - **A simulator full of slides makes a learned guard alarmist**; calibrating it needs
   a real slide rate, and the data hold one slide.
 
+## 60. The five latest-RL designs BT-BX (2026-12-03)
+
+- **The floor and the +5% months traded off in every design.** BU (randomized-prior
+  ensemble) and BV (conformal dial) held every month inside -10% but played one stake
+  (0-4 months of +5% a year); BT2 (CMA-ES on the yearly score), BW (ESPER-style
+  cloning) and BX (in-context year policy) kept the +5% months (P(all four) 0.59, 0.60,
+  0.47) but lost -20% in July 2021. None beat BM (0.618).
+- **A simulator for a signal strategy must start on signal days**, and a slide layer
+  must not double-count slides the bootstrap already holds: the first BT run had a flat
+  fitness (P(year passes) 0 for every rule) for both reasons. Pooled six-name signals
+  breach the floor in about 20% of simulated months, so the pooled evidence alone does
+  not support goal 4.
+
