@@ -1128,3 +1128,13 @@ nothing was run on 2024-2026.*
 - **Test the explanation, not only the strategy.** Buying every fresh forecast
   crossing showed the edge is not freshness: crossings on the month's first strong
   day made +1.9% to +3.3% a trade, other fresh crossings -1.1% to +0.9%.
+
+## 32. Model AQ addition (2026-12-03, scope widened by the owner)
+
+- **More good trades came from other stocks, not from more CNQ trades.** Adding one
+  buy a month in each refiner (own forecast) gave +2.3% a trade at 94% winners and
+  lifted P(year passes all four) from 0.56 to 0.67 with PBO 0.03.
+- **Same-sector stocks share the crash.** The refiners' months moved with CNQ's
+  (correlation 0.76); in July 2021 four energy buys were stopped on one day (-57%).
+- **A floor measured in % of one stake caps how many trades can be open.** With 15%
+  stops, any two buys stopped together break a -10% floor.
