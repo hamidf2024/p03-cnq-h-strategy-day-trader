@@ -74,6 +74,8 @@ In order. Each model is fixed before any result, run on 2020–2023 only, gated,
 14. **BK — Contextual bandit for the second stake** (RL: LinUCB, UCB1, risk-aware rewards). *(Done: docs/60.)*
 15. **BL — Exits by approximate dynamic programming** (RL optimal stopping: Longstaff-Schwartz, Tsitsiklis-Van Roy,
     risk-sensitive utility). *(Done: docs/61.)*
+16. **BM — Constrained RL on the month** (CMDP; RCPO Lagrangian). *(Done: docs/62.)*
+17. **BN — Distributional goal-probability RL** (distributional RL; Dirichlet Thompson sampling). *(Done: docs/63.)*
 
 The project's limits still apply to every new model:
 

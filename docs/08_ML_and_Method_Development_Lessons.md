@@ -1308,3 +1308,17 @@ nothing was run on 2024-2026.*
   found holding better in almost every state; risk-averse utilities sold recoverable
   dips (profit fell to +0.4-0.7%). A crash unlike past trades cannot be learned from them.
 
+## 56. Model BM addition (2026-12-03, constrained RL)
+
+- **Putting the goal in the reward beat model Z** (P(all four) 0.62 vs 0.56; +2.70% a
+  trade, 97.5% winners, P(G, WR, S) 0.95): the learner chose the dip ladder by itself.
+- **A floor learned from experience cannot stop the first breach.** The Lagrange
+  multiplier rose only after July 2021, the one breach in three years.
+
+## 57. Model BN addition (2026-12-03, distributional RL)
+
+- **A goal-probability learner needs optimism.** With pseudo-outcomes at +3%, no action
+  could reach +5%, ties went to "one stake", and the dip actions were never tried.
+- **One stake until the signal proves itself** halved July 2021 (-15%) and kept
+  P(all four) at 0.57.
+
