@@ -1330,3 +1330,13 @@ nothing was run on 2024-2026.*
   value would flag it. On this sector, no early-information RL design can honestly beat
   about 0.62.
 
+## 59. The five review designs BO-BS (2026-12-03)
+
+- **Every design hit its kill rule.** A rule-only slide guard brought July 2021 to the
+  floor (-10.0%) but sold recoverable dips (-13.9% month in 2022, 2 fewer +5% months);
+  a learned safety critic trained on a slide-rich simulator fired in most months
+  (+0.2-0.8% a trade). Designs that kept the guard on inherited its false alarms;
+  the certification wrapper kept BM ("No Solution Found").
+- **A simulator full of slides makes a learned guard alarmist**; calibrating it needs
+  a real slide rate, and the data hold one slide.
+

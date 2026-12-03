@@ -85,6 +85,7 @@ RL research review (docs/64, 2026-12-03) and the next designs, in order:
 20. **BP — BELIEF-ADD** (Bayes-adaptive / PEARL-style belief): time the second stake by the belief that a slide has started.
 21. **SAUTE-YEAR** (Saute RL): year-level planner with budget states and a hard block.
 22. **ADVERSARY-CERT** (robust adversarial RL, RAMBO, SPIBB-style certification) and **OPT-GOAL/PESS-FLOOR** (fixed BN).
+    *(19-22 done as BO-BS: docs/66. None passed; certification kept BM.)*
 
 The project's limits still apply to every new model:
 
