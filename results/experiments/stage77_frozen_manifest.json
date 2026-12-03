@@ -1,0 +1,88 @@
+{
+ "frozen_on": "2026-12-03 20:29:46.442849+00:00",
+ "cutoff": "2023-12-29",
+ "gate_passed": false,
+ "models": {
+  "CC75_soft_scorecard_real": {
+   "family": "CC",
+   "setting": {
+    "menu": "base",
+    "objective": "full",
+    "train": "real+pseudo"
+   }
+  },
+  "CB75_contagion_mae_dsad": {
+   "family": "CB",
+   "setting": {
+    "head": "deep_sad",
+    "mask": "group",
+    "points": "c2"
+   }
+  }
+ },
+ "training": {
+  "CC75_soft_scorecard_real": {
+   "n": 64,
+   "G": 2.751,
+   "p_all_four": 0.4858,
+   "worst_month": [
+    -10.0,
+    0.0,
+    6.0
+   ],
+   "stage75": {
+    "n": 60,
+    "G": 2.709,
+    "p_all_four": 0.4193,
+    "worst_month": [
+     -10.0,
+     6.0,
+     6.0
+    ]
+   }
+  },
+  "CB75_contagion_mae_dsad": {
+   "n": 56,
+   "G": 2.194,
+   "p_all_four": 0.5948,
+   "worst_month": [
+    -20.0,
+    -3.28,
+    6.0
+   ],
+   "stage75": {
+    "n": 54,
+    "G": 2.163,
+    "p_all_four": 0.526,
+    "worst_month": [
+     -7.0,
+     -3.28,
+     -4.09
+    ]
+   }
+  }
+ },
+ "note": "runs at the owner's request (2026-12-03: CC real events full objective, CB Deep SAD group session-1 close) without passing the gate",
+ "artefacts": {
+  "z20": {
+   "file": "stage20_frozen_Z20.pkl",
+   "sha256": "fed0ae5fd9768282ffb5a01896f57e505de98f44c27facbe8fcb8683cd262e0f"
+  },
+  "signals_stage74": {
+   "file": "stage74_frozen_RL.pkl",
+   "sha256": "b5825798bcab099cf7d7e497b71b467e330f4a7a04ac3d6ddf7d62669d901d14"
+  },
+  "frozen_dl": {
+   "file": "stage77_frozen_DL.pkl",
+   "sha256": "388d99a8cf36afdbdb3bf9f1f7b0ed4437ef64c064a7c8872d38d052a2697132"
+  }
+ },
+ "code": {
+  "stage77_dl_blind2.py": "b7cd5ce332cac5bf95591b06575131bace69f5e6b8c142ec3de4ac489f2c8eb9",
+  "stage76_dl_blind.py": "daccb249ed1c780b9f854fd15d33c13edff9d0afd40670218c6e1ff64f01654d",
+  "stage75_dl_lib.py": "d304d68ab8e7f75b77807319f896ac29e317328106f0ca040ee8a523766f6c41",
+  "stage75_deep_designs.py": "c835f5f46e05392f988f411b4b20cbc7c5aa7ac00ffa28a87003ac3a19d113e5",
+  "stage74_rl_blind.py": "9df4e10e9dbeac8ab7f5c8f6b036a11d1ec9b606b4aa80652abd8a669d335969",
+  "stage72_report_designs.py": "bfbc489830e79e24573166be5c2ce57f14485379ff3d2ce26680ec6a94b44562"
+ }
+}

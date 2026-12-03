@@ -372,5 +372,61 @@
   "result_sha256": "f63c8552d2c7bcea13642169876b0efa2158b25d27f75f9092d297f1c745071f",
   "gate_passed": false,
   "note": "run at the owner's request (2026-12-03: top 3 RL models) without passing the gate"
+ },
+ "CG75_slide_prior_pfn": {
+  "frozen_manifest": "stage76_frozen_manifest.json",
+  "frozen_sha256": "1287ef6f61c0f59d0420ed40ac70f68bd957b803fc97740a8df37abb6fdbebb5",
+  "ran_on": "2026-12-03 20:23:22.785961",
+  "blind_window": [
+   "2024-01-01",
+   "2026-11-18"
+  ],
+  "blind_look_number": 30,
+  "project_test_run_number": 40,
+  "result_sha256": "3116a72751270c47def4e1938df45a7f2de8f01be8ef15d45505ada1a9f5e8ad",
+  "gate_passed": false,
+  "note": "run at the owner's request (2026-12-03: top 2 deep-learning designs) without passing the gate"
+ },
+ "CB75_contagion_mae": {
+  "frozen_manifest": "stage76_frozen_manifest.json",
+  "frozen_sha256": "1287ef6f61c0f59d0420ed40ac70f68bd957b803fc97740a8df37abb6fdbebb5",
+  "ran_on": "2026-12-03 20:23:22.786212",
+  "blind_window": [
+   "2024-01-01",
+   "2026-11-18"
+  ],
+  "blind_look_number": 31,
+  "project_test_run_number": 41,
+  "result_sha256": "7cc0822f828557c079a7ac6378a48e34663c2f690d6a35ce74f83280c0dc3fbf",
+  "gate_passed": false,
+  "note": "run at the owner's request (2026-12-03: top 2 deep-learning designs) without passing the gate"
+ },
+ "CC75_soft_scorecard_real": {
+  "frozen_manifest": "stage77_frozen_manifest.json",
+  "frozen_sha256": "c74e345c4aae150cb3017675e5484e216fb79fc6d4eeded2ef28d8ba7d5732d9",
+  "ran_on": "2026-12-03 20:42:13.499079",
+  "blind_window": [
+   "2024-01-01",
+   "2026-11-18"
+  ],
+  "blind_look_number": 32,
+  "project_test_run_number": 42,
+  "result_sha256": "c4558d74c91644cea493d1ae0ed4aea1a50e32562fdb9ec933bb32c1b9dc5ed1",
+  "gate_passed": false,
+  "note": "run at the owner's request (2026-12-03: owner-chosen floor-holding settings) without passing the gate"
+ },
+ "CB75_contagion_mae_dsad": {
+  "frozen_manifest": "stage77_frozen_manifest.json",
+  "frozen_sha256": "c74e345c4aae150cb3017675e5484e216fb79fc6d4eeded2ef28d8ba7d5732d9",
+  "ran_on": "2026-12-03 20:42:13.499281",
+  "blind_window": [
+   "2024-01-01",
+   "2026-11-18"
+  ],
+  "blind_look_number": 33,
+  "project_test_run_number": 43,
+  "result_sha256": "2497d5dcecd2504692e1c759dc559230431783d96fb360c64c52d4656ad07424",
+  "gate_passed": false,
+  "note": "run at the owner's request (2026-12-03: owner-chosen floor-holding settings) without passing the gate"
  }
 }

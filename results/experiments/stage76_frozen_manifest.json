@@ -1,0 +1,69 @@
+{
+ "frozen_on": "2026-12-03 20:01:24.782523+00:00",
+ "cutoff": "2023-12-29",
+ "gate_passed": false,
+ "models": {
+  "CG75_slide_prior_pfn": {
+   "family": "CG",
+   "setting": {
+    "b": 0.04,
+    "context": "plus_pseudo",
+    "points": "c2c3",
+    "rho": "uniform",
+    "share": "x2"
+   }
+  },
+  "CB75_contagion_mae": {
+   "family": "CB",
+   "setting": {
+    "head": "mahalanobis",
+    "mask": "group",
+    "points": "c2c3"
+   }
+  }
+ },
+ "training": {
+  "CG75_slide_prior_pfn": {
+   "n": 56,
+   "G": 2.402,
+   "p_all_four": 0.6545,
+   "stage75": {
+    "n": 54,
+    "G": 2.379,
+    "p_all_four": 0.6452
+   }
+  },
+  "CB75_contagion_mae": {
+   "n": 56,
+   "G": 2.004,
+   "p_all_four": 0.5995,
+   "stage75": {
+    "n": 54,
+    "G": 2.255,
+    "p_all_four": 0.6275
+   }
+  }
+ },
+ "note": "runs at the owner's request (2026-12-03: top 2 deep-learning designs on the unseen years) without passing the gate",
+ "artefacts": {
+  "z20": {
+   "file": "stage20_frozen_Z20.pkl",
+   "sha256": "fed0ae5fd9768282ffb5a01896f57e505de98f44c27facbe8fcb8683cd262e0f"
+  },
+  "signals_stage74": {
+   "file": "stage74_frozen_RL.pkl",
+   "sha256": "b5825798bcab099cf7d7e497b71b467e330f4a7a04ac3d6ddf7d62669d901d14"
+  },
+  "frozen_dl": {
+   "file": "stage76_frozen_DL.pkl",
+   "sha256": "ea872353d7f4795bf94296f77ac4060759497e4172808459033e9bf94bb6b871"
+  }
+ },
+ "code": {
+  "stage76_dl_blind.py": "daccb249ed1c780b9f854fd15d33c13edff9d0afd40670218c6e1ff64f01654d",
+  "stage75_dl_lib.py": "d304d68ab8e7f75b77807319f896ac29e317328106f0ca040ee8a523766f6c41",
+  "stage75_deep_designs.py": "c835f5f46e05392f988f411b4b20cbc7c5aa7ac00ffa28a87003ac3a19d113e5",
+  "stage74_rl_blind.py": "9df4e10e9dbeac8ab7f5c8f6b036a11d1ec9b606b4aa80652abd8a669d335969",
+  "stage72_report_designs.py": "bfbc489830e79e24573166be5c2ce57f14485379ff3d2ce26680ec6a94b44562"
+ }
+}
