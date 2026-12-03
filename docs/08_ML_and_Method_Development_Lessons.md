@@ -1168,3 +1168,10 @@ nothing was run on 2024-2026.*
   settings, the best floor result with several stocks.
 - **But floor-safe designs top out near two trades a month.** AS and AT both gave
   about 1.7-1.9 trades a month and P(year passes) about 0.3 on CNQ + refiners.
+
+## 37. Model AU addition (2026-12-03, transformer field)
+
+- **Attention across assets did not add skill.** A transformer with stocks as tokens,
+  trained on the trade label (+3% before -10% in 20 sessions), had rank correlation
+  about 0 with the label on the oil producers and -0.15 with the next 20 sessions
+  on CNQ (model R about +0.3). 91-594 training days are far too few for it.
