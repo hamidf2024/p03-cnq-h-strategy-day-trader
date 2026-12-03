@@ -1,0 +1,941 @@
+{
+ "family": [
+  {
+   "source": "tf",
+   "engine": "AT",
+   "T": 3.0
+  },
+  {
+   "source": "tf",
+   "engine": "AT",
+   "T": 3.5
+  },
+  {
+   "source": "tf",
+   "engine": "AQ",
+   "T": 3.0
+  },
+  {
+   "source": "tf",
+   "engine": "AQ",
+   "T": 3.5
+  },
+  {
+   "source": "avg",
+   "engine": "AT",
+   "T": 3.0
+  },
+  {
+   "source": "avg",
+   "engine": "AT",
+   "T": 3.5
+  },
+  {
+   "source": "avg",
+   "engine": "AQ",
+   "T": 3.0
+  },
+  {
+   "source": "avg",
+   "engine": "AQ",
+   "T": 3.5
+  }
+ ],
+ "references": {
+  "M": 0.152,
+  "Z": 0.5617
+ },
+ "Z_G": 2.129,
+ "n_trials": 20525,
+ "transformer_ic": {
+  "oil_group": {
+   "CNQ": {
+    "tb": 0.018,
+    "fwd20": -0.153
+   },
+   "SU": {
+    "tb": -0.036,
+    "fwd20": -0.117
+   },
+   "CVE": {
+    "tb": -0.062,
+    "fwd20": -0.158
+   },
+   "IMO": {
+    "tb": -0.001,
+    "fwd20": -0.143
+   },
+   "XOM": {
+    "tb": -0.077,
+    "fwd20": -0.184
+   },
+   "CVX": {
+    "tb": 0.029,
+    "fwd20": -0.059
+   }
+  },
+  "added": {
+   "ENB": {
+    "tb": 0.073,
+    "fwd20": 0.039
+   },
+   "TRP": {
+    "tb": 0.053,
+    "fwd20": 0.144
+   },
+   "VLO": {
+    "tb": 0.069,
+    "fwd20": 0.039
+   },
+   "MPC": {
+    "tb": 0.15,
+    "fwd20": 0.059
+   },
+   "PSX": {
+    "tb": 0.096,
+    "fwd20": 0.114
+   }
+  }
+ },
+ "settings": {
+  "{\"T\": 3.0, \"engine\": \"AT\", \"source\": \"tf\"}": {
+   "n": 62,
+   "G": 0.945,
+   "WR": 79.0,
+   "S": [
+    7,
+    10,
+    6
+   ],
+   "GM5": [
+    5,
+    10,
+    6
+   ],
+   "losing_months": [
+    3,
+    2,
+    3
+   ],
+   "worst_month": [
+    -10.0,
+    -10.0,
+    -10.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.316,
+    1.805,
+    0.487
+   ],
+   "years_all_four": 1,
+   "p_year": {
+    "p_all_four": 0.3292,
+    "p_g_wr_s": 0.4918,
+    "p_each": {
+     "G": 0.4922,
+     "WR": 1.0,
+     "S": 0.8102,
+     "GM": 0.3292
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.266,
+    "sr_annual": 0.921,
+    "skew": -1.048,
+    "kurtosis": 2.258,
+    "psr_above_zero": 0.9029,
+    "sr_benchmark_from_trials": 0.7259,
+    "dsr": 0.0124,
+    "months": 32,
+    "trials": 20525
+   },
+   "per_month": 1.94,
+   "by_stock": {
+    "CNQ": {
+     "n": 19,
+     "G": 1.632,
+     "WR": 89.5
+    },
+    "MPC": {
+     "n": 18,
+     "G": 0.364,
+     "WR": 72.2
+    },
+    "PSX": {
+     "n": 16,
+     "G": 1.408,
+     "WR": 75.0
+    },
+    "VLO": {
+     "n": 9,
+     "G": -0.167,
+     "WR": 77.8
+    }
+   },
+   "refiners_G_by_year": {
+    "2021": -0.17,
+    "2022": 2.08,
+    "2023": -0.41
+   },
+   "leave_one_out_p4": {
+    "VLO": 0.395,
+    "MPC": 0.2155,
+    "PSX": 0.4168
+   },
+   "shift": {
+    "G": 0.945,
+    "l1_years": 0
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  },
+  "{\"T\": 3.5, \"engine\": \"AT\", \"source\": \"tf\"}": {
+   "n": 64,
+   "G": 1.091,
+   "WR": 73.4,
+   "S": [
+    6,
+    10,
+    5
+   ],
+   "GM5": [
+    4,
+    10,
+    5
+   ],
+   "losing_months": [
+    3,
+    2,
+    3
+   ],
+   "worst_month": [
+    -10.0,
+    -10.0,
+    -10.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.375,
+    2.051,
+    0.494
+   ],
+   "years_all_four": 1,
+   "p_year": {
+    "p_all_four": 0.1718,
+    "p_g_wr_s": 0.4865,
+    "p_each": {
+     "G": 0.5392,
+     "WR": 1.0,
+     "S": 0.6048,
+     "GM": 0.1718
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.2992,
+    "sr_annual": 1.037,
+    "skew": -0.875,
+    "kurtosis": 2.097,
+    "psr_above_zero": 0.9291,
+    "sr_benchmark_from_trials": 0.7259,
+    "dsr": 0.0181,
+    "months": 32,
+    "trials": 20525
+   },
+   "per_month": 2.0,
+   "by_stock": {
+    "CNQ": {
+     "n": 18,
+     "G": 2.0,
+     "WR": 88.9
+    },
+    "MPC": {
+     "n": 18,
+     "G": -0.122,
+     "WR": 55.6
+    },
+    "PSX": {
+     "n": 17,
+     "G": 1.855,
+     "WR": 76.5
+    },
+    "VLO": {
+     "n": 11,
+     "G": 0.409,
+     "WR": 72.7
+    }
+   },
+   "refiners_G_by_year": {
+    "2021": -0.03,
+    "2022": 2.23,
+    "2023": -0.58
+   },
+   "leave_one_out_p4": {
+    "VLO": 0.3058,
+    "MPC": 0.1013,
+    "PSX": 0.2328
+   },
+   "shift": {
+    "G": 0.919,
+    "l1_years": 0
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  },
+  "{\"T\": 3.0, \"engine\": \"AQ\", \"source\": \"tf\"}": {
+   "n": 150,
+   "G": 1.392,
+   "WR": 90.0,
+   "S": [
+    8,
+    10,
+    7
+   ],
+   "GM5": [
+    8,
+    10,
+    7
+   ],
+   "losing_months": [
+    2,
+    2,
+    2
+   ],
+   "worst_month": [
+    -57.46,
+    -45.0,
+    -21.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    1.1,
+    1.702,
+    1.297
+   ],
+   "years_all_four": 0,
+   "p_year": {
+    "p_all_four": 0.1862,
+    "p_g_wr_s": 0.7045,
+    "p_each": {
+     "G": 0.7055,
+     "WR": 1.0,
+     "S": 0.953,
+     "GM": 0.1862
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.3609,
+    "sr_annual": 1.25,
+    "skew": -2.373,
+    "kurtosis": 7.825,
+    "psr_above_zero": 0.9183,
+    "sr_benchmark_from_trials": 0.7259,
+    "dsr": 0.0793,
+    "months": 32,
+    "trials": 20525
+   },
+   "per_month": 4.69,
+   "by_stock": {
+    "CNQ": {
+     "n": 60,
+     "G": 2.03,
+     "WR": 93.3
+    },
+    "MPC": {
+     "n": 30,
+     "G": 2.422,
+     "WR": 96.7
+    },
+    "PSX": {
+     "n": 30,
+     "G": 0.659,
+     "WR": 86.7
+    },
+    "VLO": {
+     "n": 30,
+     "G": -0.181,
+     "WR": 80.0
+    }
+   },
+   "refiners_G_by_year": {
+    "2021": 1.04,
+    "2022": 1.51,
+    "2023": 0.16
+   },
+   "leave_one_out_p4": {
+    "VLO": 0.3405,
+    "MPC": 0.1673,
+    "PSX": 0.2537
+   },
+   "shift": {
+    "G": 1.067,
+    "l1_years": 0
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  },
+  "{\"T\": 3.5, \"engine\": \"AQ\", \"source\": \"tf\"}": {
+   "n": 150,
+   "G": 1.553,
+   "WR": 88.0,
+   "S": [
+    7,
+    10,
+    7
+   ],
+   "GM5": [
+    7,
+    10,
+    7
+   ],
+   "losing_months": [
+    2,
+    2,
+    2
+   ],
+   "worst_month": [
+    -56.96,
+    -45.0,
+    -38.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    1.179,
+    2.191,
+    1.121
+   ],
+   "years_all_four": 0,
+   "p_year": {
+    "p_all_four": 0.1495,
+    "p_g_wr_s": 0.7145,
+    "p_each": {
+     "G": 0.7208,
+     "WR": 1.0,
+     "S": 0.8955,
+     "GM": 0.1495
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.3631,
+    "sr_annual": 1.258,
+    "skew": -2.05,
+    "kurtosis": 6.106,
+    "psr_above_zero": 0.9281,
+    "sr_benchmark_from_trials": 0.7259,
+    "dsr": 0.072,
+    "months": 32,
+    "trials": 20525
+   },
+   "per_month": 4.69,
+   "by_stock": {
+    "CNQ": {
+     "n": 60,
+     "G": 1.911,
+     "WR": 90.0
+    },
+    "MPC": {
+     "n": 30,
+     "G": 2.669,
+     "WR": 93.3
+    },
+    "PSX": {
+     "n": 30,
+     "G": 1.087,
+     "WR": 86.7
+    },
+    "VLO": {
+     "n": 30,
+     "G": 0.185,
+     "WR": 80.0
+    }
+   },
+   "refiners_G_by_year": {
+    "2021": 1.55,
+    "2022": 1.96,
+    "2023": 0.22
+   },
+   "leave_one_out_p4": {
+    "VLO": 0.1797,
+    "MPC": 0.1298,
+    "PSX": 0.1502
+   },
+   "shift": {
+    "G": 1.272,
+    "l1_years": 0
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  },
+  "{\"T\": 3.0, \"engine\": \"AT\", \"source\": \"avg\"}": {
+   "n": 55,
+   "G": 1.218,
+   "WR": 81.8,
+   "S": [
+    7,
+    9,
+    7
+   ],
+   "GM5": [
+    4,
+    9,
+    6
+   ],
+   "losing_months": [
+    3,
+    3,
+    0
+   ],
+   "worst_month": [
+    -10.0,
+    -10.0,
+    3.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.197,
+    1.034,
+    2.658
+   ],
+   "years_all_four": 0,
+   "p_year": {
+    "p_all_four": 0.3078,
+    "p_g_wr_s": 0.5717,
+    "p_each": {
+     "G": 0.607,
+     "WR": 1.0,
+     "S": 0.8205,
+     "GM": 0.3078
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.3375,
+    "sr_annual": 1.169,
+    "skew": -1.298,
+    "kurtosis": 2.996,
+    "psr_above_zero": 0.9379,
+    "sr_benchmark_from_trials": 0.7259,
+    "dsr": 0.0385,
+    "months": 32,
+    "trials": 20525
+   },
+   "per_month": 1.72,
+   "by_stock": {
+    "CNQ": {
+     "n": 15,
+     "G": 1.933,
+     "WR": 86.7
+    },
+    "MPC": {
+     "n": 15,
+     "G": 2.133,
+     "WR": 93.3
+    },
+    "PSX": {
+     "n": 11,
+     "G": -1.626,
+     "WR": 54.5
+    },
+    "VLO": {
+     "n": 14,
+     "G": 1.705,
+     "WR": 85.7
+    }
+   },
+   "refiners_G_by_year": {
+    "2021": -0.47,
+    "2022": 0.62,
+    "2023": 2.81
+   },
+   "leave_one_out_p4": {
+    "VLO": 0.1477,
+    "MPC": 0.2298,
+    "PSX": 0.4627
+   },
+   "shift": {
+    "G": 1.519,
+    "l1_years": 1
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  },
+  "{\"T\": 3.5, \"engine\": \"AT\", \"source\": \"avg\"}": {
+   "n": 58,
+   "G": 1.486,
+   "WR": 77.6,
+   "S": [
+    7,
+    9,
+    6
+   ],
+   "GM5": [
+    3,
+    9,
+    5
+   ],
+   "losing_months": [
+    3,
+    3,
+    0
+   ],
+   "worst_month": [
+    -10.0,
+    -10.0,
+    1.13
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.513,
+    1.429,
+    2.687
+   ],
+   "years_all_four": 0,
+   "p_year": {
+    "p_all_four": 0.2147,
+    "p_g_wr_s": 0.5998,
+    "p_each": {
+     "G": 0.706,
+     "WR": 1.0,
+     "S": 0.7148,
+     "GM": 0.2148
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.3996,
+    "sr_annual": 1.384,
+    "skew": -1.078,
+    "kurtosis": 2.733,
+    "psr_above_zero": 0.9654,
+    "sr_benchmark_from_trials": 0.7259,
+    "dsr": 0.0689,
+    "months": 32,
+    "trials": 20525
+   },
+   "per_month": 1.81,
+   "by_stock": {
+    "CNQ": {
+     "n": 15,
+     "G": 2.367,
+     "WR": 86.7
+    },
+    "MPC": {
+     "n": 15,
+     "G": 1.816,
+     "WR": 73.3
+    },
+    "PSX": {
+     "n": 12,
+     "G": -1.061,
+     "WR": 58.3
+    },
+    "VLO": {
+     "n": 16,
+     "G": 2.26,
+     "WR": 87.5
+    }
+   },
+   "refiners_G_by_year": {
+    "2021": -0.23,
+    "2022": 1.05,
+    "2023": 2.71
+   },
+   "leave_one_out_p4": {
+    "VLO": 0.1148,
+    "MPC": 0.2293,
+    "PSX": 0.4025
+   },
+   "shift": {
+    "G": 1.553,
+    "l1_years": 1
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  },
+  "{\"T\": 3.0, \"engine\": \"AQ\", \"source\": \"avg\"}": {
+   "n": 147,
+   "G": 1.637,
+   "WR": 91.8,
+   "S": [
+    7,
+    11,
+    7
+   ],
+   "GM5": [
+    7,
+    11,
+    7
+   ],
+   "losing_months": [
+    3,
+    1,
+    2
+   ],
+   "worst_month": [
+    -57.46,
+    -27.0,
+    -3.0
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.184,
+    2.415,
+    2.098
+   ],
+   "years_all_four": 1,
+   "p_year": {
+    "p_all_four": 0.209,
+    "p_g_wr_s": 0.7412,
+    "p_each": {
+     "G": 0.7545,
+     "WR": 1.0,
+     "S": 0.92,
+     "GM": 0.209
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.4626,
+    "sr_annual": 1.603,
+    "skew": -2.582,
+    "kurtosis": 9.613,
+    "psr_above_zero": 0.943,
+    "sr_benchmark_from_trials": 0.7259,
+    "dsr": 0.1841,
+    "months": 32,
+    "trials": 20525
+   },
+   "per_month": 4.59,
+   "by_stock": {
+    "CNQ": {
+     "n": 56,
+     "G": 2.09,
+     "WR": 94.6
+    },
+    "MPC": {
+     "n": 30,
+     "G": 2.406,
+     "WR": 96.7
+    },
+    "PSX": {
+     "n": 30,
+     "G": 1.241,
+     "WR": 90.0
+    },
+    "VLO": {
+     "n": 31,
+     "G": 0.459,
+     "WR": 83.9
+    }
+   },
+   "refiners_G_by_year": {
+    "2021": 0.33,
+    "2022": 2.01,
+    "2023": 1.52
+   },
+   "leave_one_out_p4": {
+    "VLO": 0.345,
+    "MPC": 0.1673,
+    "PSX": 0.2485
+   },
+   "shift": {
+    "G": 1.382,
+    "l1_years": 0
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  },
+  "{\"T\": 3.5, \"engine\": \"AQ\", \"source\": \"avg\"}": {
+   "n": 147,
+   "G": 1.756,
+   "WR": 89.1,
+   "S": [
+    7,
+    11,
+    6
+   ],
+   "GM5": [
+    7,
+    11,
+    6
+   ],
+   "losing_months": [
+    3,
+    1,
+    3
+   ],
+   "worst_month": [
+    -56.96,
+    -26.5,
+    -19.29
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.66,
+    2.808,
+    1.49
+   ],
+   "years_all_four": 0,
+   "p_year": {
+    "p_all_four": 0.0978,
+    "p_g_wr_s": 0.7698,
+    "p_each": {
+     "G": 0.8002,
+     "WR": 1.0,
+     "S": 0.8675,
+     "GM": 0.0978
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.4569,
+    "sr_annual": 1.583,
+    "skew": -2.101,
+    "kurtosis": 7.159,
+    "psr_above_zero": 0.9539,
+    "sr_benchmark_from_trials": 0.7259,
+    "dsr": 0.1607,
+    "months": 32,
+    "trials": 20525
+   },
+   "per_month": 4.59,
+   "by_stock": {
+    "CNQ": {
+     "n": 56,
+     "G": 1.782,
+     "WR": 89.3
+    },
+    "MPC": {
+     "n": 30,
+     "G": 2.651,
+     "WR": 93.3
+    },
+    "PSX": {
+     "n": 30,
+     "G": 1.738,
+     "WR": 90.0
+    },
+    "VLO": {
+     "n": 31,
+     "G": 0.859,
+     "WR": 83.9
+    }
+   },
+   "refiners_G_by_year": {
+    "2021": 0.85,
+    "2022": 2.49,
+    "2023": 1.63
+   },
+   "leave_one_out_p4": {
+    "VLO": 0.285,
+    "MPC": 0.0788,
+    "PSX": 0.091
+   },
+   "shift": {
+    "G": 1.552,
+    "l1_years": 0
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  }
+ },
+ "pbo": {
+  "pbo": 0.0,
+  "combinations": 6,
+  "configurations": 8,
+  "months": 32,
+  "logit_median": 0.693
+ },
+ "reality_check": {
+  "best": "{\"T\": 3.5, \"engine\": \"AQ\", \"source\": \"avg\"}",
+  "best_mean_monthly": 8.065,
+  "p_value": 0.0018,
+  "configurations": 8
+ },
+ "summary": {
+  "passes": 0,
+  "gate_A": 0,
+  "gate_E": 0,
+  "floor_all_years": 4,
+  "best_p4": 0.3292,
+  "Z_p4": 0.5617,
+  "pbo": 0.0,
+  "first_day": "2021-03-03"
+ }
+}
