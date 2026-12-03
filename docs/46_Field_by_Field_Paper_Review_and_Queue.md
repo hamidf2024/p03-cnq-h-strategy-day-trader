@@ -1,0 +1,65 @@
+# Field-by-field paper review and the model queue (2026-12-03)
+
+**Owner's request (2026-12-03):** "refer to our research map ... check field by field the scientific papers to
+understand how they develop new model or design, and what's their goal, pros and cons and application ... Non-stop
+design and develop new models till reach our 4 goals."
+
+This note links the research map (docs/20) to recent papers. For each field it records what the papers do, their
+pros and cons, and what has already been tried here. It is aimed at the one failure every model shares: **several
+trades stopped in the same month**, which breaks goal 4's −10% floor.
+
+## The arithmetic that frames everything
+
+- **A single stop breaks the floor.** Each trade is $1,000 with a 15% stop, so one stopped trade loses 15% of a
+  stake, more than the 10% floor. The floor holds only in months where no stop is hit.
+- **The two goals pull apart.** Goal 4 also needs 8 months of +5% a year, about two +3% wins a month, so a design must
+  open several trades a month and still have almost no stopped trade in any month.
+- **What tightening does.** Stops tighter than about 10% stop the winners first: models AM–AO showed that 16 of model
+  Z's 53 winners first fell more than 5%.
+
+## Papers read in this round
+
+| Paper | Field | Goal and design | Results reported | Pros | Cons | Fit to our failure |
+|---|---|---|---|---|---|---|
+| CAST: cross-asset state-space trading system for drawdown control (arXiv 2609.14205) | Control / Kalman / MPC | Multi-asset Kalman forecasts with cross-asset noise coupling; daily linear-program controller that penalises trade size times forecast uncertainty | 30-stock baskets 2010–2025: drawdown 3–16%, Sharpe 0.27–0.52; without the uncertainty penalty, NASDAQ drawdown 81% | Uncertainty shrinks risk automatically; no retraining | No trading costs; 30 diversified stocks, not 4 related ones | High (uncertainty-scaled entries) |
+| Downside risk reduction with regime-switching signals (arXiv 2402.05272) | Regime models (HMM, statistical jump model) | 0/1 in or out of an index from a jump model on downside deviation and Sortino ratios | S&P 500 1990–2023: max drawdown −27% against −55% buy-and-hold, Sharpe 0.68 against 0.54 | Simple, low turnover | About two weeks of lag at turns; misses fast crashes; exposure about 80% | Medium (entry gate only) |
+| CVaR for quantitative trading, direct reinforcement learning (arXiv 2109.14438) | Reinforcement learning, risk-sensitive | Policy trained to minimise the conditional value-at-risk of losses | No numbers in the parts read | Convex, explicit risk knob | Single asset; no evidence seen | Low as a model; the joint-tail idea is useful |
+| Taming momentum crashes (Bianchi, De Polis, Petrella) | Econometrics (score-driven skew-t) | Exposure scaled by conditional Sharpe and a time-varying negative-skew term | Momentum 1930–2020: Sharpe 1.57 against 0.74; leverage 0.57 | Targets the crash mode (volatility plus negative skew) | Not significant against Daniel–Moskowitz; needs long history | Medium |
+| Conformal risk control for nonstationary portfolio VaR (arXiv 2602.03903) | Statistics (conformal prediction) | Model-free buffer on a VaR forecast, weighted by time and regime similarity | US index 2018–2024: 1.1% breaches against a 1% target | Calibration guarantee under weak assumptions | Daily index only; monthly samples are too few for a 90–99% quantile | Low (too few monthly samples) |
+
+Also seen in the search: cross-asset futures timing with parametric policies ("when do AI models beat simple rules?",
+arXiv 2607.00475), regime-robust deep portfolios (DeePM, arXiv 2601.05975), and attention-enhanced RL portfolios
+(arXiv 2510.06466). These are multi-asset allocation papers; their common finding is that risk control and regime
+awareness, not model size, drive results.
+
+## Fields already covered in this project (Stages 9–53)
+
+| Field | Tried (examples) | Result here |
+|---|---|---|
+| Rules and patterns | Donchian, RSI(2), dips, EIA days | Too few or weak trades |
+| Tabular ML | Gradient boosting (model R), meta-labels, triple-barrier labels | The best forecasts (model R, IC about 0.3) |
+| Deep learning | LSTM, TCN, N-BEATS, PatchTST, TFT, cross-asset transformer (AU) | No skill beyond trees |
+| Reinforcement / online learning | Stage 20 agents; engine choice by exponential weights (AV) | Cannot foresee the first crash |
+| Regime and change points | BOCPD regime age (Z), absorption ratio (AW) | AW best on training, missed four test crashes |
+| Physics and maths | Kalman lag, wavelets, EVT, copulas, absorption ratio | Filters move the failure rather than removing it |
+| Breadth | Six oil producers, refiners, pipelines, non-energy funds | Refiners add good trades but share the crash |
+| Risk engines | Loss budgets (AI, AS), breakeven slots (AT), joint-tail gate (AX) | Floor held only by trading less |
+
+## The queue
+
+In order. Each model is fixed before any result, run on 2020–2023 only, gated, published, and reported.
+
+1. **AX — Monte-Carlo joint-tail gate** (CVaR / conformal / CAST idea): skip a buy when the simulated chance of
+   the month losing more than 10% is too high. *(Done: docs/47.)*
+2. **AY — Jump-model regime gate** on the basket's downside statistics (paper 2402.05272), as a day-level entry
+   filter for the AQ basket.
+3. **AZ — Uncertainty-scaled number of open trades** (CAST): allow two or three open trades when the forecasts agree
+   and their recent errors are small, one otherwise.
+4. **BA — Skew-and-downside-volatility exposure** (momentum-crash paper): the number of open stakes falls when the
+   basket's rolling negative skew and downside volatility rise.
+
+The project's limits still apply to every new model:
+
+- The test years have been used 36 times and cannot confirm anything new.
+- Every family counts toward the deflated Sharpe ratio.
+- The pre-registered forward test (Stage 35) is the only clean evidence left.

@@ -1199,3 +1199,10 @@ nothing was run on 2024-2026.*
   market-wide fragility measure flagged October 2024 (AT -10% instead of AQ -39%)
   but not the refiner-only crash of April 2024 or CNQ's own -30% months, and the
   cautious months cost trades: +0.85% a trade against AQ's +1.17%.
+
+## 41. Model AX addition (2026-12-03, risk / CVaR field)
+
+- **A joint-tail gate built from past joint returns cannot tell good from bad
+  buys.** Skipped buys made +2.10% a trade, kept buys +2.29%.
+- **One 15% stop alone breaks a -10% floor.** The floor can only hold if stops
+  almost never happen in a month, or if a month's stops add up to at most 10%.
