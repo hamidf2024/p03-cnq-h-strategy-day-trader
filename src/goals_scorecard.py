@@ -123,7 +123,8 @@ STOP_AT_STRICT = {'R4_goal_shaped_exits', 'R7_one_a_month_stop5', 'R8_peer_fusio
 STOP_AT_LIMIT = STOP_AT_STRICT | {'R9_one_a_month_stop15', 'R10_monthly_campaign_four_goals', 'R13_two_buys_stop15', 'R14_dip_campaign',
                                   'T15_wavelet_campaign', 'U15_meta_label_campaign', 'Y20_lstm_campaign', 'Z20_regime_age_campaign', 'AA21_guarded_pyramid',
                                   'AB25_vol_target_campaign', 'AE28_triple_barrier_campaign', 'AF30_oilvol_filter_campaign', 'AG32_semivar_filter_campaign',
-                                  'AQ45_cnq_refiners_basket', 'AW52_absorption_switch'}   # AD25 sizes trades up to 2x: its stake-basis losses can pass 15%, so it is judged by its worst trade
+                                  'AQ45_cnq_refiners_basket', 'AW52_absorption_switch',
+                                  'BM69_constrained_rl', 'BW73_esper_clone', 'BT73_scorecard_es'}   # AD25 sizes trades up to 2x: its stake-basis losses can pass 15%, so it is judged by its worst trade
 
 META = {   # id: (display name, family, holding, stage, how the settings were chosen)
     'V1': ('V1', 'Intraday zone rule', 'same day', 1, 'original hand-set rules'),
@@ -173,6 +174,10 @@ META = {   # id: (display name, family, holding, stage, how the settings were ch
     'AQ45_cnq_refiners_basket': ('AQ. CNQ + refiners basket', 'Swing ML basket (CNQ + 3 refiners)', 'up to 60 days', 45, 'walk-forward on 2020-2023; run without passing the training gate; CNQ plus VLO, MPC and PSX'),
     # Stage 52/53. Trade list: stage53_blind_trades_LOCAL_ONLY.csv (columns stock, mode). Run without passing the gate.
     'AW52_absorption_switch': ('AW. Fragility switch (AQ / AT)', 'Swing ML basket + market-fragility switch', 'up to 60 days', 52, 'walk-forward on 2020-2023; run without passing the training gate; absorption ratio of 26 symbols picks AQ (calm) or AT (fragile)'),
+    # Stage 74 (owner, 2026-12-03: top 3 RL models on the unseen years). Trade list: stage74_blind_trades_LOCAL_ONLY.csv (CNQ only). Runs without passing the gate.
+    'BM69_constrained_rl': ('BM. Constrained RL stake choice', 'Swing ML model + reinforcement learning', 'up to 60 days', 69, 'walk-forward on 2020-2023; online learner keeps learning from finished trades; run without passing the training gate'),
+    'BW73_esper_clone': ('BW. Outcome-conditioned RL (ESPER)', 'Swing ML model + reinforcement learning', 'up to 60 days', 73, 'walk-forward on 2020-2023; policy refitted monthly on past pooled signals; run without passing the training gate; stops 10%'),
+    'BT73_scorecard_es': ('BT2. Scorecard evolution strategy', 'Swing ML model + evolution strategy', 'up to 60 days', 73, 'walk-forward on 2020-2023; rule refitted each January on earlier data; run without passing the training gate; stops 10% or less'),
 }
 
 
