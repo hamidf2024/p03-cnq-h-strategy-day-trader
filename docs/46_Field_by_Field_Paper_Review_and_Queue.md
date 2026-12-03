@@ -93,6 +93,14 @@ RL research review (docs/64, 2026-12-03) and the next designs, in order:
 27. **BX — DPT-YEAR** (Decision-Pretrained Transformer, Algorithm Distillation): in-context year policy meta-trained on simulated years.
     *(23-27 done as BT-BX: docs/67 review, docs/68 results. None passed; BM stays closest. BT re-run once as BT2 on a
     corrected, signal-anchored simulator.)*
+28. **CA — PEH-NET** (competing-risk survival, linear recurrences, meta-labelling): post-entry first-passage hazards from dense pseudo-entries.
+29. **CB — CONTAGION-MAE** (masked autoencoders, co-movement reconstruction, Deep SAD): group-masked cross-asset fingerprint.
+30. **CC — SOFT-SCORECARD** (decision-focused learning, soft sorting, Gumbel-softmax): policy trained through a differentiable yearly scorecard.
+31. **CD — ANALOG-ATTENTION** (X-Trend, retrieval, neural processes): episodic attention over counterfactual action outcomes.
+32. **CE — NEURAL-GAIN FILTER** (KalmanNet, IMM switching filters): learned gain and switching hazard for sector drift regimes.
+33. **CF — TAIL-ATLAS** (EQRN / neural EVT, conformal risk control): calibrated breach probability of the further fall.
+34. **CG — SLIDE-PRIOR PFN** (TabPFN, ForecastPFN, prior-fitted networks): in-context slide detector with a separability posterior.
+    *(28-34 done as CA-CG: docs/70 review, docs/71 results. None passed; CB Deep SAD held the floor in every year with 6/7/8 +5% months.)*
 
 The project's limits still apply to every new model:
 

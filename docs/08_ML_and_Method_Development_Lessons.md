@@ -1364,3 +1364,17 @@ nothing was run on 2024-2026.*
 - **Tighter stops cost recoverable trades on the test years too.** BW's 10% stops were
   hit in July 2024, where 15% stops recovered to +3%.
 
+## 62. Seven deep-learning designs CA-CG (2026-12-03)
+
+- **Dense training labels did not make the slide separable.** Networks trained on about
+  22,000 pseudo-entry checkpoints (CA), a group-masked cross-asset autoencoder (CB), a
+  neural-gain regime filter (CE) and a simulation-trained PFN (CG) kept the +5% months
+  but none flagged July 2021 at a 4% false-alarm budget, except CB's Deep SAD head,
+  which also flagged four recoverable months.
+- **The PFN's own posterior agrees with the dip audit:** P(slides separable early) was
+  about 0.1 on dense data; it rose to 0.5-0.8 only after July 2021 was in its context.
+- **A policy trained through a smooth yearly scorecard learns the ladder and the
+  guarded stake**, but with no real events at its first refit it plays safe for a whole
+  year: floor held, no +5% months in 2021.
+- **Calibrated tail models and retrieval both hold the floor by trading less** (CF, CD).
+
