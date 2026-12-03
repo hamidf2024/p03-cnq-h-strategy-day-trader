@@ -61,6 +61,10 @@ In order. Each model is fixed before any result, run on 2020–2023 only, gated,
    *(Done: docs/51.)*
 6. **BC — Month-level portfolio insurance** (CPPI / drawdown control): close the month's open trades when its running
    total reaches the floor. *(Done: docs/52.)*
+7. **BD — Time-series momentum sleeve** (Moskowitz, Ooi & Pedersen 2012): SPY, GLD and TLT bought on their own trend,
+   next to the CNQ engine. *(Done: docs/53.)*
+8. **BE — Fear-spike sleeve** (VIX as fear gauge; Giot 2005, Banerjee et al. 2007): SPY bought after a VIXY spike.
+   *(Done: docs/54.)*
 
 The project's limits still apply to every new model:
 

@@ -1245,3 +1245,17 @@ nothing was run on 2024-2026.*
 - **Gaps leak through a floor.** On 2021-07-19 the basket opened below the floor, so
   a -10% switch still gave -14.9%.
 
+## 47. Model BD addition (2026-12-03, cross-asset trend)
+
+- **Independence without an edge does not help.** Trend-following trades in SPY,
+  GLD and TLT were negatively correlated with CNQ's months (-0.07 to -0.33) but made
+  -3.6% to +1.3% a trade; all three funds' trend trades lost in 2022.
+- **A +3% target suits CNQ's volatility, not a broad fund's.** Low-volatility funds
+  need weeks to reach it, so a second source must move about as much as CNQ.
+
+## 48. Model BE addition (2026-12-03, volatility / fear premium)
+
+- **The fear premium is real but small over weeks.** SPY bought on VIXY spikes made
+  +0.2% to +0.6% a trade at best, and lost when bought one day later; the 2022
+  bear market had many spikes that kept falling.
+
