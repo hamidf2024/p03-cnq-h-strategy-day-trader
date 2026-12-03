@@ -1,0 +1,714 @@
+{
+ "family": [
+  {
+   "L": 10.0,
+   "closed_profit": true
+  },
+  {
+   "L": 10.0,
+   "closed_profit": false
+  },
+  {
+   "L": 9.0,
+   "closed_profit": true
+  },
+  {
+   "L": 9.0,
+   "closed_profit": false
+  },
+  {
+   "L": 8.0,
+   "closed_profit": true
+  },
+  {
+   "L": 8.0,
+   "closed_profit": false
+  },
+  {
+   "L": 6.0,
+   "closed_profit": true
+  },
+  {
+   "L": 6.0,
+   "closed_profit": false
+  }
+ ],
+ "references": {
+  "M": 0.152,
+  "Z": 0.5617
+ },
+ "Z_G": 2.129,
+ "n_trials": 20609,
+ "settings": {
+  "{\"L\": 10.0, \"closed_profit\": true}": {
+   "n": 135,
+   "G": 1.352,
+   "WR": 77.0,
+   "S": [
+    7,
+    9,
+    6
+   ],
+   "GM5": [
+    7,
+    8,
+    6
+   ],
+   "losing_months": [
+    3,
+    3,
+    4
+   ],
+   "worst_month": [
+    -14.87,
+    -11.84,
+    -10.56
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    1.517,
+    1.641,
+    0.892
+   ],
+   "years_all_four": 0,
+   "p_year": {
+    "p_all_four": 0.0053,
+    "p_g_wr_s": 0.6917,
+    "p_each": {
+     "G": 0.6942,
+     "WR": 0.9985,
+     "S": 0.7098,
+     "GM": 0.0052
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.4865,
+    "sr_annual": 1.685,
+    "skew": -0.656,
+    "kurtosis": 1.64,
+    "psr_above_zero": 0.99,
+    "sr_benchmark_from_trials": 0.7261,
+    "dsr": 0.1261,
+    "months": 32,
+    "trials": 20609
+   },
+   "insured": {
+    "n": 29,
+    "G": -4.106,
+    "months": 9,
+    "dropped": 8
+   },
+   "july_2021": -14.87,
+   "leave_one_out_p4": {
+    "VLO": 0.0013,
+    "MPC": 0.013,
+    "PSX": 0.0097
+   },
+   "shift": {
+    "G": 0.246,
+    "l1_years": 0
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  },
+  "{\"L\": 10.0, \"closed_profit\": false}": {
+   "n": 133,
+   "G": 0.902,
+   "WR": 69.9,
+   "S": [
+    6,
+    7,
+    4
+   ],
+   "GM5": [
+    6,
+    6,
+    4
+   ],
+   "losing_months": [
+    4,
+    5,
+    6
+   ],
+   "worst_month": [
+    -14.87,
+    -11.66,
+    -10.56
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    1.261,
+    0.838,
+    0.617
+   ],
+   "years_all_four": 0,
+   "p_year": {
+    "p_all_four": 0.0135,
+    "p_g_wr_s": 0.27,
+    "p_each": {
+     "G": 0.4392,
+     "WR": 0.9808,
+     "S": 0.2712,
+     "GM": 0.0135
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.348,
+    "sr_annual": 1.205,
+    "skew": -0.207,
+    "kurtosis": 1.465,
+    "psr_above_zero": 0.9685,
+    "sr_benchmark_from_trials": 0.7261,
+    "dsr": 0.0217,
+    "months": 32,
+    "trials": 20609
+   },
+   "insured": {
+    "n": 40,
+    "G": -4.084,
+    "months": 15,
+    "dropped": 10
+   },
+   "july_2021": -14.87,
+   "leave_one_out_p4": {
+    "VLO": 0.0073,
+    "MPC": 0.0103,
+    "PSX": 0.0365
+   },
+   "shift": {
+    "G": 0.024,
+    "l1_years": 0
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  },
+  "{\"L\": 9.0, \"closed_profit\": true}": {
+   "n": 135,
+   "G": 1.218,
+   "WR": 75.6,
+   "S": [
+    7,
+    9,
+    5
+   ],
+   "GM5": [
+    7,
+    8,
+    5
+   ],
+   "losing_months": [
+    3,
+    3,
+    5
+   ],
+   "worst_month": [
+    -14.87,
+    -11.84,
+    -10.49
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    1.549,
+    1.716,
+    0.381
+   ],
+   "years_all_four": 0,
+   "p_year": {
+    "p_all_four": 0.0553,
+    "p_g_wr_s": 0.598,
+    "p_each": {
+     "G": 0.6132,
+     "WR": 0.9968,
+     "S": 0.609,
+     "GM": 0.0552
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.4421,
+    "sr_annual": 1.532,
+    "skew": -0.514,
+    "kurtosis": 1.477,
+    "psr_above_zero": 0.9861,
+    "sr_benchmark_from_trials": 0.7261,
+    "dsr": 0.0787,
+    "months": 32,
+    "trials": 20609
+   },
+   "insured": {
+    "n": 31,
+    "G": -4.231,
+    "months": 10,
+    "dropped": 8
+   },
+   "july_2021": -14.87,
+   "leave_one_out_p4": {
+    "VLO": 0.0745,
+    "MPC": 0.1608,
+    "PSX": 0.2085
+   },
+   "shift": {
+    "G": 0.357,
+    "l1_years": 0
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  },
+  "{\"L\": 9.0, \"closed_profit\": false}": {
+   "n": 133,
+   "G": 1.008,
+   "WR": 69.9,
+   "S": [
+    6,
+    7,
+    4
+   ],
+   "GM5": [
+    6,
+    6,
+    4
+   ],
+   "losing_months": [
+    4,
+    5,
+    6
+   ],
+   "worst_month": [
+    -14.87,
+    -9.26,
+    -10.4
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    1.338,
+    0.973,
+    0.723
+   ],
+   "years_all_four": 0,
+   "p_year": {
+    "p_all_four": 0.022,
+    "p_g_wr_s": 0.2705,
+    "p_each": {
+     "G": 0.5018,
+     "WR": 0.9808,
+     "S": 0.2712,
+     "GM": 0.022
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.4054,
+    "sr_annual": 1.404,
+    "skew": -0.224,
+    "kurtosis": 1.521,
+    "psr_above_zero": 0.9838,
+    "sr_benchmark_from_trials": 0.7261,
+    "dsr": 0.0452,
+    "months": 32,
+    "trials": 20609
+   },
+   "insured": {
+    "n": 40,
+    "G": -3.729,
+    "months": 15,
+    "dropped": 10
+   },
+   "july_2021": -14.87,
+   "leave_one_out_p4": {
+    "VLO": 0.0248,
+    "MPC": 0.029,
+    "PSX": 0.0935
+   },
+   "shift": {
+    "G": -0.043,
+    "l1_years": 0
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  },
+  "{\"L\": 8.0, \"closed_profit\": true}": {
+   "n": 129,
+   "G": 1.243,
+   "WR": 75.2,
+   "S": [
+    6,
+    9,
+    5
+   ],
+   "GM5": [
+    6,
+    8,
+    5
+   ],
+   "losing_months": [
+    4,
+    3,
+    5
+   ],
+   "worst_month": [
+    -9.5,
+    -9.11,
+    -8.69
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    1.281,
+    1.857,
+    0.566
+   ],
+   "years_all_four": 0,
+   "p_year": {
+    "p_all_four": 0.0815,
+    "p_g_wr_s": 0.5102,
+    "p_each": {
+     "G": 0.6637,
+     "WR": 0.9995,
+     "S": 0.5122,
+     "GM": 0.0815
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.4598,
+    "sr_annual": 1.593,
+    "skew": -0.328,
+    "kurtosis": 1.276,
+    "psr_above_zero": 0.9911,
+    "sr_benchmark_from_trials": 0.7261,
+    "dsr": 0.0848,
+    "months": 32,
+    "trials": 20609
+   },
+   "insured": {
+    "n": 30,
+    "G": -4.008,
+    "months": 11,
+    "dropped": 14
+   },
+   "july_2021": -8.29,
+   "leave_one_out_p4": {
+    "VLO": 0.012,
+    "MPC": 0.0488,
+    "PSX": 0.222
+   },
+   "shift": {
+    "G": 0.433,
+    "l1_years": 0
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  },
+  "{\"L\": 8.0, \"closed_profit\": false}": {
+   "n": 128,
+   "G": 0.913,
+   "WR": 68.0,
+   "S": [
+    4,
+    7,
+    4
+   ],
+   "GM5": [
+    4,
+    6,
+    4
+   ],
+   "losing_months": [
+    3,
+    5,
+    4
+   ],
+   "worst_month": [
+    -9.5,
+    -9.11,
+    -8.69
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    0.818,
+    1.054,
+    0.848
+   ],
+   "years_all_four": 0,
+   "p_year": {
+    "p_all_four": 0.0173,
+    "p_g_wr_s": 0.104,
+    "p_each": {
+     "G": 0.437,
+     "WR": 0.9848,
+     "S": 0.1045,
+     "GM": 0.0173
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.3814,
+    "sr_annual": 1.321,
+    "skew": 0.012,
+    "kurtosis": 1.44,
+    "psr_above_zero": 0.9827,
+    "sr_benchmark_from_trials": 0.7261,
+    "dsr": 0.0282,
+    "months": 32,
+    "trials": 20609
+   },
+   "insured": {
+    "n": 41,
+    "G": -3.62,
+    "months": 17,
+    "dropped": 15
+   },
+   "july_2021": -8.29,
+   "leave_one_out_p4": {
+    "VLO": 0.01,
+    "MPC": 0.0103,
+    "PSX": 0.0945
+   },
+   "shift": {
+    "G": 0.172,
+    "l1_years": 0
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  },
+  "{\"L\": 6.0, \"closed_profit\": true}": {
+   "n": 128,
+   "G": 1.082,
+   "WR": 70.3,
+   "S": [
+    6,
+    8,
+    4
+   ],
+   "GM5": [
+    6,
+    7,
+    4
+   ],
+   "losing_months": [
+    4,
+    4,
+    6
+   ],
+   "worst_month": [
+    -6.28,
+    -9.11,
+    -8.5
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    1.479,
+    1.462,
+    0.316
+   ],
+   "years_all_four": 0,
+   "p_year": {
+    "p_all_four": 0.0168,
+    "p_g_wr_s": 0.3035,
+    "p_each": {
+     "G": 0.5538,
+     "WR": 0.9938,
+     "S": 0.3045,
+     "GM": 0.0168
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.4179,
+    "sr_annual": 1.448,
+    "skew": -0.062,
+    "kurtosis": 1.176,
+    "psr_above_zero": 0.989,
+    "sr_benchmark_from_trials": 0.7261,
+    "dsr": 0.0457,
+    "months": 32,
+    "trials": 20609
+   },
+   "insured": {
+    "n": 37,
+    "G": -3.189,
+    "months": 13,
+    "dropped": 15
+   },
+   "july_2021": -6.03,
+   "leave_one_out_p4": {
+    "VLO": 0.0055,
+    "MPC": 0.0022,
+    "PSX": 0.222
+   },
+   "shift": {
+    "G": 0.118,
+    "l1_years": 0
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  },
+  "{\"L\": 6.0, \"closed_profit\": false}": {
+   "n": 127,
+   "G": 0.764,
+   "WR": 61.4,
+   "S": [
+    4,
+    6,
+    3
+   ],
+   "GM5": [
+    4,
+    5,
+    3
+   ],
+   "losing_months": [
+    3,
+    6,
+    6
+   ],
+   "worst_month": [
+    -6.23,
+    -9.11,
+    -8.5
+   ],
+   "need": [
+    7,
+    8,
+    7
+   ],
+   "G_by_year": [
+    1.093,
+    0.742,
+    0.483
+   ],
+   "years_all_four": 0,
+   "p_year": {
+    "p_all_four": 0.0027,
+    "p_g_wr_s": 0.033,
+    "p_each": {
+     "G": 0.3165,
+     "WR": 0.9205,
+     "S": 0.0335,
+     "GM": 0.0028
+    }
+   },
+   "dsr": {
+    "sr_monthly": 0.3384,
+    "sr_annual": 1.172,
+    "skew": 0.269,
+    "kurtosis": 1.534,
+    "psr_above_zero": 0.975,
+    "sr_benchmark_from_trials": 0.7261,
+    "dsr": 0.0124,
+    "months": 32,
+    "trials": 20609
+   },
+   "insured": {
+    "n": 51,
+    "G": -2.651,
+    "months": 19,
+    "dropped": 16
+   },
+   "july_2021": -6.03,
+   "leave_one_out_p4": {
+    "VLO": 0.0025,
+    "MPC": 0.0005,
+    "PSX": 0.0455
+   },
+   "shift": {
+    "G": 0.222,
+    "l1_years": 0
+   },
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "E": false,
+    "F": false
+   }
+  }
+ },
+ "pbo": {
+  "pbo": 0.3333,
+  "combinations": 6,
+  "configurations": 8,
+  "months": 32,
+  "logit_median": 0.223
+ },
+ "reality_check": {
+  "best": "{\"L\": 10.0, \"closed_profit\": true}",
+  "best_mean_monthly": 5.702,
+  "p_value": 0.0015,
+  "configurations": 8
+ },
+ "summary": {
+  "passes": 0,
+  "gate_A": 0,
+  "gate_E": 0,
+  "floor_all_years": 4,
+  "best_p4": 0.0815,
+  "Z_p4": 0.5617,
+  "pbo": 0.3333
+ }
+}
