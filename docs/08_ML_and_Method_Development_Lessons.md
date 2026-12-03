@@ -1182,3 +1182,13 @@ nothing was run on 2024-2026.*
   weights learner over four engines settled on the best one (AQ) and inherited its
   July 2021 month; with 60-session holds, no month was "known" until August 2021.
   A floor needs a switch that acts on information from before the crash.
+
+## 39. Model AW addition (2026-12-03, physics / random-matrix field)
+
+- **A fragility signal from before the month can protect the floor.** The
+  60-session absorption ratio (top-5 eigenvalue share of 26 symbols' correlations)
+  flagged July 2021 in advance; running the two-slot engine in flagged months and
+  the AQ basket otherwise gave every month within -10%, months of +5% 7 / 10 / 9,
+  P(year passes) 0.82 and deflated Sharpe 0.88 - the best of the project.
+- **But one event and PBO 0.70 make it fragile evidence.** Every setting that did
+  not flag July 2021 kept the -57% month.
