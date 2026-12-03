@@ -1295,3 +1295,16 @@ nothing was run on 2024-2026.*
 - **The floor and +5% months still pull apart:** a 5% dip comes in about 4 months of
   10, so most months had one stake and could not reach +5%.
 
+## 54. Model BK addition (2026-12-03, RL: contextual bandits)
+
+- **A bandit learns the right second stake but pays for exploring.** UCB1 on CNQ's own
+  signals moved from Z's fixed buy to the dip ladder and reached 96.4-96.6% winners,
+  +2.5% a trade and July 2021 at -24%; but 2021, its learning year, had only 4 months
+  of +5% (P(all four) 0.52 vs Z 0.56). Pooling six stocks was worse.
+
+## 55. Model BL addition (2026-12-03, RL: optimal stopping)
+
+- **Learned exits say "hold".** Approximate dynamic programming on past trajectories
+  found holding better in almost every state; risk-averse utilities sold recoverable
+  dips (profit fell to +0.4-0.7%). A crash unlike past trades cannot be learned from them.
+

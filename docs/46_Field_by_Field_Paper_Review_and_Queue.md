@@ -71,6 +71,9 @@ In order. Each model is fixed before any result, run on 2020–2023 only, gated,
 11. **BH — Dip ladder** (scaling in on noise dips, after BF). *(Done: docs/57.)*
 12. **BI — Jump-test crash exit** (Lee & Mykland 2008; bipower variation). *(Done: docs/58.)*
 13. **BJ — Common price stop with a dip stake** (risk budgeting; Kaminski & Lo 2014). *(Done: docs/59.)*
+14. **BK — Contextual bandit for the second stake** (RL: LinUCB, UCB1, risk-aware rewards). *(Done: docs/60.)*
+15. **BL — Exits by approximate dynamic programming** (RL optimal stopping: Longstaff-Schwartz, Tsitsiklis-Van Roy,
+    risk-sensitive utility). *(Done: docs/61.)*
 
 The project's limits still apply to every new model:
 
