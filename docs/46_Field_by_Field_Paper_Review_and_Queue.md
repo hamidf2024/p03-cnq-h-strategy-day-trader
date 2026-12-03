@@ -57,6 +57,10 @@ In order. Each model is fixed before any result, run on 2020–2023 only, gated,
    and their recent errors are small, one otherwise. *(Done: docs/49.)*
 4. **BA — Skew-and-downside-volatility exposure** (momentum-crash paper): the number of open stakes falls when the
    basket's rolling negative skew and downside volatility rise. *(Done: docs/50.)*
+5. **BB — Skew-dependent stop** (exit instead of entry): keep every buy, use a 10% or 5% stop when skew is high.
+   *(Done: docs/51.)*
+6. **BC — Month-level portfolio insurance** (CPPI / drawdown control): close the month's open trades when its running
+   total reaches the floor. *(Done: docs/52.)*
 
 The project's limits still apply to every new model:
 

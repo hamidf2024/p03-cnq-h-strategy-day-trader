@@ -1231,3 +1231,17 @@ nothing was run on 2024-2026.*
   the -10% floor in all three years (worst -6.3%) with 54 trades and only one +5%
   month in 2023. Next: change the exit, not the entry, when skew is high.
 
+## 45. Model BB addition (2026-12-03, crash-risk exits)
+
+- **A smaller stop in high-risk periods cuts winners first.** The buys made when
+  skew was high made +1.8% to +3.0% with a 15% stop and -0.4% to +1.8% with a 5% or
+  10% stop. A risk reading that does not separate failing buys cannot choose the stop.
+
+## 46. Model BC addition (2026-12-03, portfolio insurance)
+
+- **A floor enforced during the month sells recoverable dips.** A -8% kill switch
+  held the floor in all three years but fired in 11 of 34 months; the closed trades
+  made -4.0% where the normal exit would mostly have reached +3%.
+- **Gaps leak through a floor.** On 2021-07-19 the basket opened below the floor, so
+  a -10% switch still gave -14.9%.
+
