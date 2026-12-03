@@ -1259,3 +1259,11 @@ nothing was run on 2024-2026.*
   +0.2% to +0.6% a trade at best, and lost when bought one day later; the 2022
   bear market had many spikes that kept falling.
 
+## 49. Model BF addition (2026-12-03, microstructure / limit orders)
+
+- **Model Z's dips are mostly noise, not information.** A second stake bought by a
+  limit 3% below the first made +2.41% a trade (first buys +2.48%, Z's next-morning
+  buy about +1.78%); only 1 of 21 was stopped. Adverse selection was weak.
+- **A limit misses the months that run away.** Fills came in about three months of
+  four; the fallback buy after a run-up made only +1.0% to +1.2%.
+

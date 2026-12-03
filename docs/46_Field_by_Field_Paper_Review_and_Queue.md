@@ -65,6 +65,8 @@ In order. Each model is fixed before any result, run on 2020–2023 only, gated,
    next to the CNQ engine. *(Done: docs/53.)*
 8. **BE — Fear-spike sleeve** (VIX as fear gauge; Giot 2005, Banerjee et al. 2007): SPY bought after a VIXY spike.
    *(Done: docs/54.)*
+9. **BF — Limit-order entries** (market microstructure; Glosten & Milgrom 1985, Handa & Schwartz 1996): model Z's
+   second stake bought by a limit order below the first. *(Done: docs/55.)*
 
 The project's limits still apply to every new model:
 
