@@ -1322,3 +1322,11 @@ nothing was run on 2024-2026.*
 - **One stake until the signal proves itself** halved July 2021 (-15%) and kept
   P(all four) at 0.57.
 
+## 58. Dip audit (2026-12-03, after the RL research review docs/64)
+
+- **July 2021 was not separable from recoverable dips by session 2.** XLE's two-day
+  move was -2.01 sd against -1.89 for a winning signal (October 2023); peers were all
+  down on both days in five winning signals too. Only a threshold set at July 2021's own
+  value would flag it. On this sector, no early-information RL design can honestly beat
+  about 0.62.
+
