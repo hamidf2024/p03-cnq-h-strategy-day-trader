@@ -1390,3 +1390,34 @@ nothing was run on 2024-2026.*
 - **Test code paths that only appear with more data.** The PFN context builder crashed
   at the first 2024 refit (more than 256 past signals), a case training never reached.
 
+## 64. Seven mathematical designs DA-DG (Stage 78, 2026-12-03)
+
+- **The joint shape of the multi-asset path carried information the 2-day z-scores missed.**
+  The depth-2 path signature of eight channels over sessions 1-2, scored against earlier
+  winning entries (M3, DC), sold out of July 2021 at the session-2 close and held the
+  -10% floor in every training year with P(year passes all four) 0.680 against Z10's
+  0.645 (DSR 0.96). It is one event: depth 3 missed July, and three 2022 false alarms
+  cost the 2022 +5% months (gate A failed). Treat path shape as a lead, not a rule.
+- **A sufficient risk bound can be too loose to act on.** The conditional Busseti-Ryu-Boyd
+  ledger (M1) refused a single 10%-stop stake whose true chance of touching the floor was
+  about 0.10-0.15, far below the tolerance: it held the floor by not trading. Use exact
+  probabilities for a single large bet and keep the floor-gap check (stops of open stakes
+  within the remaining budget), which alone rules out Z's unprotected pair.
+- **Model-optimal control inherits the model's view of a slide.** The LSM dynamic program
+  (M2) could withhold stake 2 in July 2021 only by withholding it in most months, because
+  the HMM's 'slide' state is a high-volatility state present about 38% of the time.
+- **The forecast's edge per signal is thin against the barrier geometry.** The calibrated
+  win probability averaged 0.767 against a no-skill regime-switching first-passage
+  probability of 0.754 (and 0.842 with fitted drift): a certificate demanding an edge
+  removes most second stakes (M5).
+- **Sector co-exceedances self-excite even though CNQ's own jumps do not** (branching ratio
+  0.39-0.57), but the hazard at the July 2021 signal was half the alarm level (M6).
+- **Satisficing with a breach-size penalty prefers one stake.** The least fragile certified
+  action was one stake or the 2.6% target, never Z10, so +5% months vanish (M7).
+- **Run heavy work where the data live.** On the owner's Mac (M3 Pro) the whole stage ran in
+  339 s with no price file leaving the project folder. MPS has no float64, so calibration
+  stays on the CPU; with identical random numbers the GPU's float32 barrier exits matched
+  float64 exactly, and signatures to 2e-7.
+- **Smoke runs are trials too.** Three design details changed after the smoke run (DA's
+  beta, the DA/DG scenario pool, DG's utility); the 20 smoke settings are in the ledger.
+

@@ -101,9 +101,17 @@ RL research review (docs/64, 2026-12-03) and the next designs, in order:
 33. **CF — TAIL-ATLAS** (EQRN / neural EVT, conformal risk control): calibrated breach probability of the further fall.
 34. **CG — SLIDE-PRIOR PFN** (TabPFN, ForecastPFN, prior-fitted networks): in-context slide detector with a separability posterior.
     *(28-34 done as CA-CG: docs/70 review, docs/71 results. None passed; CB Deep SAD held the floor in every year with 6/7/8 +5% months.)*
+35. **DA — KELLY-LEDGER** (risk-constrained Kelly, test supermartingales, Ville): monthly-reset admission rule for fixed stakes with a floor-gap check.
+36. **DB — BUDGETED TWO-ENTRY STOPPING** (regime-switching optimal stopping, Longstaff-Schwartz, Wonham/HMM filter): add-stake-2 / exit decisions under a floor penalty.
+37. **DC — SIGNATURE TYPICALITY** (rough paths, signature MMD regime detection, conformal anomaly detection): veto by how unlike earlier winners the joint path looks.
+38. **DD — ENERGY-BLOCK GEOMETRY** (Forman-Ricci curvature, O-information, RMT cleaning): sector decoupling and redundancy during sessions 1-2.
+39. **DE — FAIR-WIN-RATE CERTIFICATE** (first-passage theory, regime-switching jump diffusion, isotonic calibration): stake count from P_ML minus a no-skill P_fair.
+40. **DF — CO-EXCEEDANCE HAWKES** (multivariate/marked Hawkes, ETAS, co-exceedance contagion): slide-hazard veto or hazard-decay delay of stake 2.
+41. **DG — ROBUST SATISFICING** (Long-Sim-Zhou satisficing, contextual scenarios, Clopper-Pearson + Holm certificates): least fragile certified action.
+    *(35-41 done as DA-DG: docs/73 review (216 verified papers), docs/74 results. None passed; DC held the floor in every year with P4 0.680 above Z10's 0.645 but failed gate A in 2022 and gates C, D, F.)*
 
 The project's limits still apply to every new model:
 
-- The test years have been used 36 times and cannot confirm anything new.
+- The test years have been used 43 times and cannot confirm anything new.
 - Every family counts toward the deflated Sharpe ratio.
 - The pre-registered forward test (Stage 35) is the only clean evidence left.
