@@ -67,6 +67,8 @@ In order. Each model is fixed before any result, run on 2020–2023 only, gated,
    *(Done: docs/54.)*
 9. **BF — Limit-order entries** (market microstructure; Glosten & Milgrom 1985, Handa & Schwartz 1996): model Z's
    second stake bought by a limit order below the first. *(Done: docs/55.)*
+10. **BG — Dip or confirmation** (buy-stop added to BF's limit). *(Done: docs/56.)*
+11. **BH — Dip ladder** (scaling in on noise dips, after BF). *(Done: docs/57.)*
 
 The project's limits still apply to every new model:
 

@@ -1267,3 +1267,17 @@ nothing was run on 2024-2026.*
 - **A limit misses the months that run away.** Fills came in about three months of
   four; the fallback buy after a run-up made only +1.0% to +1.2%.
 
+## 50. Model BG addition (2026-12-03, confirmation entries)
+
+- **Add on dips, not on strength.** A buy-stop 1.5-2.5% above model Z's first buy
+  made only +0.7% to +1.2% a trade and crowded out the better dip buys.
+
+## 51. Model BH addition (2026-12-03, scaling in)
+
+- **Dip stakes are the best trades, but they land in months that already pass.** A
+  ladder at 3% and 6% below the signal made +2.31% a trade (95.3% winners; the 6%
+  stakes +3.29% with no stop) and lifted P(G, WR, S) to 0.80, yet P(all four) stayed
+  at Z's 0.56 and July 2021 got worse (-39%). PBO 0.04, the first stable family.
+- **The whole remaining gap is one kind of month:** a sudden sector crash right after
+  a signal.
+
