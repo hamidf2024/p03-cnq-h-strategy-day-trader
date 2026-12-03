@@ -1138,3 +1138,16 @@ nothing was run on 2024-2026.*
   (correlation 0.76); in July 2021 four energy buys were stopped on one day (-57%).
 - **A floor measured in % of one stake caps how many trades can be open.** With 15%
   stops, any two buys stopped together break a -10% floor.
+
+## 33. Run 35 addition (model AQ on 2024-2026, 2026-12-03)
+
+- **A training-year warning about one month is still a warning.** The single July
+  2021 crash month in training became two refiner-only crash months in 2024
+  (April, October: three refiner stops each). Months of +5% held up (7 / 9 / 10),
+  the floor did not.
+
+## 34. Model AR addition (2026-12-03)
+
+- **Independence needs skill too.** Non-energy funds moved apart from CNQ (monthly
+  correlation about -0.2), but model R's oil-built features had no skill on them
+  (rank correlation -0.05 to -0.21) and their trades lost money.
