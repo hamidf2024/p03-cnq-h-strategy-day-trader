@@ -1,0 +1,49 @@
+{
+ "frozen_on": "2026-12-03 03:21:36.800212+00:00",
+ "cutoff": "2023-12-29",
+ "gate_passed": false,
+ "setting": {
+  "W": 60,
+  "measure": "level",
+  "q": 0.7,
+  "safe": "AT"
+ },
+ "safe_engine": {
+  "B": 1.5,
+  "start": "any",
+  "T": 3.0,
+  "lock": true
+ },
+ "note": "run at the owner's request (2026-12-03: 'run AW's best setting once 2024-2026') without passing the gate",
+ "artefacts": {
+  "cnq_model_Z": {
+   "file": "stage20_frozen_Z20.pkl",
+   "sha256": "fed0ae5fd9768282ffb5a01896f57e505de98f44c27facbe8fcb8683cd262e0f"
+  },
+  "refiners_forecast": {
+   "file": "stage46_frozen_AQ45_added.pkl",
+   "sha256": "0e12e3a8e1bda38c0d1a42aca3cdc2de2607117c7db3b9f0690a8055b2f2c51c"
+  }
+ },
+ "code": {
+  "stage52_absorption_switch.py": "6679307805e8f01a5a3016c323e6c2a127d84694a9d43bdfd05238e4ea4d973d",
+  "stage49_two_slot.py": "2be2696b4d88000c7ba3af965294289eca01d29cd1b94c08c926a4cdb555d6c7",
+  "stage53_aw_blind.py": "8365f7d25e7c0155b7adc144f94f1dc2a258e00a2e76fd92bcf817717a035260"
+ },
+ "training": {
+  "n": 124,
+  "G": 2.309,
+  "WR": 93.5,
+  "GM5": [
+   7,
+   10,
+   9
+  ],
+  "worst_month": [
+   -10.0,
+   -10.0,
+   0.06
+  ],
+  "p_all_four": 0.8153
+ }
+}

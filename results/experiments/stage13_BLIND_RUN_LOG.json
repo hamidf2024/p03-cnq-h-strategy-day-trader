@@ -315,5 +315,20 @@
   "result_sha256": "e720499bc71933c97ff4be96a3bc0fba5d6622e3fa467120f6097e56d43b297f",
   "gate_passed": false,
   "note": "run at the owner's request (2026-12-03) without passing the gate"
+ },
+ "AW52_absorption_switch": {
+  "frozen_manifest": "stage53_frozen_manifest.json",
+  "frozen_sha256": "11dc0f1c97b31c561c7294d4d21630922655b9d5db09ea4a15b0db6dcbd41d92",
+  "added_sha256": "b0a209fe42b8294261857cfa01d93e36901b16c4f02938387fd66eed1df85122",
+  "ran_on": "2026-12-03 03:22:09.784423",
+  "blind_window": [
+   "2024-01-01",
+   "2026-11-18"
+  ],
+  "blind_look_number": 26,
+  "project_test_run_number": 36,
+  "result_sha256": "4c618090e3dde62a18aa37ac15377eaea9dedb0caaa989e692c66d2729c38e2c",
+  "gate_passed": false,
+  "note": "run at the owner's request (2026-12-03) without passing the gate"
  }
 }
