@@ -1213,3 +1213,21 @@ nothing was run on 2024-2026.*
   The jump model's "bear" days were the strategy's best entries (skipped buys
   +2.4% to +3.0% against +1.7% to +2.2% kept), and it did not flag the sudden
   July 2021 crash.
+
+## 43. Model AZ addition (2026-12-03, control / volatility-managed field)
+
+- **Volatility-managed exposure needs volatility clustering.** July 2021 came out
+  of a calm period (stress percentile about 0.2), so capping open trades by
+  recent volatility removed good trades in calm months but not the crash trades.
+- **Win rate and +5% months can move in opposite directions.** Fewer trades at a
+  93% win rate still gave fewer months reaching +5%.
+
+## 44. Model BA addition (2026-12-03, crash-risk econometrics field)
+
+- **Negative skew warns earlier than volatility.** Before July 2021 the skew
+  percentile was about 0.48 against volatility's 0.2; it was the first slot rule
+  whose skipped buys were not better than the kept ones.
+- **The floor can be held, but only by trading less.** Skew with two slots held
+  the -10% floor in all three years (worst -6.3%) with 54 trades and only one +5%
+  month in 2023. Next: change the exit, not the entry, when skew is high.
+

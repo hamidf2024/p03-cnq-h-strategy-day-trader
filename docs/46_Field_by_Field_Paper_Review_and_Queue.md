@@ -54,9 +54,9 @@ In order. Each model is fixed before any result, run on 2020–2023 only, gated,
 2. **AY — Jump-model regime gate** on the basket's downside statistics (paper 2402.05272), as a day-level entry
    filter for the AQ basket. *(Done: docs/48.)*
 3. **AZ — Uncertainty-scaled number of open trades** (CAST): allow two or three open trades when the forecasts agree
-   and their recent errors are small, one otherwise.
+   and their recent errors are small, one otherwise. *(Done: docs/49.)*
 4. **BA — Skew-and-downside-volatility exposure** (momentum-crash paper): the number of open stakes falls when the
-   basket's rolling negative skew and downside volatility rise.
+   basket's rolling negative skew and downside volatility rise. *(Done: docs/50.)*
 
 The project's limits still apply to every new model:
 
