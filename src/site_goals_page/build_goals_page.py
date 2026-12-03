@@ -606,7 +606,7 @@ html = f'''<!doctype html>
     <div class="eyebrow">Project 3 &middot; CNQ 5-Minute Zone Day Trading</div>
     <h1>{n_models} trading models, scored against four goals</h1>
     <p class="lede">Every model and method built in this project for trading Canadian Natural Resources (CNQ) is scored here on the same four goals. Scores use January 2024 to November 2026, years the models were not trained on. Dollar figures assume $1,000 invested in each trade.</p>
-    <p style="margin-top:14px">{HERO_TAG} <a class="tag" href="project-03-research-phase.html" style="text-decoration:none">Research phase summary &rarr;</a> <span class="tag muted">Research only, hypothetical backtests</span> <span class="tag muted">Updated Dec 2, 2026</span></p>
+    <p style="margin-top:14px">{HERO_TAG} <a class="tag" href="project-03-research-phase.html" style="text-decoration:none">Research phase summary &rarr;</a> <span class="tag muted">Research only, hypothetical backtests</span> <span class="tag muted">Updated Dec 3, 2026</span></p>
     <nav class="toc" aria-label="On this page"><a href="#goals">The goals</a><a href="#top10">Top 10</a>{'<a href="#validation">How sure</a>' if VALID_SECTION else ''}<a href="#all">All {n_models} models</a><a href="#months">Steady months</a><a href="#gm-months">Monthly profit</a>{'<a href="#stops">Stop size</a>' if STOP_SECTION else ''}{'<a href="#stage14">New data</a>' if S14_SECTION else ''}<a href="#money">$1,000 per trade</a><a href="#measure">How it is measured</a><a href="project-03-research-phase.html">Research phase</a><a href="project-03-research.html">Research record</a></nav>
   </section>
 
