@@ -1160,3 +1160,11 @@ nothing was run on 2024-2026.*
   months but broke the floor.
 - **Choosing the highest forecast across stocks loses CNQ's best day.** CNQ's
   trades fell to +0.4% when picked on rank instead of on its first strong day.
+
+## 36. Model AT addition (2026-12-03, owner's "middle design")
+
+- **A breakeven-gated second slot keeps the floor.** Allowing a second trade only
+  once the first is at breakeven held every month within -10% in 12 of 16
+  settings, the best floor result with several stocks.
+- **But floor-safe designs top out near two trades a month.** AS and AT both gave
+  about 1.7-1.9 trades a month and P(year passes) about 0.3 on CNQ + refiners.
