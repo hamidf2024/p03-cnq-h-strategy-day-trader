@@ -652,7 +652,8 @@ class M7:
             return self.ctx[k]
         W, D = self.W, self.W.D; pts = lambda e: e.checkpoints('c2c3')[0 if kind == 'c2' else 1]
         items = [(e, pts(e)) for e in W.ev['close+next1000'] if DL.resolved_before(D, e, r, 10)]
-        if cfg['context'] == 'plus_pseudo' or len(items) < 20:
+        items = items[-256:]                     # the PFN was trained on contexts of 40-256 items (only exceeded after 2023)
+        if (cfg['context'] == 'plus_pseudo' or len(items) < 20) and len(items) < 256:
             ps = [(e, pts(e)) for e in W.ps if DL.resolved_before(D, e, r, 10)]; rng = np.random.default_rng(r.year * 10 + r.month)
             ps = [ps[i] for i in rng.choice(len(ps), min(len(ps), 256 - len(items)), replace=False)]; items = items + ps
         X = np.stack([D.feats(e.s, t, e.t0, e.e1)[F7] for e, t in items]); Y = np.array([D.slide_label(e.s, t) for e, t in items]); ok = np.isfinite(Y)

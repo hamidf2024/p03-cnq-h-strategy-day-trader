@@ -124,7 +124,8 @@ STOP_AT_LIMIT = STOP_AT_STRICT | {'R9_one_a_month_stop15', 'R10_monthly_campaign
                                   'T15_wavelet_campaign', 'U15_meta_label_campaign', 'Y20_lstm_campaign', 'Z20_regime_age_campaign', 'AA21_guarded_pyramid',
                                   'AB25_vol_target_campaign', 'AE28_triple_barrier_campaign', 'AF30_oilvol_filter_campaign', 'AG32_semivar_filter_campaign',
                                   'AQ45_cnq_refiners_basket', 'AW52_absorption_switch',
-                                  'BM69_constrained_rl', 'BW73_esper_clone', 'BT73_scorecard_es'}   # AD25 sizes trades up to 2x: its stake-basis losses can pass 15%, so it is judged by its worst trade
+                                  'BM69_constrained_rl', 'BW73_esper_clone', 'BT73_scorecard_es',
+                                  'CG75_slide_prior_pfn', 'CB75_contagion_mae', 'CC75_soft_scorecard_real', 'CB75_contagion_mae_dsad'}   # AD25 sizes trades up to 2x: its stake-basis losses can pass 15%, so it is judged by its worst trade
 
 META = {   # id: (display name, family, holding, stage, how the settings were chosen)
     'V1': ('V1', 'Intraday zone rule', 'same day', 1, 'original hand-set rules'),
@@ -178,6 +179,11 @@ META = {   # id: (display name, family, holding, stage, how the settings were ch
     'BM69_constrained_rl': ('BM. Constrained RL stake choice', 'Swing ML model + reinforcement learning', 'up to 60 days', 69, 'walk-forward on 2020-2023; online learner keeps learning from finished trades; run without passing the training gate'),
     'BW73_esper_clone': ('BW. Outcome-conditioned RL (ESPER)', 'Swing ML model + reinforcement learning', 'up to 60 days', 73, 'walk-forward on 2020-2023; policy refitted monthly on past pooled signals; run without passing the training gate; stops 10%'),
     'BT73_scorecard_es': ('BT2. Scorecard evolution strategy', 'Swing ML model + evolution strategy', 'up to 60 days', 73, 'walk-forward on 2020-2023; rule refitted each January on earlier data; run without passing the training gate; stops 10% or less'),
+    # Stages 76-77 (owner, 2026-12-03: deep-learning designs on the unseen years). Trade lists: stage76/77_blind_trades_LOCAL_ONLY.csv (CNQ only). Runs without passing the gate.
+    'CG75_slide_prior_pfn': ('CG. Slide-prior PFN (deep learning)', 'Swing ML model + deep learning', 'up to 60 days', 75, 'walk-forward on 2020-2023; network meta-trained on simulated markets, refitted every half year; run without passing the training gate; stops 10%'),
+    'CB75_contagion_mae': ('CB. Contagion autoencoder (Mahalanobis)', 'Swing ML model + deep learning', 'up to 60 days', 75, 'walk-forward on 2020-2023; refitted every half year; run without passing the training gate; stops 10%'),
+    'CC75_soft_scorecard_real': ('CC. Soft-scorecard policy (deep learning)', 'Swing ML model + deep learning', 'up to 60 days', 75, 'walk-forward on 2020-2023; policy refitted each January; run without passing the training gate; stops 10%'),
+    'CB75_contagion_mae_dsad': ('CB. Contagion autoencoder (Deep SAD)', 'Swing ML model + deep learning', 'up to 60 days', 75, 'walk-forward on 2020-2023; refitted every half year; run without passing the training gate; stops 10%'),
 }
 
 
