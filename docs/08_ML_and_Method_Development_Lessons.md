@@ -1206,3 +1206,10 @@ nothing was run on 2024-2026.*
   buys.** Skipped buys made +2.10% a trade, kept buys +2.29%.
 - **One 15% stop alone breaks a -10% floor.** The floor can only hold if stops
   almost never happen in a month, or if a month's stops add up to at most 10%.
+
+## 42. Model AY addition (2026-12-03, regime field)
+
+- **A buy-and-hold drawdown regime is the wrong signal for a buy-the-dip strategy.**
+  The jump model's "bear" days were the strategy's best entries (skipped buys
+  +2.4% to +3.0% against +1.7% to +2.2% kept), and it did not flag the sudden
+  July 2021 crash.
