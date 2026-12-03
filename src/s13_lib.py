@@ -14,6 +14,8 @@ import pandas as pd
 
 DATA = os.environ.get('S13_DATA', 'data/raw/peers')
 STOCKS = ['CNQ', 'SU', 'CVE', 'IMO', 'XOM', 'CVX']
+if os.environ.get('S13_STOCKS'):                       # Stage 45: build the same panel for another group of symbols
+    STOCKS = os.environ['S13_STOCKS'].split(',')
 AUX = ['USO', 'XLE']
 TRAIN_END = '2023-12-31'
 BLIND_START, BLIND_END = '2024-01-01', '2026-11-18'     # last entry day; same window as the goal scorecard

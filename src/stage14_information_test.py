@@ -41,7 +41,7 @@ def main():
                     out.setdefault('importance_2023_fold', {})[H] = {k: round(float(v), 1) for k, v in imp.head(15).items()}
                     out.setdefault('share_of_importance_from_new', {})[H] = round(float(imp[new].sum() / imp.sum()), 3)
             preds[(H, name)] = pd.concat(parts)
-        for scope in ('CNQ', 'all six'):
+        for scope in [x for x in ('CNQ', 'all six') if x != 'CNQ' or 'CNQ' in L.STOCKS]:
             row = {}
             for name in ('OLD', 'NEW'):
                 q = preds[(H, name)]; q = q[q.stock == 'CNQ'] if scope == 'CNQ' else q
