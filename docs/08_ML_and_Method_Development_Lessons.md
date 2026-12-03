@@ -1353,3 +1353,14 @@ nothing was run on 2024-2026.*
   breach the floor in about 20% of simulated months, so the pooled evidence alone does
   not support goal 4.
 
+## 61. Runs 37-39: the top three RL models on 2024-2026 (2026-12-03)
+
+- **The best training RL model held up best, but short of training.** BM (constrained RL)
+  made +1.72% a trade with 91.7% winners and a chance of a passing test year of 0.40
+  (training +2.70%, 0.62); it ranks first of 45 on the scoreboard and its 2026 meets
+  goal 4. BW made +1.28% (2026 meets goal 4); BT2 +0.51%.
+- **An online learner cannot price a breach it has seen once.** All three lost more than
+  10% in May 2024; BM's breach price rose afterwards but the ladder still won on value.
+- **Tighter stops cost recoverable trades on the test years too.** BW's 10% stops were
+  hit in July 2024, where 15% stops recovered to +3%.
+

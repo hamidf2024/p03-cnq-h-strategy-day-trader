@@ -340,6 +340,16 @@ the gate (leak check clean, exact reproduction, verified). 118 trades, +0.85%, 8
 (October 2024: -10% instead of AQ's -39%), but four bad months were not flagged. Rank 8 of 42. No model reaches GM1.
 42 models; 36 runs. `docs/45`.
 
+**Runs 37-39 (2026-12-03).** At the owner's request, the three best RL models by training chance of a passing year
+were run once each on 2024-2026 without passing the gate (exact reproduction, every 2021-2023 signal and trade
+identical on the full data, verified; the online learners kept learning only from outcomes known before each
+decision). BM (constrained RL, run 37): 72 trades, +1.72%, 91.7% winners (best inside the 15% limit), S 7/8/9,
+months of +5% 7/8/9, losing months 1/2/0, worst -34.6% / -27.0% / +6.0%; its 2026 meets goal 4 (9 months of +5%, no
+losing month); chance of a passing test year 0.40, the highest yet. **Rank 1 of 45** by overall progress (0.634
+against M's 0.632). BW (ESPER-style cloning, run 38): 59 trades, +1.28%, 86.4%, months of +5% 6/7/8, worst -20% in
+2024 and 2025; its 2026 also meets goal 4; rank 6. BT2 (CMA-ES scorecard rule, run 39): +0.51%, 83.3%, months of +5%
+1/1/6; rank 17. No model reaches GM1. 45 models; 39 runs. `docs/69`.
+
 **Goal 4 eased to -10% (owner, 2026-12-02).** Re-scored from the saved trade
 lists, no model re-run: no model reaches GM1 and the ranking is unchanged (M, U,
 T, O, P). The closest year is T's 2025 (10 months of +5%, one losing month of
