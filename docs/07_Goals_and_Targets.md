@@ -333,6 +333,13 @@ winners, S 8/9/10 (S1), months of +5% 7/9/10, but losing months 4/3/1, worst -45
 own buys were stopped together in April and October 2024 (-15% each). Rank 6 of 41 (M, Z, AB, AE, U, AQ); level 1
 on G, WR and S. No model reaches GM1. 41 models; 35 runs. `docs/38`.
 
+**Run 36 (2026-12-03).** At the owner's request, model AW (Stage 52: a market-fragility switch, absorption ratio of
+26 symbols read before each month, running AQ when calm and AT when fragile) was run once on 2024-2026 without passing
+the gate (leak check clean, exact reproduction, verified). 118 trades, +0.85%, 85.6% winners, S 8/9/9, months of +5%
+6/9/8, losing months 4/3/2, worst -45% / -19% / -34%. Of the 12 months flagged fragile none lost more than 10%
+(October 2024: -10% instead of AQ's -39%), but four bad months were not flagged. Rank 8 of 42. No model reaches GM1.
+42 models; 36 runs. `docs/45`.
+
 **Goal 4 eased to -10% (owner, 2026-12-02).** Re-scored from the saved trade
 lists, no model re-run: no model reaches GM1 and the ranking is unchanged (M, U,
 T, O, P). The closest year is T's 2025 (10 months of +5%, one losing month of

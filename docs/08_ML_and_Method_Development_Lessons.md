@@ -1192,3 +1192,10 @@ nothing was run on 2024-2026.*
   P(year passes) 0.82 and deflated Sharpe 0.88 - the best of the project.
 - **But one event and PBO 0.70 make it fragile evidence.** Every setting that did
   not flag July 2021 kept the -57% month.
+
+## 40. Run 36 addition (model AW on 2024-2026, 2026-12-03)
+
+- **A switch built on one training event caught one of five test events.** The
+  market-wide fragility measure flagged October 2024 (AT -10% instead of AQ -39%)
+  but not the refiner-only crash of April 2024 or CNQ's own -30% months, and the
+  cautious months cost trades: +0.85% a trade against AQ's +1.17%.
