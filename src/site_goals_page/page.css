@@ -210,3 +210,28 @@ table.score{min-width:1276px}
 .top5 .goalhead{list-style:none;margin:10px 0 0;font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
 .toprow.goalrow .rank{color:var(--muted)}
 .toprow .besttag{font-size:11.5px;font-weight:700;color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent);border-radius:999px;padding:1px 8px}
+
+/* model tags and filters (2026-12-04) */
+.mtags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.mt{display:inline-block;font-size:11px;line-height:1.5;padding:0 7px;border-radius:999px;border:1px solid var(--line);color:var(--muted);white-space:nowrap;font-weight:500}
+.mt-f{color:var(--ink,inherit);background:var(--accent-soft);border-color:transparent}
+.mt-new{color:var(--accent);border-color:var(--accent)}
+.mt-known{color:var(--muted)}
+.mt-pass{color:var(--good);background:var(--good-soft);border-color:transparent}
+.mt-fail{color:var(--bad);background:var(--bad-soft);border-color:transparent}
+.mt-pre{color:var(--muted);background:var(--warn-soft);border-color:transparent}
+.score td.nm .mtags{margin-top:5px}
+.toprow .mtags{margin:6px 0 2px}
+.tagfilters{display:flex;flex-direction:column;gap:8px;margin:0 0 10px}
+.fgrp{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.fgrp .fk{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);min-width:104px}
+.fgrp button{font:inherit;font-size:13px;padding:4px 11px;border-radius:999px;border:1px solid var(--line);background:transparent;color:inherit;cursor:pointer}
+.fgrp button small{color:var(--muted);font-size:11px;margin-left:2px}
+.fgrp button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.fgrp button[aria-pressed=true] small{color:inherit;opacity:.8}
+.taglegend{margin:0 0 12px;font-size:14px}
+.taglegend summary{cursor:pointer;color:var(--accent)}
+.taglegend ul{margin:8px 0 0;padding-left:18px}
+.taglegend li{margin:5px 0}
+.fcount{font-size:13px;color:var(--muted);margin:0 0 10px}
+@media (max-width:640px){.fgrp .fk{min-width:100%}}

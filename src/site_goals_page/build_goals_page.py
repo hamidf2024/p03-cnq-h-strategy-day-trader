@@ -118,7 +118,46 @@ NEW_STAGES = {45, 52, 69, 73, 75, 78}
 
 
 def NEWTAG(c):
-    return ' <span class="tag newtag">New</span>' if c['stage'] in NEW_STAGES else ''
+    return ' <span class="tag newtag">Recent</span>' if c['stage'] in NEW_STAGES else ''
+
+
+# Model tags (owner, 2026-12-04): field, known method or new design, and whether the model passed its training gate.
+# Field and origin follow the "Methods tested, by field" table of the research-phase page; gate status follows the
+# run log (stage13_BLIND_RUN_LOG.json) and the stage write-ups. Every scored model must be listed here.
+FIELDS = {'rules': 'Rules', 'ml': 'Machine learning', 'dl': 'Deep learning', 'rl': 'Reinforcement learning',
+          'math': 'Mathematics &amp; physics', 'camp': 'Campaign &amp; exit design', 'risk': 'Risk management', 'breadth': 'Basket'}
+GATES = {'pass': ('Passed gate', 'passed its pre-set checks on 2020\u20132023 before its one run on 2024\u20132026'),
+         'fail': ('Gate not passed', 'did not pass its checks; run once at the owner\u2019s request and logged as such'),
+         'pre': ('Before gates', 'run before the training gate existed (Stages 1\u201313): frozen first, but no pass/fail check')}
+TAGS = {   # id: (field, origin k = known method / n = new design, gate)
+    'V1': ('rules', 'n', 'pre'), 'V2': ('rules', 'n', 'pre'), 'V3': ('rules', 'n', 'pre'), 'V4': ('rules', 'n', 'pre'), 'V5': ('rules', 'n', 'pre'),
+    'V6': ('rules', 'n', 'pre'), 'V7_wf': ('rules', 'n', 'pre'), 'V7.1_wf': ('rules', 'n', 'pre'), 'V7.1_pct': ('rules', 'n', 'pre'),
+    'RuleOrModel': ('ml', 'k', 'pre'), 'Donchian_long': ('rules', 'k', 'pre'), 'Donchian_ls': ('rules', 'k', 'pre'),
+    'A_spring_release': ('math', 'k', 'pre'), 'B_field_fusion_gbm': ('ml', 'n', 'pre'), 'C_transformer_probe': ('dl', 'k', 'pre'), 'D_fusion_gate': ('ml', 'n', 'pre'),
+    'R1_peer_fusion_gbm': ('ml', 'k', 'pre'), 'R2_peer_oil_spring': ('math', 'k', 'pre'), 'R3_fusion_ensemble': ('ml', 'k', 'pre'), 'R4_goal_shaped_exits': ('ml', 'k', 'pre'),
+    'R5_first_passage': ('camp', 'n', 'pre'), 'R6_one_a_month': ('camp', 'n', 'pre'), 'R7_one_a_month_stop5': ('camp', 'n', 'fail'), 'R8_peer_fusion_stop5': ('ml', 'k', 'pre'),
+    'R9_one_a_month_stop15': ('camp', 'n', 'pre'), 'R10_monthly_campaign_four_goals': ('camp', 'n', 'pass'), 'R13_two_buys_stop15': ('camp', 'n', 'fail'),
+    'R14_dip_campaign': ('rules', 'k', 'pass'), 'T15_wavelet_campaign': ('ml', 'k', 'fail'), 'U15_meta_label_campaign': ('ml', 'k', 'fail'),
+    'V16_sector_anchor': ('risk', 'k', 'fail'), 'Y20_lstm_campaign': ('dl', 'k', 'fail'), 'Z20_regime_age_campaign': ('math', 'n', 'fail'),
+    'AA21_guarded_pyramid': ('camp', 'n', 'fail'), 'AB25_vol_target_campaign': ('camp', 'k', 'fail'), 'AC25_capped_daily': ('risk', 'n', 'fail'),
+    'AD25_vol_sized': ('camp', 'k', 'fail'), 'AE28_triple_barrier_campaign': ('ml', 'k', 'fail'), 'AF30_oilvol_filter_campaign': ('risk', 'k', 'fail'),
+    'AG32_semivar_filter_campaign': ('math', 'k', 'fail'), 'AQ45_cnq_refiners_basket': ('breadth', 'n', 'fail'), 'AW52_absorption_switch': ('math', 'n', 'fail'),
+    'BM69_constrained_rl': ('rl', 'k', 'fail'), 'BW73_esper_clone': ('rl', 'k', 'fail'), 'BT73_scorecard_es': ('rl', 'k', 'fail'),
+    'CG75_slide_prior_pfn': ('dl', 'n', 'fail'), 'CB75_contagion_mae': ('dl', 'n', 'fail'), 'CC75_soft_scorecard_real': ('dl', 'n', 'fail'),
+    'CB75_contagion_mae_dsad': ('dl', 'n', 'fail'), 'DC78_signature_typicality': ('math', 'n', 'fail'), 'DF78_coexceedance_hawkes': ('math', 'n', 'fail'),
+}
+
+
+def MTAGS(c):
+    f, o, g = TAGS[c['id']]
+    return (f'<span class="mtags"><span class="mt mt-f">{FIELDS[f]}</span>'
+            f'<span class="mt {"mt-new" if o == "n" else "mt-known"}">{"New design" if o == "n" else "Known method"}</span>'
+            f'<span class="mt mt-{g}" title="{E(GATES[g][1])}">{GATES[g][0]}</span></span>')
+
+
+def MDATA(c):
+    f, o, g = TAGS[c['id']]
+    return f'data-field="{f}" data-origin="{o}" data-gate="{g}"'
 
 
 def meter(kind, value, lv, compact=False):
@@ -219,7 +258,7 @@ def top_row(c, t):
            else f'<span class="why">Overall rank {c["rank"]}</span>' + ''.join(f'<span class="besttag">{lbl}</span>' for _, lbl in BEST_ON.get(c['id'], [])))
     return f'''<li class="card toprow{' goalrow' if t.get('goal') else ''}">
       <div class="rank" aria-label="Place {t['place']}">{t['place']}</div>
-      <div class="tw"><h3>{E(c['name'])}{NEWTAG(c)}</h3><div class="meta"><span class="kind">{KIND[c['id']]}</span><span>{c['trades']:,} trades</span>{why}</div><p>{E(DESC[c['id']])}</p></div>
+      <div class="tw"><h3>{E(c['name'])}{NEWTAG(c)}</h3><div class="meta"><span class="kind">{KIND[c['id']]}</span><span>{c['trades']:,} trades</span>{why}</div>{MTAGS(c)}<p>{E(DESC[c['id']])}</p></div>
       <div class="meters">
         <div class="m"><div class="m-top"><span class="m-name">Profit per trade</span><span class="m-val">{pct(g)}</span>{chip('G', c['G_level'])}</div>{meter('G', g, c['G_level'])}</div>
         <div class="m"><div class="m-top"><span class="m-name">Win rate</span><span class="m-val">{wr:.1f}%</span>{chip('WR', c['WR_level'])}</div>{meter('WR', wr, c['WR_level'])}</div>
@@ -266,9 +305,9 @@ def table_row(c):
     rk = c.get('rank', '–')
     lv = ''.join(f'<span class="lv {"on" if l else ""}">{k}{l}</span>' for k, l in (('G', c['G_level']), ('WR', c['WR_level']), ('S', c['S_level']), ('GM', c['GM_level'])))
     net = c['dollars_per_trade_after_1c']
-    return f'''<tr data-kind="{KIND[c['id']]}">
+    return f'''<tr data-kind="{KIND[c['id']]}" {MDATA(c)}>
       <td class="num rk">{rk}</td>
-      <td class="nm"><strong>{E(c['name'])}{NEWTAG(c)}</strong><span>{KIND[c['id']]} · {c['trades']:,} trades</span></td>
+      <td class="nm"><strong>{E(c['name'])}{NEWTAG(c)}</strong><span>{KIND[c['id']]} · {c['trades']:,} trades</span>{MTAGS(c)}</td>
       <td class="mc"><div class="mv">{pct(g)}</div>{meter('G', g, c['G_level'], True)}{by_year_list(c)}</td>
       <td class="mc"><div class="mv">{wr:.1f}%<small>{c['wins_share_of_all_trades']:.0f}% of all trades</small></div>{meter('WR', wr, c['WR_level'], True)}{by_year_simple(c, 'WR')}</td>
       <td class="mc"><div class="mv">{sfmt(s_worst(c))} of 12</div>{meter('S', s_worst(c), c['S_level'], True)}{by_year_simple(c, 'S')}</td>
@@ -277,6 +316,29 @@ def table_row(c):
       <td class="risk"><div class="rl"><span>Worst trade</span><b>{pct(c['worst_trade_pct'], 1)}</b></div><div class="rl"><span></span><span class="lv {'on' if c['keeps_strict_loss_limit'] else ('mid' if c['keeps_loss_limit'] else 'over')}">{'within 5%' if c['keeps_strict_loss_limit'] else ('within 15%' if c['keeps_loss_limit'] else 'over 15%')}</span></div><div class="rl sep"><span>After costs, per $1,000 trade</span><b class="{"pos" if net > 0 else "neg"}">{usd(net, 2)}</b></div></td>
     </tr>'''
 
+
+_missing = [c['id'] for c in d['methods'] if c['id'] not in TAGS]
+assert not _missing, f'models without tags: {_missing}'
+
+
+def _grp(label, key, opts):
+    btn = lambda v, t, on: f'<button type="button" data-g="{key}" data-v="{v}" aria-pressed="{"true" if on else "false"}">{t}</button>'
+    return f'<div class="fgrp" role="group" aria-label="{label}"><span class="fk">{label}</span>' + btn('', 'All', True) + ''.join(btn(v, t, False) for v, t in opts) + '</div>'
+
+
+_cnt = lambda pos, val: sum(TAGS[c['id']][pos] == val for c in d['methods'])
+TAG_FILTERS = ('<div class="tagfilters">'
+               + _grp('Holding', 'kind', [('Same-day', 'Same-day'), ('Multi-day', 'Multi-day')])
+               + _grp('Field', 'field', [(f, f'{t} <small>{_cnt(0, f)}</small>') for f, t in FIELDS.items() if _cnt(0, f)])
+               + _grp('Origin', 'origin', [('k', f'Known method <small>{_cnt(1, "k")}</small>'), ('n', f'New design <small>{_cnt(1, "n")}</small>')])
+               + _grp('Training gate', 'gate', [(g, f'{GATES[g][0]} <small>{_cnt(2, g)}</small>') for g in ('pass', 'fail', 'pre')])
+               + '</div><details class="taglegend"><summary>What the tags mean</summary><ul>'
+               + '<li><b>Field</b>: the kind of idea behind the model, as in the <a href="project-03-research-phase.html#methods">methods table</a>.</li>'
+               + '<li><span class="mt mt-known">Known method</span> a published method or common practice, used largely as published; <span class="mt mt-new">New design</span> designed in this project, usually by combining or changing known parts (no published version found in the project&rsquo;s literature reviews).</li>'
+               + ''.join(f'<li><span class="mt mt-{g}">{GATES[g][0]}</span> {GATES[g][1]}.</li>' for g in ('pass', 'fail', 'pre'))
+               + '<li><span class="tag newtag">Recent</span> added in the latest stages.</li></ul></details>')
+_matched = '<p class="fcount" id="fcount" aria-live="polite"></p>'
+TAG_FILTERS += _matched
 
 table_html = ''.join(table_row(c) for c in ORDER)
 
@@ -653,7 +715,7 @@ html = f'''<!doctype html>
   <section id="all">
     <h2>All {n_models} models against the goals</h2>
     <p class="sub">One row per model. Each bar runs toward the top level; the three marks are levels 1, 2 and 3.</p>
-    <div class="tabs" role="group" aria-label="Filter models"><button type="button" id="f-all" aria-pressed="true" data-f="">All</button><button type="button" id="f-same" aria-pressed="false" data-f="Same-day">Same-day</button><button type="button" id="f-multi" aria-pressed="false" data-f="Multi-day">Multi-day</button></div>
+    {TAG_FILTERS}
     <div class="card" style="padding:6px 0 0">
       <p class="swipe" style="padding:10px 16px 0">Swipe sideways to see every column.</p><div class="table-scroll"><table class="score" id="score">
         <thead><tr><th class="num">Rank</th><th>Model</th><th>G &middot; profit per trade; then each year: average, and $1,000 at year end</th><th>WR &middot; win rate; then each year</th><th>S &middot; steady months; then each year</th><th>GM &middot; months of 5% or more; then each year: months, losing months, and the year&rsquo;s total gross %</th><th>Levels</th><th>Worst trade, and profit after costs</th></tr></thead>
