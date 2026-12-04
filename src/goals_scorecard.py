@@ -125,7 +125,8 @@ STOP_AT_LIMIT = STOP_AT_STRICT | {'R9_one_a_month_stop15', 'R10_monthly_campaign
                                   'AB25_vol_target_campaign', 'AE28_triple_barrier_campaign', 'AF30_oilvol_filter_campaign', 'AG32_semivar_filter_campaign',
                                   'AQ45_cnq_refiners_basket', 'AW52_absorption_switch',
                                   'BM69_constrained_rl', 'BW73_esper_clone', 'BT73_scorecard_es',
-                                  'CG75_slide_prior_pfn', 'CB75_contagion_mae', 'CC75_soft_scorecard_real', 'CB75_contagion_mae_dsad'}   # AD25 sizes trades up to 2x: its stake-basis losses can pass 15%, so it is judged by its worst trade
+                                  'CG75_slide_prior_pfn', 'CB75_contagion_mae', 'CC75_soft_scorecard_real', 'CB75_contagion_mae_dsad',
+                                  'DC78_signature_typicality', 'DF78_coexceedance_hawkes'}   # AD25 sizes trades up to 2x: its stake-basis losses can pass 15%, so it is judged by its worst trade
 
 META = {   # id: (display name, family, holding, stage, how the settings were chosen)
     'V1': ('V1', 'Intraday zone rule', 'same day', 1, 'original hand-set rules'),
@@ -184,6 +185,9 @@ META = {   # id: (display name, family, holding, stage, how the settings were ch
     'CB75_contagion_mae': ('CB. Contagion autoencoder (Mahalanobis)', 'Swing ML model + deep learning', 'up to 60 days', 75, 'walk-forward on 2020-2023; refitted every half year; run without passing the training gate; stops 10%'),
     'CC75_soft_scorecard_real': ('CC. Soft-scorecard policy (deep learning)', 'Swing ML model + deep learning', 'up to 60 days', 75, 'walk-forward on 2020-2023; policy refitted each January; run without passing the training gate; stops 10%'),
     'CB75_contagion_mae_dsad': ('CB. Contagion autoencoder (Deep SAD)', 'Swing ML model + deep learning', 'up to 60 days', 75, 'walk-forward on 2020-2023; refitted every half year; run without passing the training gate; stops 10%'),
+    # Stage 79 (owner, 2026-12-04: M3 and M6 of the Stage 78 mathematical designs on the unseen years). Trade list: stage79_blind_trades_LOCAL_ONLY.csv (CNQ only). Runs without passing the gate.
+    'DC78_signature_typicality': ('DC. Signature typicality (mathematics)', 'Swing ML model + path signatures', 'up to 60 days', 78, 'walk-forward on 2020-2023; library and threshold refitted every half year; run without passing the training gate; stops 10%'),
+    'DF78_coexceedance_hawkes': ('DF. Co-exceedance Hawkes (mathematics)', 'Swing ML model + Hawkes process', 'up to 60 days', 78, 'walk-forward on 2020-2023; Hawkes process and threshold refitted every half year; run without passing the training gate; stops 10%'),
 }
 
 
