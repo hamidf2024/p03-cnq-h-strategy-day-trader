@@ -1421,3 +1421,15 @@ nothing was run on 2024-2026.*
 - **Smoke runs are trials too.** Three design details changed after the smoke run (DA's
   beta, the DA/DG scenario pool, DG's utility); the 20 smoke settings are in the ledger.
 
+## 65. Runs 44-45: mathematical designs on 2024-2026 (2026-12-04)
+
+- **One training event is not a detector.** The path-signature exit (DC) that caught July 2021
+  did not flag May 2024, July 2024 or January 2025, and fired once on the August 5, 2024
+  market-wide sell-off, which recovered within days: 2024 lost 1.21% a trade.
+- **A sector-clustering hazard (DF) never reached its threshold on the test years**, so its
+  trades equal model Z with 10% stops: the fourth detector family with no effect out of sample.
+- **Never key a cache by Python object id across rebuilt objects.** Freed objects' ids are
+  reused; the run script's outcome cache silently attached labels to the wrong signals. The
+  training-trade fingerprint check caught it before anything was scored; keep such checks
+  in every blind script.
+

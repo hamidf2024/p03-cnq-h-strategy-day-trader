@@ -108,10 +108,10 @@ RL research review (docs/64, 2026-12-03) and the next designs, in order:
 39. **DE — FAIR-WIN-RATE CERTIFICATE** (first-passage theory, regime-switching jump diffusion, isotonic calibration): stake count from P_ML minus a no-skill P_fair.
 40. **DF — CO-EXCEEDANCE HAWKES** (multivariate/marked Hawkes, ETAS, co-exceedance contagion): slide-hazard veto or hazard-decay delay of stake 2.
 41. **DG — ROBUST SATISFICING** (Long-Sim-Zhou satisficing, contextual scenarios, Clopper-Pearson + Holm certificates): least fragile certified action.
-    *(35-41 done as DA-DG: docs/73 review (216 verified papers), docs/74 results. None passed; DC held the floor in every year with P4 0.680 above Z10's 0.645 but failed gate A in 2022 and gates C, D, F.)*
+    *(35-41 done as DA-DG: docs/73 review (216 verified papers), docs/74 results. None passed; DC held the floor in every year with P4 0.680 above Z10's 0.645 but failed gate A in 2022 and gates C, D, F. Runs 44-45 (docs/75): DC +1.09%, a false exit in August 2024; DF = Z10.)*
 
 The project's limits still apply to every new model:
 
-- The test years have been used 43 times and cannot confirm anything new.
+- The test years have been used 45 times and cannot confirm anything new.
 - Every family counts toward the deflated Sharpe ratio.
 - The pre-registered forward test (Stage 35) is the only clean evidence left.

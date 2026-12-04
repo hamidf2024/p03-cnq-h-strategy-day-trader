@@ -350,6 +350,15 @@ against M's 0.632). BW (ESPER-style cloning, run 38): 59 trades, +1.28%, 86.4%, 
 2024 and 2025; its 2026 also meets goal 4; rank 6. BT2 (CMA-ES scorecard rule, run 39): +0.51%, 83.3%, months of +5%
 1/1/6; rank 17. No model reaches GM1. 45 models; 39 runs. `docs/69`.
 
+**Runs 44-45 (2026-12-04).** At the owner's request, the two best Stage 78 mathematical designs were run once each on
+2024-2026 without passing the gate (same frozen signals; every training trade closed before the cut identical on the
+full data; refits every half year). DC (path-signature typicality, run 44) did not flag May 2024, July 2024 or
+January 2025 and sold out of the August 2024 signal on the 2024-08-05 sell-off, which recovered: 54 trades, +1.09%,
+83.3% winners, months of +5% 5/8/9, worst -21% / -20% / +6%; 2026 meets goal 4; rank 13 of 51. DF (co-exceedance
+Hawkes, run 45) never delayed stake 2, so it equals model Z with 10% stops (+1.37%, 87.0%, 6/8/9); rank 8. The first
+blind attempt stopped at the fingerprint check before scoring (an object-id cache bug in the run script, fixed with the
+owner's approval and re-frozen). BM stays rank 1. No model reaches GM1. 51 models; 45 runs. `docs/75`.
+
 **Runs 40-43 (2026-12-03).** At the owner's request, four Stage 75 deep-learning settings were run once each on
 2024-2026 without passing the gate (signals from the frozen Stage 74 artefacts, every 2021-2023 signal and training
 trade identical on the full data; refits on schedule). CG (simulation-trained PFN, run 40), CB with the Mahalanobis
