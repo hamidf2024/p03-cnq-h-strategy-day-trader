@@ -1,0 +1,90 @@
+{
+ "frozen_on": "2026-12-04 00:29:31.740413+00:00",
+ "cutoff": "2023-12-29",
+ "gate_passed": false,
+ "models": {
+  "DC78_signature_typicality": {
+   "family": "DC",
+   "setting": {
+    "b": 0.04,
+    "depth": 2,
+    "points": "c2c3"
+   }
+  },
+  "DF78_coexceedance_hawkes": {
+   "family": "DF",
+   "setting": {
+    "k": 3,
+    "q": 1.5,
+    "rule": "delay"
+   }
+  }
+ },
+ "training": {
+  "DC78_signature_typicality": {
+   "n": 56,
+   "G": 2.33,
+   "p_all_four": 0.6597,
+   "worst_month": [
+    -4.41,
+    -3.28,
+    -8.92
+   ],
+   "stage78": {
+    "n": 54,
+    "G": 2.582,
+    "p_all_four": 0.68,
+    "worst_month": [
+     -4.41,
+     -3.28,
+     6.0
+    ]
+   }
+  },
+  "DF78_coexceedance_hawkes": {
+   "n": 55,
+   "G": 2.391,
+   "p_all_four": 0.6432,
+   "worst_month": [
+    -20.0,
+    0.0,
+    6.0
+   ],
+   "stage78": {
+    "n": 53,
+    "G": 2.368,
+    "p_all_four": 0.6298,
+    "worst_month": [
+     -20.0,
+     3.0,
+     6.0
+    ]
+   }
+  }
+ },
+ "note": "runs at the owner's request (2026-12-04: M3 and M6 of Stage 78 on the unseen years) without passing the gate",
+ "artefacts": {
+  "z20": {
+   "file": "stage20_frozen_Z20.pkl",
+   "sha256": "fed0ae5fd9768282ffb5a01896f57e505de98f44c27facbe8fcb8683cd262e0f"
+  },
+  "signals_stage74": {
+   "file": "stage74_frozen_RL.pkl",
+   "sha256": "b5825798bcab099cf7d7e497b71b467e330f4a7a04ac3d6ddf7d62669d901d14"
+  },
+  "frozen_math": {
+   "file": "stage79_frozen_MATH.pkl",
+   "sha256": "1f4c230e0f83f8f532fa891ca6b3dcb4d1109e6a86249390c85db532dc6b50a0"
+  }
+ },
+ "code": {
+  "stage79_math_blind.py": "43874b77176c10b1d41c648a0729e7c76bb9cb134f63eca6a183094d44f7b382",
+  "stage78_math_lib.py": "76cc00df856ddf177572bd20ce3f1a47c08a5c46c78d161ae0879f43310c574f",
+  "stage78_math_designs.py": "f7572956c7826e74ff7e2034154b50a5c72a67d244a863600b7fe213493c7300",
+  "stage75_dl_lib.py": "d304d68ab8e7f75b77807319f896ac29e317328106f0ca040ee8a523766f6c41",
+  "stage75_deep_designs.py": "c835f5f46e05392f988f411b4b20cbc7c5aa7ac00ffa28a87003ac3a19d113e5",
+  "stage74_rl_blind.py": "9df4e10e9dbeac8ab7f5c8f6b036a11d1ec9b606b4aa80652abd8a669d335969",
+  "stage76_dl_blind.py": "daccb249ed1c780b9f854fd15d33c13edff9d0afd40670218c6e1ff64f01654d",
+  "stage72_report_designs.py": "bfbc489830e79e24573166be5c2ce57f14485379ff3d2ce26680ec6a94b44562"
+ }
+}

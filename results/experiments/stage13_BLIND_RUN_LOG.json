@@ -428,5 +428,33 @@
   "result_sha256": "2497d5dcecd2504692e1c759dc559230431783d96fb360c64c52d4656ad07424",
   "gate_passed": false,
   "note": "run at the owner's request (2026-12-03: owner-chosen floor-holding settings) without passing the gate"
+ },
+ "DC78_signature_typicality": {
+  "frozen_manifest": "stage79_frozen_manifest.json",
+  "frozen_sha256": "5331b4812351aeb4bbc9cb266feb1c5fb924b2a9b6ead279596f341fc2b4147e",
+  "ran_on": "2026-12-03 16:33:03.909499",
+  "blind_window": [
+   "2024-01-01",
+   "2026-11-18"
+  ],
+  "blind_look_number": 34,
+  "project_test_run_number": 44,
+  "result_sha256": "f863cdc48fd1665744d2d157766a40bf886fa7b89fb99739da70ce48568b63ca",
+  "gate_passed": false,
+  "note": "run at the owner's request (2026-12-04: M3 and M6 of Stage 78) without passing the gate"
+ },
+ "DF78_coexceedance_hawkes": {
+  "frozen_manifest": "stage79_frozen_manifest.json",
+  "frozen_sha256": "5331b4812351aeb4bbc9cb266feb1c5fb924b2a9b6ead279596f341fc2b4147e",
+  "ran_on": "2026-12-03 16:33:03.910436",
+  "blind_window": [
+   "2024-01-01",
+   "2026-11-18"
+  ],
+  "blind_look_number": 35,
+  "project_test_run_number": 45,
+  "result_sha256": "fa85f92f05e83bce1cf59cebca782ec6fc218616ecfe56dd6deea3996e8db5c7",
+  "gate_passed": false,
+  "note": "run at the owner's request (2026-12-04: M3 and M6 of Stage 78) without passing the gate"
  }
 }
