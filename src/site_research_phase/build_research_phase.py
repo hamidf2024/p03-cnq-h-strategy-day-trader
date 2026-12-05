@@ -120,39 +120,62 @@ def chip(cls, text, title=''):
     return f'<span class="ct {cls}"{t}>{text}</span>'
 
 
-def card(r, n_ranked):
+def row(r, n_ranked):
+    """One model as a table row plus a hidden detail row."""
     code = E(r['code']) if r['code'] else '&middot;'
     o_lab, o_t = ORIGINS[r['origin']]
     s_lab, s_t = STATUS[r['status']]
     ph = r['phase']
-    chips = [chip(f'c-{r["cat"]}', SHORT[r['cat']]),
-             chip(f'o-{r["origin"]}', o_lab, o_t), chip(f's-{r["status"]}', s_lab, s_t),
-             chip('st', E(r['stage']) + (f' &middot; Phase {ph}' if ph else ''))]
+    ms = sorted(r['scores'], key=lambda m: m.get('rank') or 999)
+    m = ms[0] if ms else None
+    dash = '<span class="na">&ndash;</span>'
+    if m:
+        g, wr, n = m['gross_pct_per_trade'], m['win_rate'], m['trades']
+        gcell = f'<td class="num {"pos" if g >= 1 else ("neg" if g < 0 else "")}" data-s="{g:.4f}">{g:+.2f}%</td>'
+        wcell = f'<td class="num" data-s="{wr:.2f}">{wr:.1f}%</td>'
+        ncell = f'<td class="num" data-s="{n}">{n:,}</td>'
+        rk = m.get('rank')
+        rcell = (f'<td class="num" data-s="{rk}"><span class="rk{" top" if rk <= 12 else ""}">{rk}</span></td>' if rk
+                 else '<td class="num" data-s="900" title="not ranked: broke the 15% loss limit or too few trades"><span class="na">n.r.</span></td>')
+    else:
+        gcell = wcell = ncell = f'<td class="num" data-s="-999">{dash}</td>'
+        rcell = f'<td class="num" data-s="999">{dash}</td>'
+    stat = chip(f's-{r["status"]}', s_lab, s_t)
     if r['gate'] == 'pass':
-        chips.append(chip('g-pass', 'Passed gate', 'passed its pre-set checks on 2020&ndash;2023 before its run'))
+        stat += chip('g-pass', 'Passed gate', 'passed its pre-set checks on 2020&ndash;2023 before its run')
     if r['goals'] is not None:
         names = ['G', 'WR', 'S', 'GM']
-        hit = [f'{names[i]}{v}' for i, v in enumerate(r['levels']) if v]
-        chips.append(chip('gl' + (' on' if hit else ''), ('Goals ' + ' '.join(hit)) if hit else 'No goal level',
-                          'goal levels reached on 2024&ndash;2026: G profit a trade, WR win rate, S steady months, GM monthly profit'))
-    test = ''
-    if r['scores']:
-        parts = []
-        for m in r['scores']:
-            lab = ''
-            if len(r['scores']) > 1:
-                lab = E(m['name'].split('(')[-1].rstrip(')') if '(' in m['name'] else m['name'].split(', ')[-1]) + ': '
-            rk = f'rank {m["rank"]} of {n_ranked}' if m.get('rank') else 'not ranked (broke the loss limit or too few trades)'
-            parts.append(f'{lab}{m["gross_pct_per_trade"]:+.2f}% a trade, {m["win_rate"]:.1f}% winners, {m["trades"]} trades, {rk}')
-        test = f'<p class="cr"><b>2024&ndash;2026:</b> {"; ".join(parts)}.</p>'
-    txt = re.sub(r'^Training years only(, hypothetical prices)?: ', lambda m: 'Hypothetical prices: ' if m.group(1) else '', r.get('result') or '')
+        hit = [f'<span class="lvl">{names[i]}{v}</span>' for i, v in enumerate(r['levels']) if v]
+        goals = ''.join(hit) if hit else '<span class="na">none</span>'
+    else:
+        goals = dash
+    # detail row
+    tests = []
+    for x in ms:
+        lab = ''
+        if len(ms) > 1:
+            lab = E(x['name'].split('(')[-1].rstrip(')') if '(' in x['name'] else x['name'].split(', ')[-1]) + ': '
+        rk = f'rank {x["rank"]} of {n_ranked}' if x.get('rank') else 'not ranked (broke the loss limit or too few trades)'
+        tests.append(f'{lab}{x["gross_pct_per_trade"]:+.2f}% a trade, {x["win_rate"]:.1f}% winners, {x["trades"]:,} trades, {rk}')
+    txt = re.sub(r'^Training years only(, hypothetical prices)?: ', lambda mm: 'Hypothetical prices: ' if mm.group(1) else '', r.get('result') or '')
     txt = txt[:1].upper() + txt[1:]
-    res = f'<p class="cr"><b>{"Finding" if r["status"] != "check" else "Use"}:</b> {E(txt)}</p>' if txt else ''
-    built = f'<p class="cb">Built on: {E(r["built"])}</p>' if r.get('built') else ''
-    return (f'<article class="mc" data-cat="{r["cat"]}" data-origin="{r["origin"]}" data-status="{r["status"]}" '
-            f'data-phase="{ph}" data-goals="{"" if r["goals"] is None else r["goals"]}">'
-            f'<div class="mh"><span class="code c-{r["cat"]}">{code}</span><h4>{E(r["name"])}</h4></div>'
-            f'<div class="chips">{"".join(chips)}</div><p class="ci">{E(r.get("idea", ""))}</p>{res}{test}{built}</article>')
+    det = [f'<div><dt>What it is</dt><dd>{E(r.get("idea", ""))}</dd></div>']
+    if txt:
+        det.append(f'<div><dt>{"Finding" if r["status"] != "check" else "How it is used"}</dt><dd>{E(txt)}</dd></div>')
+    if tests:
+        det.append(f'<div><dt>2024&ndash;2026, one frozen run</dt><dd>{"; ".join(tests)}.</dd></div>')
+    if r.get('built'):
+        det.append(f'<div><dt>Built on</dt><dd>{E(r["built"])}</dd></div>')
+    ochip = chip('o-' + r['origin'], o_lab, o_t)
+    rid = 'm-' + re.sub(r'[^a-z0-9]+', '-', (r['code'] or r['name']).lower()).strip('-')
+    attrs = (f'data-cat="{r["cat"]}" data-origin="{r["origin"]}" data-status="{r["status"]}" data-phase="{ph}" '
+             f'data-goals="{"" if r["goals"] is None else r["goals"]}"')
+    return (f'<tr class="mr" {attrs}><td class="mm" data-s="{E(r["code"] or "~" + r["name"])}">'
+            f'<button type="button" class="xp" aria-expanded="false" aria-controls="{rid}" title="Show details"><span class="code c-{r["cat"]}">{code}</span>'
+            f'<span class="nm"><b>{E(r["name"])}</b><small>{E(r["stage"])}{f" &middot; Phase {ph}" if ph else ""}</small></span></button></td>'
+            f'<td>{ochip}</td><td class="stc">{stat}</td>'
+            f'{gcell}{wcell}{ncell}{rcell}<td class="gls">{goals}</td></tr>'
+            f'<tr class="md" id="{rid}" hidden><td colspan="8"><dl class="dg">{"".join(det)}</dl></td></tr>')
 
 
 def summary(rows):
@@ -186,8 +209,8 @@ def html(rows, n_ranked):
   </section>
 
   <section id="catalogue">
-    <h2>The model catalogue</h2>
-    <p class="sub">{len(rows)} entries in {len(CATS)} categories. Filter by category, origin, result, phase or goals reached, or search by name or idea. Scored models show their one run on 2024&ndash;2026; G, WR, S and GM are the levels reached on the four goals (profit a trade, win rate, steady months, monthly profit).</p>
+    <h2>Progress of every model</h2>
+    <p class="sub">All {len(rows)} models, methods and checks in {len(CATS)} categories. Figures are from each model&rsquo;s one frozen run on 2024&ndash;2026 (models never run there show a dash). Click a model for what it is, what it found and what it was built on; click a column heading to sort. Goals reached: G profit a trade, WR win rate, S steady months, GM monthly profit (level 1&ndash;3). Rank is the scoreboard rank among the {n_ranked} ranked models.</p>
     <div class="cfilters" role="group" aria-label="Filter the catalogue">
       <div class="catbtns"><button type="button" data-f="cat" data-v="" aria-pressed="true">All <b>{len(rows)}</b></button>''']
     for k, lab, _ in CATS:
@@ -200,12 +223,18 @@ def html(rows, n_ranked):
     out.append('<label>Goals reached<select data-f="goals"><option value="">All</option><option value="3">Three goals</option><option value="2">Two goals</option><option value="1">One goal</option><option value="0">None</option></select></label>')
     out.append('<label class="q">Search<input type="search" data-f="q" placeholder="name, idea or method"></label></div>')
     out.append(f'<p class="ccount" aria-live="polite">Showing <b>{len(rows)}</b> of {len(rows)}</p></div>')
+    th = lambda t, cls='', key='': (f'<th class="{cls}"' + (f' aria-sort="none"><button type="button" class="sb" data-k="{key}">{t}</button></th>' if key else f'>{t}</th>'))
+    out.append('<div class="table-scroll ptw"><table class="prog"><thead><tr>' + th('Model', 'mm', 'mm') + th('Origin') + th('Result')
+               + th('Profit / trade', 'num', 'g') + th('Win rate', 'num', 'w') + th('Trades', 'num', 'n') + th('Rank', 'num', 'r')
+               + th('Goals reached') + '</tr></thead>')
     for k, lab, desc in CATS:
         rs = [r for r in rows if r['cat'] == k]
-        rs.sort(key=lambda r: (r['phase'] or 99, int((re.search(r'\d+', r['stage']) or [0])[0]) if re.search(r'\d+', r['stage']) else 999))
-        out.append(f'<div class="cgroup c-{k}" id="cat-{k}" data-cat="{k}"><div class="cgh"><span class="dot c-{k}"></span><h3>{lab}</h3>'
-                   f'<span class="cn">{len(rs)}</span></div><p class="cgd">{desc}</p><div class="mgrid">'
-                   + ''.join(card(r, n_ranked) for r in rs) + '</div></div>')
+        rs.sort(key=lambda r: (r['phase'] or 99, int(re.search(r'\d+', r['stage']).group()) if re.search(r'\d+', r['stage']) else 999))
+        tested = sum(1 for r in rs if r['scores'])
+        out.append(f'<tbody class="cgroup c-{k}" id="cat-{k}" data-cat="{k}"><tr class="gh"><th colspan="8" scope="colgroup">'
+                   f'<div class="ghi"><span class="dot"></span>{lab}<span class="cn">{len(rs)}</span><span class="gd">{desc} {tested} run on 2024&ndash;2026.</span></div></th></tr>'
+                   + ''.join(row(r, n_ranked) for r in rs) + '</tbody>')
+    out.append('</table></div>')
     out.append('<p class="cempty" hidden>No entry matches these filters.</p></section>')
     return '\n'.join(out), tot
 
@@ -232,42 +261,86 @@ CSS = '''<style>
 .sels select,.sels input{font:inherit;font-size:13.5px;text-transform:none;letter-spacing:0;font-weight:400;padding:5px 8px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);max-width:100%}
 .sels label.q{flex:1 1 180px}.sels input{width:100%;box-sizing:border-box}
 .ccount{font-size:13px;color:var(--muted);margin:8px 0 0}
-.cgroup{margin-top:26px}.cgroup[hidden]{display:none}
-.cgh{display:flex;align-items:center;gap:4px}.cgh h3{margin:0;font-size:18px}.cgh .dot{width:12px;height:12px}
-.cgh .cn{margin-left:8px;font-size:12.5px;font-weight:700;padding:1px 9px;border-radius:999px;background:var(--kb);color:var(--k)}
-.cgd{color:var(--muted);font-size:14px;margin:4px 0 10px}
-.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
-.mc{border:1px solid var(--line);border-top:3px solid var(--k);border-radius:12px;background:var(--surface);padding:12px 14px;min-width:0}
-.mc[hidden]{display:none}
-.mc .mh{display:flex;align-items:baseline;gap:8px}.mc h4{margin:0;font-size:15px;line-height:1.3}
-.mc .code{flex:none;font-size:12.5px;font-weight:700;padding:1px 8px;border-radius:6px;background:var(--kb);color:var(--k)}
-.chips{display:flex;flex-wrap:wrap;gap:4px;margin:8px 0 6px}
+.ptw{border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.prog{width:100%;min-width:880px;border-collapse:separate;border-spacing:0;font-size:14px}
+.prog thead th{position:sticky;top:0;z-index:2;background:var(--surface);text-align:left;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600;padding:10px 12px;border-bottom:2px solid var(--line);white-space:nowrap}
+.prog th.num,.prog td.num{text-align:right;font-variant-numeric:tabular-nums}
+.prog .sb{font:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+.prog .sb::after{content:" ↕";opacity:.45}.prog th[aria-sort="ascending"] .sb::after{content:" ↑";opacity:1}.prog th[aria-sort="descending"] .sb::after{content:" ↓";opacity:1}
+.prog td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:middle}
+.prog tbody[hidden]{display:none}
+.prog tr.gh th{text-align:left;padding:16px 12px 9px;background:var(--kb);color:var(--ink);font-size:15px;font-weight:700;border-bottom:1px solid var(--line);letter-spacing:0;text-transform:none}
+.prog tr.gh .ghi{position:sticky;left:12px;max-width:calc(100vw - 60px)}
+.prog tr.gh .dot{width:11px;height:11px;vertical-align:0}
+.prog tr.gh .cn{margin-left:8px;font-size:12px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--surface);color:var(--k)}
+.prog tr.gh .gd{display:block;font-weight:400;font-size:13px;color:var(--muted);margin-top:3px}
+.prog tr.mr td:first-child{box-shadow:inset 3px 0 0 var(--k)}
+.prog tr.mr:hover td{background:var(--bg)}
+.prog tr.mr.open td{background:var(--bg);border-bottom-color:transparent}
+.prog td.mm{min-width:250px}
+.prog .xp{display:flex;align-items:center;gap:10px;width:100%;font:inherit;text-align:left;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+.prog .xp::before{content:"";flex:none;width:7px;height:7px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(-45deg);transition:transform .15s;margin-right:2px}.prog tr.open .xp::before{transform:rotate(45deg)}
+.prog .code{flex:none;min-width:34px;text-align:center;font-size:12px;font-weight:700;padding:2px 6px;border-radius:6px;background:var(--kb);color:var(--k)}
+.prog .nm b{display:block;font-weight:600;line-height:1.3}.prog .nm small{display:block;color:var(--muted);font-size:12px;margin-top:1px}
+.prog td.stc .ct{margin:1px 4px 1px 0}
+.prog td.pos{color:var(--good);font-weight:600}.prog td.neg{color:var(--bad)}
+.prog .rk{display:inline-block;min-width:26px;text-align:center;font-weight:600}.prog .rk.top{padding:1px 6px;border-radius:999px;background:var(--good-soft);color:var(--good)}
+.prog .na{color:var(--muted)}
+.prog .lvl{display:inline-block;font-size:11.5px;font-weight:700;padding:1px 6px;margin:1px 3px 1px 0;border-radius:5px;background:var(--good-soft);color:var(--good)}
+.prog tr.md td{background:var(--bg);padding:2px 12px 14px 15px;box-shadow:inset 3px 0 0 var(--k)}
+.prog .dg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px;margin:0;max-width:1000px;position:sticky;left:15px}
+.prog .dg dt{font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.prog .dg dd{margin:2px 0 0;font-size:13.5px;line-height:1.5}
+.ct{display:inline-block;font-size:11.5px;font-weight:600;line-height:1.5;padding:1px 8px;border-radius:999px;white-space:nowrap;background:var(--line);color:var(--muted)}
 .ct{display:inline-block;font-size:11.5px;font-weight:600;line-height:1.5;padding:1px 8px;border-radius:999px;white-space:nowrap;background:var(--line);color:var(--muted)}
 .ct[class*=" c-"]{background:var(--kb);color:var(--k)}
 .ct.o-new{background:var(--accent);color:var(--bg)}.ct.o-project{background:var(--accent-soft);color:var(--accent)}.ct.o-established{background:transparent;color:var(--muted);box-shadow:inset 0 0 0 1px var(--line)}
 .ct.s-top12{background:var(--good-soft);color:var(--good)}.ct.s-tested{background:var(--warn-soft);color:var(--warn)}
 .ct.g-pass{background:var(--good);color:var(--bg)}.ct.gl.on{background:var(--good-soft);color:var(--good)}
-.mc p{margin:4px 0 0;font-size:13.5px;line-height:1.45}.mc .ci{color:var(--ink)}.mc .cr b{font-weight:600}.mc .cb{color:var(--muted);font-size:12.5px}
 .cempty{color:var(--muted)}
 .phases a.cat{font-size:13px;margin-top:4px}
-@media (max-width:600px){.mgrid{grid-template-columns:1fr}.cfilters{position:static}.sels label{flex:1 1 45%}}
+@media (max-width:700px){.prog .dg{grid-template-columns:1fr;max-width:calc(100vw - 70px)}.prog td.mm{min-width:180px;max-width:180px;position:sticky;left:0;z-index:1;background:var(--surface)}.prog tr.mr.open td.mm{background:var(--bg)}.prog thead th.mm{position:sticky;left:0;z-index:3}.prog .code{min-width:30px}}
+@media (max-width:600px){.cfilters{position:static}.sels label{flex:1 1 45%}}
 </style>'''
 
 JS = '''<script>
 (function(){
   var root=document.getElementById('catalogue'); if(!root) return;
   var f={cat:'',origin:'',status:'',phase:'',goals:'',q:''};
-  var cards=[].slice.call(root.querySelectorAll('.mc')), groups=[].slice.call(root.querySelectorAll('.cgroup'));
+  var cards=[].slice.call(root.querySelectorAll('tr.mr')), groups=[].slice.call(root.querySelectorAll('tbody.cgroup'));
   var count=root.querySelector('.ccount b'), empty=root.querySelector('.cempty');
-  cards.forEach(function(c){ c._q=c.textContent.toLowerCase(); });
+  cards.forEach(function(c){ c._d=c.nextElementSibling; c._q=(c.textContent+' '+c._d.textContent).toLowerCase(); });
+  function toggle(c,open){ c.classList.toggle('open',open); c._d.hidden=!open; c.querySelector('.xp').setAttribute('aria-expanded',open?'true':'false'); }
+  cards.forEach(function(c){ c.querySelector('.xp').addEventListener('click',function(){ toggle(c,!c.classList.contains('open')); }); });
+  var sortState={};
+  root.querySelectorAll('.prog thead .sb').forEach(function(b){
+    b.addEventListener('click',function(){
+      var k=b.dataset.k, th=b.parentNode, idx=[].indexOf.call(th.parentNode.children,th);
+      var dir=sortState.k===k&&sortState.d==='ascending'?'descending':'ascending';
+      if(sortState.k!==k&&k!=='mm'&&k!=='r') dir='descending';
+      sortState={k:k,d:dir};
+      root.querySelectorAll('.prog thead th').forEach(function(x){ if(x.hasAttribute('aria-sort')) x.setAttribute('aria-sort','none'); });
+      th.setAttribute('aria-sort',dir);
+      groups.forEach(function(g){
+        var rs=[].slice.call(g.querySelectorAll('tr.mr'));
+        rs.sort(function(a,b2){
+          var x=a.children[idx].dataset.s, y=b2.children[idx].dataset.s;
+          var nx=parseFloat(x), ny=parseFloat(y), c=(isNaN(nx)||isNaN(ny))?String(x).localeCompare(String(y),undefined,{numeric:true}):nx-ny;
+          if(k!=='mm'&&k!=='r'){ var ax=a.dataset.status==='train'||a.dataset.status==='part'||a.dataset.status==='check', bx=b2.dataset.status==='train'||b2.dataset.status==='part'||b2.dataset.status==='check'; if(ax!==bx) return ax?1:-1; }
+          return dir==='ascending'?c:-c;
+        });
+        rs.forEach(function(r){ g.appendChild(r); g.appendChild(r._d); });
+      });
+    });
+  });
   function apply(){
     var n=0;
     cards.forEach(function(c){
       var ok=(!f.cat||c.dataset.cat===f.cat)&&(!f.origin||c.dataset.origin===f.origin)&&(!f.status||c.dataset.status===f.status)
         &&(!f.phase||c.dataset.phase===f.phase)&&(!f.goals||c.dataset.goals===f.goals)&&(!f.q||c._q.indexOf(f.q)>=0);
-      c.hidden=!ok; if(ok) n++;
+      c.hidden=!ok; if(!ok){ c._d.hidden=true; } else { c._d.hidden=!c.classList.contains('open'); n++; }
     });
-    groups.forEach(function(g){ g.hidden=!g.querySelector('.mc:not([hidden])'); });
+    groups.forEach(function(g){ g.hidden=!g.querySelector('tr.mr:not([hidden])'); });
     count.textContent=n; empty.hidden=n>0;
   }
   root.querySelectorAll('.catbtns button').forEach(function(b){
