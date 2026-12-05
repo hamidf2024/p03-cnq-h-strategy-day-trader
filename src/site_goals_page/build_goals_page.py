@@ -121,11 +121,24 @@ def NEWTAG(c):
     return ' <span class="tag newtag">Recent</span>' if c['stage'] in NEW_STAGES else ''
 
 
-# Model tags (owner, 2026-12-04): field, known method or new design, and whether the model passed its training gate.
-# Field and origin follow the "Methods tested, by field" table of the research-phase page; gate status follows the
+# Model tags (owner, 2026-12-04; colours and three-way origin 2026-12-05): category, origin and training gate.
+# Category and origin follow the model catalogue of the research-phase page; gate status follows the
 # run log (stage13_BLIND_RUN_LOG.json) and the stage write-ups. Every scored model must be listed here.
-FIELDS = {'rules': 'Rules', 'ml': 'Machine learning', 'dl': 'Deep learning', 'rl': 'Reinforcement learning',
-          'math': 'Mathematics &amp; physics', 'camp': 'Campaign &amp; exit design', 'risk': 'Risk management', 'breadth': 'Basket'}
+FIELDS = {'rules': 'Hand rules', 'ml': 'Machine learning', 'dl': 'Deep learning', 'rl': 'Reinforcement learning',
+          'math': 'Mathematics', 'camp': 'Campaign &amp; exits', 'risk': 'Risk', 'breadth': 'Breadth'}
+# Origin (owner, 2026-12-05), as in the model catalogue of the research-phase page (src/site_research_phase/catalogue.json):
+# k = established method, n = project design (own combination or variant), m = new method (no prior use in a dated novelty search).
+NEW_METHOD = {'CG75_slide_prior_pfn', 'CB75_contagion_mae', 'CC75_soft_scorecard_real', 'CB75_contagion_mae_dsad',
+              'DC78_signature_typicality', 'DF78_coexceedance_hawkes'}
+ORIGINS = {'k': ('Established method', 'a known method from the literature or common practice, applied to CNQ'),
+           'n': ('Project design', 'designed in this project: its own combination or variant of known parts'),
+           'm': ('New method', 'a new method: no prior use found in a dated novelty search')}
+
+
+def ORIG(cid):
+    return 'm' if cid in NEW_METHOD else TAGS[cid][1]
+
+
 GATES = {'pass': ('Passed gate', 'passed its pre-set checks on 2020\u20132023 before its one run on 2024\u20132026'),
          'fail': ('Gate not passed', 'did not pass its checks; run once at the owner\u2019s request and logged as such'),
          'pre': ('Before gates', 'run before the training gate existed (Stages 1\u201313): frozen first, but no pass/fail check')}
@@ -149,15 +162,16 @@ TAGS = {   # id: (field, origin k = known method / n = new design, gate)
 
 
 def MTAGS(c):
-    f, o, g = TAGS[c['id']]
-    return (f'<span class="mtags"><span class="mt mt-f">{FIELDS[f]}</span>'
-            f'<span class="mt {"mt-new" if o == "n" else "mt-known"}">{"New design" if o == "n" else "Known method"}</span>'
+    f, _, g = TAGS[c['id']]
+    o = ORIG(c['id'])
+    return (f'<span class="mtags"><span class="mt mt-f c-{f}">{FIELDS[f]}</span>'
+            f'<span class="mt mt-o{o}" title="{E(ORIGINS[o][1])}">{ORIGINS[o][0]}</span>'
             f'<span class="mt mt-{g}" title="{E(GATES[g][1])}">{GATES[g][0]}</span></span>')
 
 
 def MDATA(c):
-    f, o, g = TAGS[c['id']]
-    return f'data-field="{f}" data-origin="{o}" data-gate="{g}"'
+    f, _, g = TAGS[c['id']]
+    return f'data-field="{f}" data-origin="{ORIG(c["id"])}" data-gate="{g}"'
 
 
 def meter(kind, value, lv, compact=False):
@@ -329,12 +343,12 @@ def _grp(label, key, opts):
 _cnt = lambda pos, val: sum(TAGS[c['id']][pos] == val for c in d['methods'])
 TAG_FILTERS = ('<div class="tagfilters">'
                + _grp('Holding', 'kind', [('Same-day', 'Same-day'), ('Multi-day', 'Multi-day')])
-               + _grp('Field', 'field', [(f, f'{t} <small>{_cnt(0, f)}</small>') for f, t in FIELDS.items() if _cnt(0, f)])
-               + _grp('Origin', 'origin', [('k', f'Known method <small>{_cnt(1, "k")}</small>'), ('n', f'New design <small>{_cnt(1, "n")}</small>')])
+               + _grp('Category', 'field', [(f, f'<span class="dot c-{f}"></span>{t} <small>{_cnt(0, f)}</small>') for f, t in FIELDS.items() if _cnt(0, f)])
+               + _grp('Origin', 'origin', [(o, f'{ORIGINS[o][0]} <small>{sum(ORIG(c["id"]) == o for c in d["methods"])}</small>') for o in ('k', 'n', 'm')])
                + _grp('Training gate', 'gate', [(g, f'{GATES[g][0]} <small>{_cnt(2, g)}</small>') for g in ('pass', 'fail', 'pre')])
                + '</div><details class="taglegend"><summary>What the tags mean</summary><ul>'
-               + '<li><b>Field</b>: the kind of idea behind the model, as in the <a href="project-03-research-phase.html#methods">methods table</a>.</li>'
-               + '<li><span class="mt mt-known">Known method</span> a published method or common practice, used largely as published; <span class="mt mt-new">New design</span> designed in this project, usually by combining or changing known parts (no published version found in the project&rsquo;s literature reviews).</li>'
+               + '<li><b>Category</b>: the kind of idea behind the model, colour-coded as in the <a href="project-03-research-phase.html#catalogue">model catalogue</a>: ' + ', '.join(f'<span class="mt mt-f c-{f}">{t}</span>' for f, t in FIELDS.items()) + '.</li>'
+               + ''.join(f'<li><span class="mt mt-o{o}">{ORIGINS[o][0]}</span> {ORIGINS[o][1]}.</li>' for o in ('k', 'n', 'm'))
                + ''.join(f'<li><span class="mt mt-{g}">{GATES[g][0]}</span> {GATES[g][1]}.</li>' for g in ('pass', 'fail', 'pre'))
                + '<li><span class="tag newtag">Recent</span> added in the latest stages.</li></ul></details>')
 _matched = '<p class="fcount" id="fcount" aria-live="polite"></p>'
@@ -678,7 +692,7 @@ html = f'''<!doctype html>
     <div class="eyebrow">Project 3 &middot; CNQ 5-Minute Zone Day Trading</div>
     <h1>{n_models} trading models, scored against four goals</h1>
     <p class="lede">Every model and method built in this project for trading Canadian Natural Resources (CNQ) is scored here on the same four goals. Scores use January 2024 to November 2026, years the models were not trained on. Dollar figures assume $1,000 invested in each trade.</p>
-    <p style="margin-top:14px">{HERO_TAG} <a class="tag" href="project-03-research-phase.html" style="text-decoration:none">Research phase summary &rarr;</a> <span class="tag muted">Research only, hypothetical backtests</span> <span class="tag muted">Updated Dec 3, 2026</span></p>
+    <p style="margin-top:14px">{HERO_TAG} <a class="tag" href="project-03-research-phase.html" style="text-decoration:none">Research phase summary &rarr;</a> <span class="tag muted">Research only, hypothetical backtests</span> <span class="tag muted">Updated Dec 5, 2026</span></p>
     <nav class="toc" aria-label="On this page"><a href="#goals">The goals</a><a href="#top10">Top 10</a>{'<a href="#validation">How sure</a>' if VALID_SECTION else ''}<a href="#all">All {n_models} models</a><a href="#months">Steady months</a><a href="#gm-months">Monthly profit</a>{'<a href="#stops">Stop size</a>' if STOP_SECTION else ''}{'<a href="#stage14">New data</a>' if S14_SECTION else ''}<a href="#money">$1,000 per trade</a><a href="#measure">How it is measured</a><a href="project-03-research-phase.html">Research phase</a><a href="project-03-research.html">Research record</a></nav>
   </section>
 

@@ -214,9 +214,20 @@ table.score{min-width:1276px}
 /* model tags and filters (2026-12-04) */
 .mtags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
 .mt{display:inline-block;font-size:11px;line-height:1.5;padding:0 7px;border-radius:999px;border:1px solid var(--line);color:var(--muted);white-space:nowrap;font-weight:500}
-.mt-f{color:var(--ink,inherit);background:var(--accent-soft);border-color:transparent}
-.mt-new{color:var(--accent);border-color:var(--accent)}
-.mt-known{color:var(--muted)}
+:root{--k-rules:#8a5a00;--kb-rules:#fbefd2;--k-ml:#1d4ed8;--kb-ml:#e3ebff;--k-dl:#6d28d9;--kb-dl:#efe7ff;--k-rl:#0f766e;--kb-rl:#d8f2ec;
+--k-math:#be123c;--kb-math:#ffe4ea;--k-camp:#3f6212;--kb-camp:#e6f3cf;--k-risk:#c2410c;--kb-risk:#ffe8d8;--k-breadth:#a21caf;--kb-breadth:#fae6fd}
+@media (prefers-color-scheme:dark){:root{--k-rules:#f2c25a;--kb-rules:#3a2e12;--k-ml:#93b4ff;--kb-ml:#1b2a4b;--k-dl:#c6abff;--kb-dl:#2d2150;--k-rl:#6fdccb;--kb-rl:#123a35;
+--k-math:#ff93aa;--kb-math:#4a1925;--k-camp:#b8df7e;--kb-camp:#25340f;--k-risk:#ffad7d;--kb-risk:#46240f;--k-breadth:#f0a8ff;--kb-breadth:#3e1544}}
+.c-rules{--k:var(--k-rules);--kb:var(--kb-rules)}.c-ml{--k:var(--k-ml);--kb:var(--kb-ml)}.c-dl{--k:var(--k-dl);--kb:var(--kb-dl)}.c-rl{--k:var(--k-rl);--kb:var(--kb-rl)}
+.c-math{--k:var(--k-math);--kb:var(--kb-math)}.c-camp{--k:var(--k-camp);--kb:var(--kb-camp)}.c-risk{--k:var(--k-risk);--kb:var(--kb-risk)}.c-breadth{--k:var(--k-breadth);--kb:var(--kb-breadth)}
+[data-field="rules"]{--k:var(--k-rules)}[data-field="ml"]{--k:var(--k-ml)}[data-field="dl"]{--k:var(--k-dl)}[data-field="rl"]{--k:var(--k-rl)}
+[data-field="math"]{--k:var(--k-math)}[data-field="camp"]{--k:var(--k-camp)}[data-field="risk"]{--k:var(--k-risk)}[data-field="breadth"]{--k:var(--k-breadth)}
+#score tbody tr[data-field]>td:first-child{box-shadow:inset 4px 0 0 var(--k)}
+.mt-f{color:var(--k,var(--ink));background:var(--kb,var(--accent-soft));border-color:transparent;font-weight:600}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--k);margin-right:6px;vertical-align:0}
+.mt-om{color:var(--bg);background:var(--accent);border-color:var(--accent);font-weight:600}
+.mt-on{color:var(--accent);background:var(--accent-soft);border-color:transparent}
+.mt-ok{color:var(--muted)}
 .mt-pass{color:var(--good);background:var(--good-soft);border-color:transparent}
 .mt-fail{color:var(--bad);background:var(--bad-soft);border-color:transparent}
 .mt-pre{color:var(--muted);background:var(--warn-soft);border-color:transparent}
