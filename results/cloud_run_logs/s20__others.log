@@ -1,0 +1,47 @@
+Hedge_weights                H20 IC CNQ {2021: -0.007, 2022: 0.293, 2023: 0.199, 'all': 0.187} | passes 0 gateA 0 3g 1 4g 0 bestG 1.118 beatsRef 30
+   best: {'T': 4.0, 'buys': 'close+next1000', 'fam': 'F1', 'hold': 60, 'q': 0.5, 'stop': 15.0} n 62 G 1.118 WR 83.9 S [8, 10, 8] GM [8, 9, 7] neg [2, 2, 1] worst [-32.74, -45.62, -11.0]
+Thompson_arm                 H20 IC CNQ {2021: 0.24, 2022: 0.248, 2023: 0.365, 'all': 0.244} | passes 0 gateA 0 3g 0 4g 0 bestG 1.556 beatsRef 12
+   best: {'T': 3.0, 'buys': 'close+next1000', 'fam': 'F1', 'hold': 60, 'q': 0.5, 'stop': 15.0} n 48 G 1.556 WR 91.7 S [5, 7, 9] GM [5, 7, 9] neg [1, 2, 0] worst [-12.0, -30.09, 6.0]
+== bandit done (2s)
+CP ret k10: passes 0 3g 4 4g 0 bestG 1.249 | best {'T': 3.0, 'buys': 'next1000+next1300', 'fam': 'F1', 'hold': 60, 'q': 0.5, 'stop': 15.0} G 1.249 WR 90.0 S [7, 10, 9] GM [7, 10, 9] neg [2, 1, 1] worst [-30.0, -30.6, -12.0]
+CP ret k20: passes 0 3g 4 4g 0 bestG 2.334 | best {'T': 3.0, 'buys': 'close+next1000', 'fam': 'F1', 'hold': 60, 'q': 0.5, 'stop': 15.0} G 2.129 WR 94.6 S [7, 9, 10] GM [7, 9, 10] neg [2, 0, 0] worst [-30.0, 6.0, 6.0]
+CP_ret_young                 H20 IC CNQ {2021: -0.138, 2022: -0.092, 2023: -0.226, 'all': -0.169} | passes 0 gateA 0 3g 0 4g 0 bestG 3.259 beatsRef 32
+   best: {'T': 4.0, 'buys': 'next1000+next1300', 'fam': 'F1', 'hold': 60, 'q': 0.5, 'stop': 15.0} n 46 G 3.259 WR 95.7 S [5, 11, 6] GM [5, 11, 6] neg [0, 1, 0] worst [8.0, -31.5, 8.0]
+CP oilres k10: passes 0 3g 3 4g 0 bestG 1.63 | best {'T': 3.0, 'buys': 'next1000+next1300', 'fam': 'F1', 'hold': 60, 'q': 0.5, 'stop': 15.0} G 1.532 WR 91.4 S [8, 10, 8] GM [8, 10, 8] neg [1, 1, 1] worst [-30.0, -31.5, -12.0]
+CP oilres k20: passes 0 3g 4 4g 0 bestG 2.368 | best {'T': 4.0, 'buys': 'close+next1000', 'fam': 'F1', 'hold': 60, 'q': 0.5, 'stop': 15.0} G 2.368 WR 90.7 S [8, 9, 7] GM [8, 9, 7] neg [1, 2, 0] worst [-30.0, -30.09, 5.51]
+CP_oilres_young              H20 IC CNQ {2021: -0.168, 2022: 0.196, 2023: -0.266, 'all': -0.081} | passes 0 gateA 0 3g 0 4g 0 bestG 2.749 beatsRef 36
+   best: {'T': 4.0, 'buys': 'next1000+next1300', 'fam': 'F1', 'hold': 60, 'q': 0.7, 'stop': 15.0} n 32 G 2.749 WR 93.8 S [2, 4, 8] GM [2, 4, 8] neg [0, 0, 1] worst [8.0, 5.96, -30.0]
+== changepoint done (5s)
+  gp H20 fold 2021: kernel 0.984**2 * RBF(length_scale=6.85) + WhiteKernel(noise_level=0.0991)
+  gp H20 fold 2022: kernel 0.878**2 * RBF(length_scale=3.31) + WhiteKernel(noise_level=0.0872)
+  gp H20 fold 2023: kernel 0.812**2 * RBF(length_scale=3.25) + WhiteKernel(noise_level=0.158)
+GP_mean_H20                  H20 IC CNQ {2021: 0.079, 2022: 0.17, 2023: 0.212, 'all': 0.201} | passes 0 gateA 0 3g 2 4g 0 bestG 1.407 beatsRef 29
+   best: {'T': 4.0, 'buys': 'next1000+next1300', 'fam': 'F1', 'hold': 60, 'q': 0.5, 'stop': 15.0} n 62 G 1.407 WR 85.5 S [9, 9, 8] GM [9, 9, 7] neg [1, 3, 1] worst [-30.0, -31.5, -30.0]
+GP_mean_over_sd_H20          H20 IC CNQ {2021: 0.078, 2022: 0.166, 2023: 0.214, 'all': 0.2} | passes 0 gateA 0 3g 2 4g 0 bestG 1.417 beatsRef 28
+   best: {'T': 4.0, 'buys': 'close+next1000', 'fam': 'F1', 'hold': 60, 'q': 0.5, 'stop': 15.0} n 62 G 1.417 WR 85.5 S [8, 10, 8] GM [8, 10, 6] neg [2, 2, 1] worst [-30.46, -30.09, -30.0]
+  gp H5 fold 2021: kernel 0.869**2 * RBF(length_scale=5.49) + WhiteKernel(noise_level=0.0809)
+  gp H5 fold 2022: kernel 0.87**2 * RBF(length_scale=2.65) + WhiteKernel(noise_level=0.0826)
+  gp H5 fold 2023: kernel 0.897**2 * RBF(length_scale=3.39) + WhiteKernel(noise_level=0.151)
+GP_mean_H5                   H 5 IC CNQ {2021: -0.163, 2022: 0.098, 2023: 0.191, 'all': 0.018} | passes 0 gateA 0 3g 2 4g 0 bestG 1.486 beatsRef 25
+   best: {'T': 4.0, 'buys': 'close+next1000', 'fam': 'F1', 'hold': 60, 'q': 0.5, 'stop': 15.0} n 62 G 1.486 WR 85.5 S [8, 11, 8] GM [8, 11, 7] neg [2, 1, 1] worst [-32.74, -30.09, -30.0]
+GP_mean_over_sd_H5           H 5 IC CNQ {2021: -0.162, 2022: 0.1, 2023: 0.195, 'all': 0.014} | passes 0 gateA 0 3g 2 4g 0 bestG 1.467 beatsRef 33
+   best: {'T': 4.0, 'buys': 'next1000+next1300', 'fam': 'F1', 'hold': 60, 'q': 0.5, 'stop': 15.0} n 62 G 1.467 WR 85.5 S [8, 11, 8] GM [8, 10, 8] neg [2, 1, 1] worst [-33.86, -31.5, -30.0]
+== gp done (25s)
+  symbolic H20 fold 2021: sub(rv5, xle20)
+  symbolic H20 fold 2022: min(hyg20, brent_z60)
+  symbolic H20 fold 2023: neg(oil_res20)
+SymReg_H20                   H20 IC CNQ {2021: 0.116, 2022: 0.055, 2023: -0.088, 'all': 0.062} | passes 0 gateA 0 3g 6 4g 0 bestG 2.048 beatsRef 38
+   best: {'T': 4.0, 'buys': 'close+next1000', 'fam': 'F1', 'hold': 60, 'q': 0.5, 'stop': 15.0} n 64 G 2.048 WR 89.1 S [9, 11, 8] GM [9, 10, 6] neg [1, 1, 2] worst [-30.46, -31.15, -11.0]
+  symbolic H5 fold 2021: abs(abs(add(add(add(oil_res20, curve_d20), neg(spy20)), abs(neg(xle5)))))
+  symbolic H5 fold 2022: sub(peer_res10, rv20)
+  symbolic H5 fold 2023: max(rv_ratio, rv20)
+SymReg_H5                    H 5 IC CNQ {2021: 0.056, 2022: 0.064, 2023: 0.122, 'all': 0.082} | passes 0 gateA 0 3g 5 4g 0 bestG 1.708 beatsRef 30
+   best: {'T': 4.0, 'buys': 'close+next1000', 'fam': 'F1', 'hold': 60, 'q': 0.7, 'stop': 15.0} n 58 G 1.708 WR 87.9 S [9, 8, 8] GM [9, 8, 8] neg [1, 2, 1] worst [-30.78, -30.94, -11.0]
+== symbolic done (9s)
+LSTM_real_only               H20 IC CNQ {2021: 0.206, 2022: 0.305, 2023: 0.123, 'all': 0.116} | passes 0 gateA 0 3g 3 4g 0 bestG 1.759 beatsRef 35
+   best: {'T': 4.0, 'buys': 'close+next1000', 'fam': 'F1', 'hold': 60, 'q': 0.5, 'stop': 15.0} n 56 G 1.759 WR 85.7 S [7, 8, 8] GM [7, 8, 7] neg [1, 2, 1] worst [-30.0, -30.0, -11.0]
+LSTM_block_bootstrap_x1      H20 IC CNQ {2021: 0.263, 2022: 0.423, 2023: 0.151, 'all': 0.113} | passes 0 gateA 0 3g 4 4g 0 bestG 2.422 beatsRef 28
+   best: {'T': 4.0, 'buys': 'close+next1000', 'fam': 'F1', 'hold': 60, 'q': 0.5, 'stop': 15.0} n 56 G 1.542 WR 85.7 S [7, 9, 7] GM [7, 9, 6] neg [1, 2, 2] worst [-30.0, -30.0, -11.0]
+LSTM_TimeGAN_x1              H20 IC CNQ {2021: 0.202, 2022: 0.443, 2023: 0.014, 'all': 0.11} | passes 0 gateA 0 3g 0 4g 0 bestG 2.123 beatsRef 28
+   best: {'T': 4.0, 'buys': 'next1000+next1300', 'fam': 'F1', 'hold': 60, 'q': 0.7, 'stop': 15.0} n 46 G 2.123 WR 87.0 S [6, 8, 6] GM [6, 8, 6] neg [0, 1, 2] worst [8.0, -30.0, -30.0]
+== synthetic done (451s)

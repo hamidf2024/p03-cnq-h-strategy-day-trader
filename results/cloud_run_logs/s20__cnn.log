@@ -1,0 +1,26 @@
+DAILY20: images built (3s)
+    DAILY20 H20 fold 2021 (19s)
+    DAILY20 H20 fold 2022 (64s)
+    DAILY20 H20 fold 2023 (133s)
+  DAILY20 H20 trained (133s)
+CNN_DAILY20_H20              H20 IC CNQ {2021: 0.142, 2022: -0.054, 2023: 0.187, 'all': 0.117} | passes 0 gateA 0 3g 3 4g 0 bestG 1.604 beatsRef 25
+   best: {'T': 4.0, 'buys': 'close+next1000', 'fam': 'F1', 'hold': 60, 'q': 0.5, 'stop': 15.0} n 56 G 1.604 WR 87.5 S [7, 9, 7] GM [7, 8, 6] neg [2, 1, 2] worst [-30.46, -30.09, -11.0]
+    DAILY20 H5 fold 2021 (156s)
+    DAILY20 H5 fold 2022 (185s)
+    DAILY20 H5 fold 2023 (247s)
+  DAILY20 H5 trained (247s)
+CNN_DAILY20_H5               H 5 IC CNQ {2021: 0.191, 2022: 0.006, 2023: 0.069, 'all': 0.088} | passes 0 gateA 0 3g 0 4g 0 bestG 1.156 beatsRef 16
+   best: {'T': 3.0, 'buys': 'next1000+next1300', 'fam': 'F1', 'hold': 60, 'q': 0.7, 'stop': 15.0} n 54 G 1.156 WR 88.9 S [8, 6, 9] GM [8, 6, 9] neg [2, 1, 1] worst [-30.0, -12.0, -30.0]
+INTRA2: images built (10s)
+    INTRA2 H20 fold 2021 (60s)
+    INTRA2 H20 fold 2022 (221s)
+    INTRA2 H20 fold 2023 (400s)
+  INTRA2 H20 trained (400s)
+CNN_INTRA2_H20               H20 IC CNQ {2021: 0.112, 2022: 0.044, 2023: -0.141, 'all': 0.017} | passes 0 gateA 0 3g 7 4g 0 bestG 1.465 beatsRef 4
+   best: {'T': 3.0, 'buys': 'close+next1000', 'fam': 'F1', 'hold': 60, 'q': 0.5, 'stop': 15.0} n 64 G 1.465 WR 89.1 S [8, 10, 9] GM [8, 10, 9] neg [2, 1, 0] worst [-30.0, -31.15, 1.24]
+    INTRA2 H5 fold 2021 (471s)
+    INTRA2 H5 fold 2022 (650s)
+    INTRA2 H5 fold 2023 (833s)
+  INTRA2 H5 trained (833s)
+CNN_INTRA2_H5                H 5 IC CNQ {2021: 0.132, 2022: -0.05, 2023: -0.178, 'all': -0.006} | passes 0 gateA 0 3g 1 4g 0 bestG 1.242 beatsRef 20
+   best: {'T': 4.0, 'buys': 'close+next1000', 'fam': 'F1', 'hold': 60, 'q': 0.7, 'stop': 15.0} n 60 G 1.242 WR 83.3 S [8, 10, 7] GM [8, 10, 6] neg [2, 1, 1] worst [-32.74, -31.15, -30.0]

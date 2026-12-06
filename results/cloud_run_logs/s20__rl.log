@@ -1,0 +1,8 @@
+  fold 2021 trained (68s)
+  fold 2022 trained (140s)
+  fold 2023 trained (212s)
+CNQ own trades seed 0 {'n': 80, 'G': 0.552, 'WR': 62.5, 'S': [4, 6, 5], 'GM5': [1, 5, 3], 'losing_months': [4, 5, 3], 'worst_month': [-6.77, -25.24, -8.92], 'need': [8, 8, 8], 'level1_all_four_every_year': False}
+CNQ own trades seed 1 {'n': 95, 'G': 0.598, 'WR': 63.2, 'S': [2, 6, 5], 'GM5': [1, 5, 3], 'losing_months': [5, 4, 3], 'worst_month': [-5.99, -27.97, -8.92], 'need': [8, 8, 8], 'level1_all_four_every_year': False}
+CNQ own trades seed 2 {'n': 80, 'G': 1.039, 'WR': 70.0, 'S': [5, 5, 5], 'GM5': [3, 5, 2], 'losing_months': [3, 4, 3], 'worst_month': [-0.69, -18.01, -5.76], 'need': [8, 8, 8], 'level1_all_four_every_year': False}
+PPO_buy_prob                 H20 IC CNQ {2021: 0.126, 2022: -0.06, 2023: 0.085, 'all': -0.102} | passes 0 gateA 0 3g 6 4g 0 bestG 1.797 beatsRef 34
+   best: {'T': 4.0, 'buys': 'close+next1000', 'fam': 'F1', 'hold': 60, 'q': 0.7, 'stop': 15.0} n 64 G 1.797 WR 85.9 S [8, 10, 9] GM [8, 9, 9] neg [2, 1, 1] worst [-30.0, -30.0, -30.0]

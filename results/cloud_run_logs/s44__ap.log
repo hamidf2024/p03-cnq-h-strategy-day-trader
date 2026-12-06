@@ -1,0 +1,19 @@
+bench ready (41s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+AP {"L": 0.5, "T": 3.0, "lock": true, "m": 1}                             | n 24 G  0.71 WR  83.3 S [6, 5, 7] GM [0, 1, 0] neg [1, 2, 1] worst [-10.0, -10.0, -10.0] | yrs4 0 P4 0.0 | peers 0/18 | -
+AP {"L": 0.5, "T": 3.0, "lock": false, "m": 1}                            | n 25 G  0.80 WR  84.0 S [6, 5, 7] GM [0, 1, 0] neg [1, 2, 1] worst [-10.0, -10.0, -10.0] | yrs4 0 P4 0.0 | peers 0/18 | -
+AP {"L": 0.5, "T": 3.5, "lock": true, "m": 1}                             | n 24 G  1.02 WR  83.3 S [6, 5, 7] GM [0, 1, 0] neg [1, 2, 1] worst [-10.0, -10.0, -12.0] | yrs4 0 P4 0.0 | peers 0/18 | -
+AP {"L": 0.5, "T": 3.5, "lock": false, "m": 1}                            | n 24 G  1.02 WR  83.3 S [6, 5, 7] GM [0, 1, 0] neg [1, 2, 1] worst [-10.0, -10.0, -12.0] | yrs4 0 P4 0.0 | peers 0/18 | -
+AP {"L": 0.5, "T": 3.0, "lock": true, "m": 3}                             | n 17 G  1.30 WR  88.2 S [4, 4, 6] GM [0, 0, 0] neg [0, 2, 0] worst [3.0, -10.0, 3.0] | yrs4 0 P4 0.0 | peers 0/18 | -
+AP {"L": 0.5, "T": 3.0, "lock": false, "m": 3}                            | n 17 G  1.30 WR  88.2 S [4, 4, 6] GM [0, 0, 0] neg [0, 2, 0] worst [3.0, -10.0, 3.0] | yrs4 0 P4 0.0 | peers 0/18 | -
+AP {"L": 0.5, "T": 3.5, "lock": true, "m": 3}                             | n 16 G  0.62 WR  81.2 S [4, 4, 4] GM [0, 0, 0] neg [0, 2, 1] worst [3.5, -10.0, -12.0] | yrs4 0 P4 0.0 | peers 0/18 | -
+AP {"L": 0.5, "T": 3.5, "lock": false, "m": 3}                            | n 16 G  0.62 WR  81.2 S [4, 4, 4] GM [0, 0, 0] neg [0, 2, 1] worst [3.5, -10.0, -12.0] | yrs4 0 P4 0.0 | peers 0/18 | -
+AP {"L": 0.6, "T": 3.0, "lock": true, "m": 1}                             | n 23 G  1.23 WR  87.0 S [5, 4, 8] GM [1, 0, 1] neg [1, 2, 0] worst [-10.0, -10.0, 3.0] | yrs4 0 P4 0.0 | peers 0/18 | -
+AP {"L": 0.6, "T": 3.0, "lock": false, "m": 1}                            | n 23 G  1.23 WR  87.0 S [5, 4, 8] GM [1, 0, 1] neg [1, 2, 0] worst [-10.0, -10.0, 3.0] | yrs4 0 P4 0.0 | peers 0/18 | -
+AP {"L": 0.6, "T": 3.5, "lock": true, "m": 1}                             | n 21 G  0.73 WR  81.0 S [5, 4, 6] GM [0, 0, 1] neg [1, 2, 1] worst [-10.0, -10.0, -12.0] | yrs4 0 P4 0.0 | peers 0/18 | -
+AP {"L": 0.6, "T": 3.5, "lock": false, "m": 1}                            | n 21 G  0.73 WR  81.0 S [5, 4, 6] GM [0, 0, 1] neg [1, 2, 1] worst [-10.0, -10.0, -12.0] | yrs4 0 P4 0.0 | peers 0/18 | -
+AP {"L": 0.6, "T": 3.0, "lock": true, "m": 3}                             | n 19 G  0.82 WR  84.2 S [4, 2, 8] GM [0, 0, 1] neg [1, 2, 0] worst [-10.0, -10.0, 3.0] | yrs4 0 P4 0.0 | peers 0/18 | -
+AP {"L": 0.6, "T": 3.0, "lock": false, "m": 3}                            | n 19 G  0.82 WR  84.2 S [4, 2, 8] GM [0, 0, 1] neg [1, 2, 0] worst [-10.0, -10.0, 3.0] | yrs4 0 P4 0.0 | peers 0/18 | -
+AP {"L": 0.6, "T": 3.5, "lock": true, "m": 3}                             | n 18 G  0.24 WR  77.8 S [4, 2, 6] GM [0, 0, 1] neg [1, 2, 1] worst [-10.0, -10.0, -12.0] | yrs4 0 P4 0.0 | peers 0/18 | -
+AP {"L": 0.6, "T": 3.5, "lock": false, "m": 3}                            | n 18 G  0.24 WR  77.8 S [4, 2, 6] GM [0, 0, 1] neg [1, 2, 1] worst [-10.0, -10.0, -12.0] | yrs4 0 P4 0.0 | peers 0/18 | -
+PBO {'pbo': 0.7571, 'combinations': 70, 'configurations': 16, 'months': 32, 'logit_median': -0.48} | RC {'best': '{"L": 0.6, "T": 3.0, "lock": true, "m": 1}', 'best_mean_monthly': 0.881, 'p_value': np.float64(0.2868), 'configurations': 16}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 8, 'best_p4': 0.0, 'Z_p4': 0.5617, 'pbo': 0.7571}

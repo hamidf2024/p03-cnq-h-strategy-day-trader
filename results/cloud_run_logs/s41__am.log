@@ -1,0 +1,20 @@
+bench ready (10s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+replication of model Z: {'n_AM': 56, 'n_Z': 56, 'G_AM': 2.1287, 'G_Z': 2.1287, 'max_abs_ret_diff': 0.0}
+AM {"T": 3.0, "add": "always", "budget": 10.0, "hold": 60}                | n 56 G  0.64 WR  73.2 S [5, 7, 8] GM [5, 7, 8] neg [4, 2, 2] worst [-12.28, -14.89, -11.27] | yrs4 0 P4 0.0945 | peers 4/18 | -
+AM {"T": 3.0, "add": "always", "budget": 10.0, "hold": 30}                | n 56 G  0.49 WR  71.4 S [5, 7, 7] GM [5, 7, 7] neg [4, 2, 3] worst [-12.28, -14.89, -11.27] | yrs4 0 P4 0.0568 | peers 4/18 | -
+AM {"T": 2.5, "add": "always", "budget": 10.0, "hold": 60}                | n 56 G  0.80 WR  80.4 S [7, 7, 8] GM [1, 2, 3] neg [2, 2, 2] worst [-12.62, -14.89, -11.27] | yrs4 0 P4 0.0 | peers 0/18 | -
+AM {"T": 2.5, "add": "always", "budget": 10.0, "hold": 30}                | n 56 G  0.80 WR  80.4 S [7, 7, 8] GM [1, 2, 3] neg [2, 2, 2] worst [-12.62, -14.89, -11.27] | yrs4 0 P4 0.0 | peers 0/18 | -
+AM {"T": 3.0, "add": "strength", "budget": 10.0, "hold": 60}              | n 44 G  1.66 WR  86.4 S [6, 8, 10] GM [4, 5, 4] neg [3, 1, 0] worst [-12.28, -10.0, 3.0] | yrs4 0 P4 0.0168 | peers 1/18 | -
+AM {"T": 3.0, "add": "strength", "budget": 10.0, "hold": 30}              | n 44 G  1.47 WR  84.1 S [6, 8, 9] GM [4, 5, 4] neg [3, 1, 1] worst [-12.28, -10.0, -5.29] | yrs4 0 P4 0.0165 | peers 1/18 | -
+AM {"T": 2.5, "add": "strength", "budget": 10.0, "hold": 60}              | n 44 G  1.55 WR  90.9 S [7, 8, 10] GM [1, 2, 2] neg [2, 1, 0] worst [-12.62, -10.0, 2.5] | yrs4 0 P4 0.0 | peers 0/18 | -
+AM {"T": 2.5, "add": "strength", "budget": 10.0, "hold": 30}              | n 44 G  1.55 WR  90.9 S [7, 8, 10] GM [1, 2, 2] neg [2, 1, 0] worst [-12.62, -10.0, 2.5] | yrs4 0 P4 0.0 | peers 0/18 | -
+AM {"T": 3.0, "add": "always", "budget": 8.0, "hold": 60}                 | n 56 G  0.54 WR  66.1 S [5, 5, 8] GM [5, 5, 8] neg [4, 4, 2] worst [-8.37, -8.0, -8.0] | yrs4 1 P4 0.1555 | peers 2/18 | -
+AM {"T": 3.0, "add": "always", "budget": 8.0, "hold": 30}                 | n 56 G  0.39 WR  64.3 S [5, 5, 7] GM [5, 5, 7] neg [4, 4, 3] worst [-8.37, -8.0, -8.0] | yrs4 0 P4 0.07 | peers 1/18 | -
+AM {"T": 2.5, "add": "always", "budget": 8.0, "hold": 60}                 | n 56 G  0.65 WR  73.2 S [7, 5, 8] GM [1, 1, 3] neg [2, 4, 2] worst [-8.37, -8.0, -8.0] | yrs4 0 P4 0.0 | peers 0/18 | -
+AM {"T": 2.5, "add": "always", "budget": 8.0, "hold": 30}                 | n 56 G  0.65 WR  73.2 S [7, 5, 8] GM [1, 1, 3] neg [2, 4, 2] worst [-8.37, -8.0, -8.0] | yrs4 0 P4 0.0 | peers 0/18 | -
+AM {"T": 3.0, "add": "strength", "budget": 8.0, "hold": 60}               | n 44 G  1.28 WR  79.5 S [6, 6, 10] GM [4, 4, 4] neg [3, 3, 0] worst [-8.0, -8.0, 3.0] | yrs4 0 P4 0.0088 | peers 0/18 | -
+AM {"T": 3.0, "add": "strength", "budget": 8.0, "hold": 30}               | n 44 G  1.10 WR  77.3 S [6, 6, 9] GM [4, 4, 4] neg [3, 3, 1] worst [-8.0, -8.0, -5.29] | yrs4 0 P4 0.0088 | peers 0/18 | -
+AM {"T": 2.5, "add": "strength", "budget": 8.0, "hold": 60}               | n 44 G  1.15 WR  84.1 S [7, 6, 10] GM [1, 1, 2] neg [2, 3, 0] worst [-8.0, -8.0, 2.5] | yrs4 0 P4 0.0 | peers 0/18 | -
+AM {"T": 2.5, "add": "strength", "budget": 8.0, "hold": 30}               | n 44 G  1.15 WR  84.1 S [7, 6, 10] GM [1, 1, 2] neg [2, 3, 0] worst [-8.0, -8.0, 2.5] | yrs4 0 P4 0.0 | peers 0/18 | -
+PBO {'pbo': 0.8429, 'combinations': 70, 'configurations': 16, 'months': 32, 'logit_median': -0.738} | RC {'best': '{"T": 3.0, "add": "strength", "budget": 10.0, "hold": 60}', 'best_mean_monthly': 2.286, 'p_value': np.float64(0.0415), 'configurations': 16}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 8, 'best_p4': 0.1555, 'Z_p4': 0.5617, 'pbo': 0.8429}

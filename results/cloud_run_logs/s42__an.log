@@ -1,0 +1,19 @@
+bench ready (10s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+AN {"T": 3.0, "lock": true, "rebuy": "now", "start": "first"}             | n 42 G  1.29 WR  88.1 S [6, 8, 6] GM [3, 6, 5] neg [2, 1, 2] worst [-10.0, -10.0, -10.0] | yrs4 0 P4 0.0885 | peers 0/18 | -
+AN {"T": 3.0, "lock": true, "rebuy": "now", "start": "any"}               | n 44 G  1.36 WR  88.6 S [6, 8, 7] GM [3, 6, 6] neg [2, 1, 2] worst [-10.0, -10.0, -10.0] | yrs4 0 P4 0.1363 | peers 0/18 | -
+AN {"T": 3.0, "lock": false, "rebuy": "now", "start": "first"}            | n 54 G  0.99 WR  87.0 S [7, 5, 3] GM [5, 3, 1] neg [2, 2, 3] worst [-10.61, -12.85, -10.0] | yrs4 0 P4 0.0022 | peers 0/18 | -
+AN {"T": 3.0, "lock": false, "rebuy": "now", "start": "any"}              | n 65 G  0.90 WR  86.2 S [7, 5, 5] GM [4, 3, 3] neg [3, 3, 3] worst [-10.61, -12.85, -10.0] | yrs4 0 P4 0.0013 | peers 0/18 | -
+AN {"T": 3.5, "lock": true, "rebuy": "now", "start": "first"}             | n 41 G  0.88 WR  82.9 S [7, 7, 4] GM [4, 5, 3] neg [2, 2, 3] worst [-10.11, -10.0, -12.0] | yrs4 0 P4 0.0195 | peers 1/18 | -
+AN {"T": 3.5, "lock": true, "rebuy": "now", "start": "any"}               | n 44 G  1.05 WR  84.1 S [7, 7, 5] GM [4, 5, 5] neg [2, 2, 3] worst [-10.11, -10.0, -12.0] | yrs4 0 P4 0.025 | peers 1/18 | -
+AN {"T": 3.5, "lock": false, "rebuy": "now", "start": "first"}            | n 46 G  1.38 WR  87.0 S [6, 5, 2] GM [4, 3, 2] neg [1, 2, 3] worst [-10.0, -10.0, -10.67] | yrs4 0 P4 0.0037 | peers 0/18 | -
+AN {"T": 3.5, "lock": false, "rebuy": "now", "start": "any"}              | n 56 G  1.22 WR  85.7 S [6, 5, 4] GM [3, 3, 4] neg [2, 3, 3] worst [-10.28, -10.0, -10.67] | yrs4 0 P4 0.0018 | peers 0/18 | -
+AN {"T": 3.0, "lock": true, "rebuy": "confirm", "start": "first"}         | n 34 G  2.22 WR  94.1 S [8, 9, 6] GM [2, 4, 2] neg [1, 0, 1] worst [-10.0, 3.0, -10.0] | yrs4 0 P4 0.0 | peers 0/18 | -
+AN {"T": 3.0, "lock": true, "rebuy": "confirm", "start": "any"}           | n 39 G  1.56 WR  89.7 S [8, 8, 7] GM [3, 5, 2] neg [1, 1, 2] worst [-10.0, -10.0, -10.0] | yrs4 0 P4 0.0085 | peers 1/18 | -
+AN {"T": 3.0, "lock": false, "rebuy": "confirm", "start": "first"}        | n 38 G  2.36 WR  94.7 S [8, 9, 6] GM [2, 4, 2] neg [1, 0, 1] worst [-10.0, 3.0, -10.0] | yrs4 0 P4 0.0 | peers 0/18 | -
+AN {"T": 3.0, "lock": false, "rebuy": "confirm", "start": "any"}          | n 42 G  1.29 WR  88.1 S [8, 6, 6] GM [3, 3, 2] neg [1, 2, 2] worst [-10.0, -10.0, -10.0] | yrs4 0 P4 0.0022 | peers 0/18 | -
+AN {"T": 3.5, "lock": true, "rebuy": "confirm", "start": "first"}         | n 30 G  2.02 WR  90.0 S [8, 8, 4] GM [2, 3, 1] neg [1, 0, 2] worst [-10.0, 3.5, -12.0] | yrs4 0 P4 0.0 | peers 0/18 | -
+AN {"T": 3.5, "lock": true, "rebuy": "confirm", "start": "any"}           | n 38 G  1.89 WR  89.5 S [8, 8, 5] GM [3, 5, 3] neg [1, 1, 2] worst [-10.0, -10.0, -12.0] | yrs4 0 P4 0.0092 | peers 0/18 | -
+AN {"T": 3.5, "lock": false, "rebuy": "confirm", "start": "first"}        | n 33 G  2.21 WR  90.9 S [8, 8, 4] GM [2, 3, 1] neg [1, 0, 2] worst [-10.0, 3.5, -12.0] | yrs4 0 P4 0.0 | peers 0/18 | -
+AN {"T": 3.5, "lock": false, "rebuy": "confirm", "start": "any"}          | n 39 G  1.45 WR  87.2 S [8, 6, 5] GM [3, 3, 3] neg [1, 2, 2] worst [-10.0, -10.0, -12.0] | yrs4 0 P4 0.0027 | peers 0/18 | -
+PBO {'pbo': 0.7, 'combinations': 70, 'configurations': 16, 'months': 32, 'logit_median': -1.179} | RC {'best': '{"T": 3.0, "lock": false, "rebuy": "confirm", "start": "first"}', 'best_mean_monthly': 2.805, 'p_value': np.float64(0.04), 'configurations': 16}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 6, 'best_p4': 0.1363, 'Z_p4': 0.5617, 'pbo': 0.7}

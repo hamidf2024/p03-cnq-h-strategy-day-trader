@@ -1,0 +1,30 @@
+  TCN H20 trained in 28s
+TCN_H20                      H20 IC CNQ {2021: 0.28, 2022: 0.178, 2023: 0.166, 'all': 0.113} | passes 0 gateA 0 3g 4 4g 0 bestG 1.878 beatsRef 30
+   best: {'T': 3.0, 'buys': 'close+next1000', 'fam': 'F1', 'hold': 60, 'q': 0.5, 'stop': 15.0} n 64 G 1.878 WR 92.2 S [9, 10, 9] GM [9, 10, 9] neg [1, 2, 0] worst [-12.0, -30.09, 1.24]
+  TCN H5 trained in 30s
+TCN_H5                       H 5 IC CNQ {2021: 0.044, 2022: 0.096, 2023: 0.241, 'all': 0.065} | passes 0 gateA 0 3g 8 4g 0 bestG 2.405 beatsRef 30
+   best: {'T': 4.0, 'buys': 'next1000+next1300', 'fam': 'F1', 'hold': 60, 'q': 0.7, 'stop': 15.0} n 60 G 2.405 WR 90.0 S [9, 10, 8] GM [9, 10, 8] neg [0, 2, 1] worst [8.0, -30.6, -30.0]
+  NBEATS H20 trained in 7s
+NBEATS_H20                   H20 IC CNQ {2021: 0.516, 2022: -0.178, 2023: 0.197, 'all': 0.03} | passes 0 gateA 0 3g 4 4g 0 bestG 1.987 beatsRef 30
+   best: {'T': 4.0, 'buys': 'close+next1000', 'fam': 'F1', 'hold': 60, 'q': 0.5, 'stop': 15.0} n 58 G 1.987 WR 87.9 S [8, 9, 8] GM [8, 8, 8] neg [0, 2, 2] worst [8.0, -30.09, -30.19]
+  NBEATS H5 trained in 6s
+NBEATS_H5                    H 5 IC CNQ {2021: 0.184, 2022: -0.157, 2023: 0.011, 'all': -0.019} | passes 0 gateA 0 3g 4 4g 0 bestG 2.194 beatsRef 28
+   best: {'T': 4.0, 'buys': 'next1000+next1300', 'fam': 'F1', 'hold': 60, 'q': 0.5, 'stop': 15.0} n 64 G 2.194 WR 90.6 S [9, 11, 9] GM [9, 11, 9] neg [1, 1, 1] worst [-30.0, -31.5, -30.0]
+  NHITS H20 trained in 5s
+NHITS_H20                    H20 IC CNQ {2021: 0.433, 2022: -0.142, 2023: 0.079, 'all': 0.1} | passes 0 gateA 0 3g 4 4g 0 bestG 2.004 beatsRef 6
+   best: {'T': 4.0, 'buys': 'close+next1000', 'fam': 'F1', 'hold': 60, 'q': 0.5, 'stop': 15.0} n 58 G 2.004 WR 87.9 S [9, 8, 8] GM [9, 8, 7] neg [0, 2, 2] worst [8.0, -30.09, -30.19]
+  NHITS H5 trained in 7s
+NHITS_H5                     H 5 IC CNQ {2021: 0.171, 2022: -0.045, 2023: -0.058, 'all': 0.018} | passes 0 gateA 0 3g 4 4g 0 bestG 2.073 beatsRef 27
+   best: {'T': 4.0, 'buys': 'next1000+next1300', 'fam': 'F1', 'hold': 60, 'q': 0.5, 'stop': 15.0} n 62 G 1.847 WR 88.7 S [9, 10, 7] GM [9, 10, 7] neg [1, 2, 1] worst [-30.0, -31.5, -30.0]
+  PatchTST H20 trained in 238s
+PatchTST_H20                 H20 IC CNQ {2021: 0.334, 2022: -0.125, 2023: 0.189, 'all': 0.064} | passes 0 gateA 0 3g 0 4g 0 bestG 1.944 beatsRef 28
+   best: {'T': 4.0, 'buys': 'next1000+next1300', 'fam': 'F1', 'hold': 60, 'q': 0.7, 'stop': 15.0} n 52 G 1.944 WR 88.5 S [8, 7, 7] GM [8, 7, 7] neg [0, 1, 2] worst [8.0, -30.6, -30.0]
+  PatchTST H5 trained in 207s
+PatchTST_H5                  H 5 IC CNQ {2021: 0.095, 2022: -0.118, 2023: 0.062, 'all': -0.03} | passes 0 gateA 0 3g 2 4g 0 bestG 2.158 beatsRef 27
+   best: {'T': 4.0, 'buys': 'next1000+next1300', 'fam': 'F1', 'hold': 60, 'q': 0.5, 'stop': 15.0} n 60 G 1.046 WR 85.0 S [8, 10, 7] GM [8, 10, 7] neg [2, 2, 1] worst [-33.86, -31.5, -30.0]
+  TFT H20 trained in 307s
+TFT_H20                      H20 IC CNQ {2021: 0.064, 2022: 0.231, 2023: -0.204, 'all': 0.041} | passes 0 gateA 0 3g 4 4g 0 bestG 2.004 beatsRef 29
+   best: {'T': 4.0, 'buys': 'close+next1000', 'fam': 'F1', 'hold': 60, 'q': 0.5, 'stop': 15.0} n 64 G 1.8 WR 85.9 S [8, 11, 9] GM [8, 10, 8] neg [2, 1, 1] worst [-32.29, -30.09, -11.0]
+  TFT H5 trained in 313s
+TFT_H5                       H 5 IC CNQ {2021: 0.079, 2022: -0.019, 2023: 0.115, 'all': 0.019} | passes 0 gateA 0 3g 8 4g 0 bestG 2.508 beatsRef 34
+   best: {'T': 4.0, 'buys': 'close+next1000', 'fam': 'F1', 'hold': 60, 'q': 0.7, 'stop': 15.0} n 60 G 2.508 WR 91.7 S [9, 11, 7] GM [9, 11, 7] neg [1, 1, 1] worst [-30.0, -30.0, -11.0]

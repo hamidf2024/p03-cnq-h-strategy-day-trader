@@ -1,0 +1,15 @@
+TE done CNQ 0 s
+TE done SU 0 s
+TE done CVE 0 s
+TE done IMO 1 s
+TE done XOM 1 s
+TE done CVX 1 s
+TEX rank IC {'CNQ': {2021: 0.252, 2022: 0.078, 2023: 0.236, 'all': 0.151}, 'all six': {2021: 0.231, 2022: 0.035, 2023: 0.132, 'all': 0.1}} | reference CNQ 0.166, six 0.109 | {'settings': 40, 'passes': 0, 'gate_A': 0, 'level1_three_goals': 4, 'level1_four_goals': 0, 'beats_reference': 25, 'best_G': 1.748, 'fewest_losing_months_worst_year': 1, 'best_F1_G': 1.748, 'best_F2_G': 0.297}
+(1.748, 'TEX', '{"T": 4.0, "buys": "close+next1000", "fam": "F1", "hold": 60, "q": 0.5, "stop": 15.0}', 87.1, [8, 10, 8], [8, 9, 8], [1, 2, 2], [-30.0, -30.09, -11.0], 1.709, True)
+(1.662, 'TEX', '{"T": 3.0, "buys": "next1000+next1300", "fam": "F1", "hold": 60, "q": 0.5, "stop": 15.0}', 91.9, [8, 11, 9], [8, 11, 9], [1, 1, 1], [-30.0, -31.5, -12.0], 1.577, True)
+(1.637, 'TEX', '{"T": 3.0, "buys": "close+next1000", "fam": "F1", "hold": 60, "q": 0.5, "stop": 15.0}', 91.9, [8, 10, 10], [8, 10, 10], [1, 2, 0], [-30.0, -30.09, 6.0], 1.584, True)
+(1.621, 'TEX', '{"T": 4.0, "buys": "close+next1000", "fam": "F1", "hold": 60, "q": 0.7, "stop": 15.0}', 87.5, [6, 6, 8], [6, 6, 8], [1, 2, 1], [-30.0, -30.0, -11.0], 1.285, False)
+(1.541, 'TEX', '{"T": 3.0, "buys": "close+next1000", "fam": "F1", "hold": 60, "q": 0.7, "stop": 15.0}', 91.7, [6, 6, 9], [6, 6, 9], [1, 2, 0], [-30.0, -12.0, 6.0], 1.271, False)
+fewest losing months: [(1, 31.13, 'TEX', '{"T": 3.0, "buys": "next1000+next1300", "fam": "F1", "hold": 60, "q": 0.7, "stop": 15.0}', 1.195, [6, 7, 8]), (1, 31.5, 'TEX', '{"T": 3.0, "buys": "next1000+next1300", "fam": "F1", "hold": 60, "q": 0.5, "stop": 15.0}', 1.662, [8, 11, 9]), (2, 30.0, 'TEX', '{"T": 3.0, "buys": "close+next1000", "fam": "F1", "hold": 60, "q": 0.7, "stop": 15.0}', 1.541, [6, 6, 9])]
+best with level 1 on G, WR and S: [(1.748, 'TEX', '{"T": 4.0, "buys": "close+next1000", "fam": "F1", "hold": 60, "q": 0.5, "stop": 15.0}', [8, 10, 8], [8, 9, 8], [1, 2, 2], [-30.0, -30.09, -11.0]), (1.662, 'TEX', '{"T": 3.0, "buys": "next1000+next1300", "fam": "F1", "hold": 60, "q": 0.5, "stop": 15.0}', [8, 11, 9], [8, 11, 9], [1, 1, 1], [-30.0, -31.5, -12.0]), (1.637, 'TEX', '{"T": 3.0, "buys": "close+next1000", "fam": "F1", "hold": 60, "q": 0.5, "stop": 15.0}', [8, 10, 10], [8, 10, 10], [1, 2, 0], [-30.0, -30.09, 6.0])]
+PASSERS: none | time 4 s

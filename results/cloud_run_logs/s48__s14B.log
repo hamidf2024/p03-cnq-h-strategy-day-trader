@@ -1,0 +1,6 @@
+old features 57 | new features 51 | rows 4320
+new-feature coverage 2021-2023 (lowest five): {'mkt_res20': 0.569, 'mkt_res5': 0.569, 'mkt_beta': 0.773, 'crack5': 0.992, 'crack20': 0.992}
+H= 5 all six  OLD {2021: 0.095, 2022: -0.031, 2023: -0.036, 'all': 0.028, 'top_minus_bottom_pct': 0.06} | NEW {2021: 0.072, 2022: -0.031, 2023: 0.165, 'all': 0.054, 'top_minus_bottom_pct': 0.76}
+H=20 all six  OLD {2021: 0.234, 2022: 0.106, 2023: -0.061, 'all': 0.051, 'top_minus_bottom_pct': 3.37} | NEW {2021: 0.236, 2022: 0.163, 2023: 0.165, 'all': 0.143, 'top_minus_bottom_pct': 4.76}
+share of model importance from the new features: {5: 0.656, 20: 0.548}
+top features, 20-session model, 2023 fold: [('oil_beta', 92.6), ('credit20', 86.2), ('mkt_beta', 83.4), ('peer_beta', 71.8), ('crack20', 62.6), ('r60', 56.0), ('brent_z60', 55.8), ('svc20', 52.6), ('vol20', 50.2), ('rsi14', 47.2)]

@@ -1,0 +1,19 @@
+bench ready (10s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+AO {"T": 3.0, "W": 5, "lock": true, "p": 2.0, "rebuy": "pullback", "start | n 41 G  1.65 WR  90.2 S [8, 8, 7] GM [5, 6, 2] neg [1, 1, 2] worst [-10.0, -10.0, -12.82] | yrs4 0 P4 0.068 | peers 0/18 | -
+AO {"T": 3.0, "W": 5, "lock": false, "p": 2.0, "rebuy": "pullback", "star | n 55 G  1.43 WR  89.1 S [7, 6, 6] GM [4, 4, 2] neg [2, 1, 2] worst [-10.64, -10.0, -12.82] | yrs4 0 P4 0.0037 | peers 0/18 | -
+AO {"T": 3.5, "W": 5, "lock": true, "p": 2.0, "rebuy": "pullback", "start | n 39 G  1.69 WR  87.2 S [7, 8, 7] GM [3, 6, 2] neg [2, 1, 2] worst [-10.64, -10.0, -12.0] | yrs4 0 P4 0.016 | peers 0/18 | -
+AO {"T": 3.5, "W": 5, "lock": false, "p": 2.0, "rebuy": "pullback", "star | n 47 G  1.59 WR  87.2 S [7, 6, 7] GM [3, 4, 2] neg [2, 1, 2] worst [-10.64, -10.0, -12.0] | yrs4 0 P4 0.0018 | peers 0/18 | -
+AO {"T": 3.0, "W": 10, "lock": true, "p": 2.0, "rebuy": "pullback", "star | n 42 G  1.78 WR  90.5 S [8, 9, 7] GM [5, 7, 2] neg [1, 1, 2] worst [-10.0, -10.0, -12.82] | yrs4 0 P4 0.1222 | peers 1/18 | -
+AO {"T": 3.0, "W": 10, "lock": false, "p": 2.0, "rebuy": "pullback", "sta | n 66 G  1.62 WR  89.4 S [7, 7, 8] GM [4, 5, 2] neg [2, 2, 2] worst [-10.64, -5.32, -12.82] | yrs4 0 P4 0.0105 | peers 0/18 | -
+AO {"T": 3.5, "W": 10, "lock": true, "p": 2.0, "rebuy": "pullback", "star | n 43 G  2.14 WR  88.4 S [7, 9, 8] GM [3, 7, 4] neg [2, 0, 3] worst [-10.64, 3.5, -12.0] | yrs4 0 P4 0.061 | peers 1/18 | -
+AO {"T": 3.5, "W": 10, "lock": false, "p": 2.0, "rebuy": "pullback", "sta | n 55 G  1.82 WR  87.3 S [7, 7, 8] GM [3, 5, 4] neg [2, 2, 3] worst [-10.64, -12.36, -12.0] | yrs4 0 P4 0.013 | peers 0/18 | -
+AO {"T": 3.0, "W": 5, "lock": true, "p": 3.0, "rebuy": "pullback", "start | n 41 G  1.65 WR  90.2 S [8, 8, 7] GM [5, 6, 2] neg [1, 1, 2] worst [-10.0, -10.0, -11.92] | yrs4 0 P4 0.0658 | peers 1/18 | -
+AO {"T": 3.0, "W": 5, "lock": false, "p": 3.0, "rebuy": "pullback", "star | n 50 G  1.56 WR  90.0 S [8, 6, 7] GM [4, 4, 3] neg [1, 2, 2] worst [-10.0, -10.0, -11.92] | yrs4 0 P4 0.0155 | peers 0/18 | -
+AO {"T": 3.5, "W": 5, "lock": true, "p": 3.0, "rebuy": "pullback", "start | n 39 G  1.71 WR  87.2 S [7, 8, 7] GM [3, 6, 2] neg [2, 1, 2] worst [-10.48, -10.0, -12.0] | yrs4 0 P4 0.016 | peers 0/18 | -
+AO {"T": 3.5, "W": 5, "lock": false, "p": 3.0, "rebuy": "pullback", "star | n 52 G  1.81 WR  88.5 S [7, 6, 7] GM [3, 5, 2] neg [2, 1, 2] worst [-10.48, -10.0, -12.0] | yrs4 0 P4 0.0043 | peers 0/18 | -
+AO {"T": 3.0, "W": 10, "lock": true, "p": 3.0, "rebuy": "pullback", "star | n 42 G  1.75 WR  90.5 S [8, 9, 7] GM [5, 7, 2] neg [1, 1, 2] worst [-10.0, -10.69, -11.92] | yrs4 0 P4 0.065 | peers 2/18 | -
+AO {"T": 3.0, "W": 10, "lock": false, "p": 3.0, "rebuy": "pullback", "sta | n 54 G  1.71 WR  90.7 S [8, 7, 7] GM [4, 5, 3] neg [1, 2, 2] worst [-10.0, -10.89, -11.92] | yrs4 0 P4 0.0295 | peers 0/18 | -
+AO {"T": 3.5, "W": 10, "lock": true, "p": 3.0, "rebuy": "pullback", "star | n 40 G  1.80 WR  87.5 S [7, 9, 7] GM [3, 7, 2] neg [2, 1, 2] worst [-10.48, -11.32, -12.0] | yrs4 0 P4 0.0125 | peers 1/18 | -
+AO {"T": 3.5, "W": 10, "lock": false, "p": 3.0, "rebuy": "pullback", "sta | n 55 G  1.96 WR  89.1 S [7, 8, 7] GM [3, 6, 2] neg [2, 2, 2] worst [-10.48, -11.32, -12.0] | yrs4 0 P4 0.007 | peers 0/18 | -
+PBO {'pbo': 0.5714, 'combinations': 70, 'configurations': 16, 'months': 32, 'logit_median': -0.236} | RC {'best': '{"T": 3.5, "W": 10, "lock": false, "p": 3.0, "rebuy": "pullback", "start": "any"}', 'best_mean_monthly': 3.368, 'p_value': np.float64(0.005), 'configurations': 16}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 0, 'best_p4': 0.1222, 'Z_p4': 0.5617, 'pbo': 0.5714}

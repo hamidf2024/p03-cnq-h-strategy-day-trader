@@ -1,0 +1,20 @@
+bench ready (8s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+symbols 26 days 863
+AW {"W": 60, "measure": "level", "q": 0.5, "safe": "AT"}      | n 118 G  2.27 WR  93.2 S [8, 10, 9] GM [7, 9, 9] neg [2, 2, 0] worst [-10.0, -10.0, 0.06] | P4 0.7915 | safe months 12 jul21 safe | BCE
+AW {"W": 60, "measure": "level", "q": 0.5, "safe": "none"}    | n 95 G  2.57 WR  95.8 S [5, 4, 9] GM [5, 4, 9] neg [1, 0, 0] worst [-6.28, 15.0, 0.06] | P4 0.3902 | safe months 12 jul21 safe | B
+AW {"W": 60, "measure": "level", "q": 0.7, "safe": "AT"}      | n 124 G  2.31 WR  93.5 S [8, 10, 9] GM [7, 10, 9] neg [2, 2, 0] worst [-10.0, -10.0, 0.06] | P4 0.8153 | safe months 10 jul21 safe | BCDE
+AW {"W": 60, "measure": "level", "q": 0.7, "safe": "none"}    | n 104 G  2.61 WR  96.2 S [6, 5, 9] GM [6, 5, 9] neg [1, 0, 0] worst [-6.28, 15.0, 0.06] | P4 0.5265 | safe months 10 jul21 safe | B
+AW {"W": 60, "measure": "shift", "q": 0.5, "safe": "AT"}      | n 127 G  1.86 WR  91.3 S [8, 10, 9] GM [7, 9, 9] neg [2, 2, 0] worst [-57.0, -10.0, 0.06] | P4 0.6005 | safe months 9 jul21 bold | BE
+AW {"W": 60, "measure": "shift", "q": 0.5, "safe": "none"}    | n 109 G  1.96 WR  92.7 S [7, 4, 9] GM [7, 4, 9] neg [2, 0, 0] worst [-57.0, 15.0, 0.06] | P4 0.3668 | safe months 9 jul21 bold | B
+AW {"W": 60, "measure": "shift", "q": 0.7, "safe": "AT"}      | n 137 G  2.04 WR  92.7 S [8, 11, 9] GM [7, 11, 9] neg [2, 1, 0] worst [-57.0, -10.0, 0.06] | P4 0.6595 | safe months 6 jul21 bold | BCE
+AW {"W": 60, "measure": "shift", "q": 0.7, "safe": "none"}    | n 124 G  2.10 WR  93.5 S [7, 7, 9] GM [7, 7, 9] neg [2, 0, 0] worst [-57.0, 15.0, 0.06] | P4 0.5162 | safe months 6 jul21 bold | B
+AW {"W": 120, "measure": "level", "q": 0.5, "safe": "AT"}     | n 115 G  1.74 WR  90.4 S [7, 11, 9] GM [6, 10, 9] neg [3, 1, 0] worst [-57.0, -10.0, 0.06] | P4 0.645 | safe months 13 jul21 bold | CE
+AW {"W": 120, "measure": "level", "q": 0.5, "safe": "none"}   | n 89 G  1.73 WR  91.0 S [3, 4, 9] GM [3, 4, 9] neg [2, 0, 0] worst [-57.0, 15.0, 0.06] | P4 0.2273 | safe months 13 jul21 bold | -
+AW {"W": 120, "measure": "level", "q": 0.7, "safe": "AT"}     | n 127 G  1.86 WR  91.3 S [7, 11, 9] GM [6, 10, 9] neg [3, 1, 0] worst [-57.0, -10.0, 0.06] | P4 0.645 | safe months 8 jul21 bold | CE
+AW {"W": 120, "measure": "level", "q": 0.7, "safe": "none"}   | n 112 G  2.00 WR  92.9 S [5, 7, 9] GM [5, 7, 9] neg [2, 0, 0] worst [-57.0, 9.04, 0.06] | P4 0.4592 | safe months 8 jul21 bold | -
+AW {"W": 120, "measure": "shift", "q": 0.5, "safe": "AT"}     | n 131 G  1.89 WR  91.6 S [8, 10, 9] GM [8, 9, 9] neg [2, 2, 0] worst [-57.0, -10.0, 0.06] | P4 0.6072 | safe months 6 jul21 bold | BE
+AW {"W": 120, "measure": "shift", "q": 0.5, "safe": "none"}   | n 119 G  2.07 WR  93.3 S [8, 6, 9] GM [8, 6, 9] neg [2, 0, 0] worst [-57.0, 6.0, 0.06] | P4 0.4875 | safe months 6 jul21 bold | B
+AW {"W": 120, "measure": "shift", "q": 0.7, "safe": "AT"}     | n 136 G  2.03 WR  92.6 S [8, 11, 9] GM [8, 10, 9] neg [2, 1, 0] worst [-57.0, -10.0, 0.06] | P4 0.6552 | safe months 4 jul21 bold | BCE
+AW {"W": 120, "measure": "shift", "q": 0.7, "safe": "none"}   | n 127 G  2.12 WR  93.7 S [8, 8, 9] GM [8, 8, 9] neg [2, 0, 0] worst [-57.0, 6.0, 0.06] | P4 0.5827 | safe months 4 jul21 bold | BE
+PBO {'pbo': 0.7, 'combinations': 70, 'configurations': 16, 'months': 32, 'logit_median': -0.418} | RC {'best': '{"W": 60, "measure": "level", "q": 0.7, "safe": "AT"}', 'best_mean_monthly': 8.946, 'p_value': np.float64(0.0), 'configurations': 16}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 9, 'floor_all_years': 4, 'best_p4': 0.8153, 'Z_p4': 0.5617, 'pbo': 0.7}

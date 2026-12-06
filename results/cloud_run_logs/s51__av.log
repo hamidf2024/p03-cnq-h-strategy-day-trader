@@ -1,0 +1,20 @@
+bench ready (8s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+experts {'Z': {'n': 56, 'G': 2.129, 'p_all_four': 0.5617}, 'AQ': {'n': 143, 'G': 2.238, 'p_all_four': 0.6675}, 'AT': {'n': 60, 'G': 1.479, 'p_all_four': 0.3225}, 'AS': {'n': 55, 'G': 1.494, 'p_all_four': 0.3015}}
+AV {"eta": 0.5, "experts": "all4", "memory": "all", "score": "goal"}  | n 105 G  2.13 WR  93.3 S [8, 11, 9] GM [7, 10, 9] neg [2, 1, 0] worst [-30.0, -10.0, 0.06] | P4 0.5685 | months {'AQ': 17, 'AS': 10, 'Z': 5} | BE
+AV {"eta": 0.5, "experts": "AQ_AT", "memory": "all", "score": "goal"} | n 138 G  2.21 WR  94.2 S [8, 12, 9] GM [7, 11, 9] neg [2, 0, 0] worst [-57.0, 3.0, 0.06] | P4 0.6667 | months {'AQ': 30, 'AT': 2} | BCE
+AV {"eta": 0.5, "experts": "all4", "memory": 12, "score": "goal"}     | n 97 G  2.14 WR  93.8 S [8, 11, 9] GM [7, 10, 9] neg [2, 1, 0] worst [-30.0, -10.0, 0.06] | P4 0.5685 | months {'AQ': 14, 'AS': 10, 'Z': 8} | BE
+AV {"eta": 0.5, "experts": "AQ_AT", "memory": 12, "score": "goal"}    | n 135 G  2.19 WR  94.1 S [8, 12, 9] GM [7, 11, 9] neg [2, 0, 0] worst [-57.0, 3.0, 0.06] | P4 0.6667 | months {'AQ': 28, 'AT': 4} | BCE
+AV {"eta": 0.5, "experts": "all4", "memory": "all", "score": "raw"}   | n 132 G  2.17 WR  93.9 S [8, 12, 9] GM [7, 11, 9] neg [2, 0, 0] worst [-57.0, 3.0, 0.06] | P4 0.6667 | months {'AQ': 27, 'Z': 3, 'AS': 2} | CE
+AV {"eta": 0.5, "experts": "AQ_AT", "memory": "all", "score": "raw"}  | n 140 G  2.22 WR  94.3 S [8, 12, 9] GM [8, 11, 9] neg [2, 0, 0] worst [-57.0, 3.0, 0.06] | P4 0.6675 | months {'AQ': 31, 'AT': 1} | BCE
+AV {"eta": 0.5, "experts": "all4", "memory": 12, "score": "raw"}      | n 132 G  2.17 WR  93.9 S [8, 12, 9] GM [7, 11, 9] neg [2, 0, 0] worst [-57.0, 3.0, 0.06] | P4 0.6667 | months {'AQ': 27, 'Z': 3, 'AS': 2} | CE
+AV {"eta": 0.5, "experts": "AQ_AT", "memory": 12, "score": "raw"}     | n 140 G  2.22 WR  94.3 S [8, 12, 9] GM [8, 11, 9] neg [2, 0, 0] worst [-57.0, 3.0, 0.06] | P4 0.6675 | months {'AQ': 31, 'AT': 1} | BCE
+AV {"eta": 2.0, "experts": "all4", "memory": "all", "score": "goal"}  | n 105 G  2.13 WR  93.3 S [8, 11, 9] GM [7, 10, 9] neg [2, 1, 0] worst [-30.0, -10.0, 0.06] | P4 0.5685 | months {'AQ': 17, 'AS': 10, 'Z': 5} | BE
+AV {"eta": 2.0, "experts": "AQ_AT", "memory": "all", "score": "goal"} | n 138 G  2.21 WR  94.2 S [8, 12, 9] GM [7, 11, 9] neg [2, 0, 0] worst [-57.0, 3.0, 0.06] | P4 0.6667 | months {'AQ': 30, 'AT': 2} | BCE
+AV {"eta": 2.0, "experts": "all4", "memory": 12, "score": "goal"}     | n 97 G  2.14 WR  93.8 S [8, 11, 9] GM [7, 10, 9] neg [2, 1, 0] worst [-30.0, -10.0, 0.06] | P4 0.5685 | months {'AQ': 14, 'AS': 10, 'Z': 8} | BE
+AV {"eta": 2.0, "experts": "AQ_AT", "memory": 12, "score": "goal"}    | n 135 G  2.19 WR  94.1 S [8, 12, 9] GM [7, 11, 9] neg [2, 0, 0] worst [-57.0, 3.0, 0.06] | P4 0.6667 | months {'AQ': 28, 'AT': 4} | BCE
+AV {"eta": 2.0, "experts": "all4", "memory": "all", "score": "raw"}   | n 132 G  2.17 WR  93.9 S [8, 12, 9] GM [7, 11, 9] neg [2, 0, 0] worst [-57.0, 3.0, 0.06] | P4 0.6667 | months {'AQ': 27, 'Z': 3, 'AS': 2} | CE
+AV {"eta": 2.0, "experts": "AQ_AT", "memory": "all", "score": "raw"}  | n 140 G  2.22 WR  94.3 S [8, 12, 9] GM [8, 11, 9] neg [2, 0, 0] worst [-57.0, 3.0, 0.06] | P4 0.6675 | months {'AQ': 31, 'AT': 1} | BCE
+AV {"eta": 2.0, "experts": "all4", "memory": 12, "score": "raw"}      | n 132 G  2.17 WR  93.9 S [8, 12, 9] GM [7, 11, 9] neg [2, 0, 0] worst [-57.0, 3.0, 0.06] | P4 0.6667 | months {'AQ': 27, 'Z': 3, 'AS': 2} | CE
+AV {"eta": 2.0, "experts": "AQ_AT", "memory": 12, "score": "raw"}     | n 140 G  2.22 WR  94.3 S [8, 12, 9] GM [8, 11, 9] neg [2, 0, 0] worst [-57.0, 3.0, 0.06] | P4 0.6675 | months {'AQ': 31, 'AT': 1} | BCE
+PBO {'pbo': 0.2143, 'combinations': 70, 'configurations': 16, 'months': 32, 'logit_median': 0.738} | RC {'best': '{"eta": 0.5, "experts": "AQ_AT", "memory": "all", "score": "raw"}', 'best_mean_monthly': 9.73, 'p_value': np.float64(0.0), 'configurations': 16}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 16, 'floor_all_years': 0, 'best_p4': 0.6675, 'Z_p4': 0.5617, 'pbo': 0.2143}
