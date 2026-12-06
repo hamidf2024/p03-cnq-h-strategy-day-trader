@@ -1,0 +1,51 @@
+started 2026-12-03 13:41:09
+{
+ "macos": "ProductName:\t\tmacOS\nProductVersion:\t\t15.7.9\nBuildVersion:\t\t24G830",
+ "chip": "Apple M3 Pro",
+ "model": "Mac15,6",
+ "ncpu": "11",
+ "perf_cores": "5",
+ "eff_cores": "6",
+ "mem_bytes": "19327352832",
+ "gpu": "Chipset Model: Apple M3 Pro\n      Total Number of Cores: 14\n      Metal Support: Metal 3",
+ "python": "3.14.7 (v3.14.7:823f0323ee6, Aug  5 2026, 07:07:01) [Clang 21.0.0 (clang-2100.1.1.101)]",
+ "platform": "macOS-15.7.9-arm64-arm-64bit-Mach-O",
+ "numpy": "2.5.5",
+ "torch": "2.15.0",
+ "pandas": "3.1.2",
+ "sklearn": "1.9.1",
+ "mps": true,
+ "mps_built": true,
+ "torch_threads": 5,
+ "blas": "{'name': 'accelerate', 'found': True, 'version': 'unknown', 'detection method': 'system', 'include directory': 'unknown', 'lib directory': 'unknown', 'openblas configuration': 'unknown', 'pc file directory': 'unknown'}",
+ "mps_float16": "ok",
+ "mps_bfloat16": "ok",
+ "mps_float32": "ok",
+ "mps_float64": "FAIL: Cannot convert a MPS Tensor to float64 dtype as the MPS framework doesn't suppor",
+ "mps_ops": {
+  "linalg.cholesky": "ok",
+  "linalg.eigh": "ok (warn: linalg.eigh: matrix too large to stage in MPS threadgroup me)",
+  "linalg.svd": "ok (warn: linalg.svd: matrix too large to stage in MPS threadgroup mem)",
+  "linalg.solve": "ok",
+  "cumsum": "ok",
+  "logcumsumexp": "ok",
+  "cummax": "ok",
+  "sort": "ok",
+  "quantile": "ok",
+  "searchsorted": "ok",
+  "fft": "ok",
+  "scatter_add": "ok",
+  "lgamma": "ok",
+  "cdist": "ok",
+  "matrix_exp": "ok"
+ },
+ "timings_s": {
+  "matmul4096_cpu": 0.105,
+  "mc_paths_cumsum_cummin_cpu": 0.3761,
+  "matmul4096_mps": 0.0327,
+  "mc_paths_cumsum_cummin_mps": 0.0209,
+  "mc_float32_mps_vs_float64_cpu_rel_err": 1.7459869305368906e-07
+ }
+}
+
+finished 2026-12-03 13:41:27 exit 0

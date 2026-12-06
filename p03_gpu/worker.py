@@ -1,15 +1,15 @@
 """
 Project 3 GPU worker (runs in macOS, started automatically at login by launchd).
-Every 10 seconds it looks for job scripts in ~/Documents/p03_gpu/jobs/*.py, runs each one once with this folder's
+Every 10 seconds it looks for job scripts in p03_gpu/jobs/*.py (this folder, inside the project clone), runs each one once with this folder's
 Python environment (PyTorch with Apple's Metal GPU, device "mps"), from the project folder, and writes
 results/<job>.log (output) and results/<job>.done (exit code). The job file is then moved to jobs/done/.
 Only .py files in jobs/ are run; nothing else on the computer is touched. status.json shows that the worker is alive
 and whether the GPU is available.
 """
 import json, os, shutil, subprocess, sys, time
-HOME = os.path.expanduser('~'); BASE = os.path.join(HOME, 'Documents', 'p03_gpu')
+BASE = os.path.dirname(os.path.abspath(__file__))   # <project>/p03_gpu (moved into the project clone, 2026-12-06)
 JOBS, DONE, RES = (os.path.join(BASE, x) for x in ('jobs', os.path.join('jobs', 'done'), 'results'))
-PROJECT = os.path.join(HOME, 'Documents', 'GitHub', 'p03-cnq-h-strategy-day-trader')
+PROJECT = os.path.dirname(BASE)
 PY = sys.executable
 
 
@@ -25,6 +25,7 @@ def status():
 
 while True:
     status()
+    os.makedirs(DONE, exist_ok=True)
     for name in sorted(os.listdir(JOBS)):
         path = os.path.join(JOBS, name)
         if not name.endswith('.py') or not os.path.isfile(path):

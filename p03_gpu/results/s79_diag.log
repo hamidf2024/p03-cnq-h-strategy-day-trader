@@ -1,0 +1,35 @@
+started 2026-12-03 16:18:23
+16:18:29 world 1587 sessions; {'close+next1000': 331, 'next1000+next1300': 331} pseudo 8988
+16:18:29 world79 events {'close+next1000': 343, 'next1000+next1300': 343}
+only in frozen [('2022-01-21', '2022-01-21', '16:00', 3.0), ('2022-01-21', '2022-01-24', '10:00', 3.0), ('2022-05-03', '2022-05-03', '16:00', 3.761755), ('2022-05-03', '2022-05-04', '10:00', 3.0)]
+only in full [('2022-01-21', '2022-01-21', '16:00', -2.952756), ('2022-01-21', '2022-01-24', '10:00', -0.323494), ('2022-05-03', '2022-05-03', '16:00', 2.915361), ('2022-05-03', '2022-05-04', '10:00', 1.483771)]
+2021-03-25 {'max_score': 1.0604, 'tau': 1.414, 'withhold': False, 'exit': None}
+2021-04-05 {'max_score': 1.0466, 'tau': 1.414, 'withhold': False, 'exit': None}
+2021-05-20 {'max_score': 0.9596, 'tau': 1.414, 'withhold': False, 'exit': None}
+2021-06-29 {'max_score': 1.6857, 'tau': 1.414, 'withhold': False, 'exit': '2021-07-01 s12'}
+2021-07-02 {'max_score': 1.5034, 'tau': 1.4824, 'withhold': False, 'exit': '2021-07-07 s12'}
+2021-08-02 {'max_score': 0.6784, 'tau': 1.4824, 'withhold': False, 'exit': None}
+2021-09-01 {'max_score': 0.6159, 'tau': 1.4824, 'withhold': False, 'exit': None}
+2021-11-11 {'max_score': 0.5712, 'tau': 1.4824, 'withhold': False, 'exit': None}
+2021-12-01 {'max_score': 0.9013, 'tau': 1.4824, 'withhold': False, 'exit': None}
+2022-01-21 {'max_score': 1.9648, 'tau': 1.8741, 'withhold': False, 'exit': '2022-01-24 s12'}
+2022-02-01 {'max_score': 1.0415, 'tau': 1.8741, 'withhold': False, 'exit': None}
+2022-03-03 {'max_score': 3.2749, 'tau': 1.8741, 'withhold': False, 'exit': '2022-03-07 s12'}
+2022-04-05 {'max_score': 1.1366, 'tau': 1.8741, 'withhold': False, 'exit': None}
+2022-05-03 {'max_score': 1.9172, 'tau': 1.8741, 'withhold': False, 'exit': '2022-05-04 s12'}
+2022-07-08 {'max_score': 0.7341, 'tau': 2.0252, 'withhold': False, 'exit': None}
+2022-08-03 {'max_score': 1.1494, 'tau': 2.0252, 'withhold': False, 'exit': None}
+2022-09-01 {'max_score': 1.0329, 'tau': 2.0252, 'withhold': False, 'exit': None}
+2022-12-23 {'max_score': 1.1866, 'tau': 2.0252, 'withhold': False, 'exit': None}
+2023-01-05 {'max_score': 1.6681, 'tau': 2.0246, 'withhold': False, 'exit': None}
+2023-02-16 {'max_score': 1.7957, 'tau': 2.0246, 'withhold': False, 'exit': None}
+2023-03-01 {'max_score': 0.7039, 'tau': 2.0246, 'withhold': False, 'exit': None}
+2023-04-25 {'max_score': 0.9971, 'tau': 2.0246, 'withhold': False, 'exit': None}
+2023-05-09 {'max_score': 0.7388, 'tau': 2.0246, 'withhold': False, 'exit': None}
+2023-06-01 {'max_score': 1.7659, 'tau': 2.0246, 'withhold': False, 'exit': None}
+2023-07-05 {'max_score': 2.1572, 'tau': 2.0258, 'withhold': False, 'exit': '2023-07-06 s12'}
+2023-08-01 {'max_score': 1.456, 'tau': 2.0258, 'withhold': False, 'exit': None}
+2023-09-11 {'max_score': 1.0614, 'tau': 2.0258, 'withhold': False, 'exit': None}
+2023-10-02 {'max_score': 1.9391, 'tau': 2.0258, 'withhold': False, 'exit': None}
+
+finished 2026-12-03 16:20:03 exit 0

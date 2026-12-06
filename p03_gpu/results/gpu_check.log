@@ -1,0 +1,6 @@
+started 2026-12-03 13:26:57
+torch 2.15.0 | mps available: True
+mps seconds for 20 matrix products (2048x2048): 0.083
+cpu seconds for 20 matrix products (2048x2048): 0.238
+
+finished 2026-12-03 13:26:59 exit 0

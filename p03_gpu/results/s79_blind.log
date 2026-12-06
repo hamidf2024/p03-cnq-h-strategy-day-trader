@@ -1,0 +1,14 @@
+started 2026-12-03 16:14:53
+16:14:59 world 1587 sessions; {'close+next1000': 331, 'next1000+next1300': 331} pseudo 8988
+16:14:59 world79 events {'close+next1000': 343, 'next1000+next1300': 343}
+Traceback (most recent call last):
+  File "/Users/hamid/Documents/GitHub/p03-cnq-h-strategy-day-trader/src/stage79_math_blind.py", line 152, in <module>
+    {'freeze': freeze, 'blind': run, 'verify': lambda: run(verify=True)}.get(mode, lambda: print(__doc__))()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/hamid/Documents/GitHub/p03-cnq-h-strategy-day-trader/src/stage79_math_blind.py", line 119, in run
+    assert same, f'{n}: training-year trades differ on the full data'
+           ^^^^
+AssertionError: DC78_signature_typicality: training-year trades differ on the full data
+blind exit 1
+
+finished 2026-12-03 16:16:32 exit 1

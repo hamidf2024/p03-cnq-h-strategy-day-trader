@@ -1,0 +1,29 @@
+started 2026-12-03 16:30:32
+16:30:38 world 1587 sessions; {'close+next1000': 331, 'next1000+next1300': 331} pseudo 8988
+16:30:38 world79 events {'close+next1000': 343, 'next1000+next1300': 343}
+DC78_signature_typicality run 44 {'n': 54, 'G': 1.094, 'WR': 83.3, 'S': [5, 8, 9], 'GM': [5, 8, 9], 'losing_months': [3, 2, 0], 'worst_month': [-20.97, -20.38, 6.0], 'G_ci95': [-0.18, 2.22], 'worst_trade': -10.95, 'exits': {'model_exit': 2, 'stop': 7, 'target': 45}} {'p_all_four': 0.306, 'p_each': {'G': 0.5632, 'GM': 0.306, 'S': 0.5225, 'WR': 0.9868}, 'p_g_wr_s': 0.461} 1 None None
+   by year {'2024': (16, -1.207, 62.5, 5, 5, 3, -20.97, -19.3), '2025': (20, 1.038, 85.0, 8, 8, 2, -20.38, 20.8), '2026': (18, 3.203, 100.0, 9, 9, 0, 6.0, 57.7)}
+DF78_coexceedance_hawkes run 45 {'n': 54, 'G': 1.37, 'WR': 87.0, 'S': [6, 8, 9], 'GM': [6, 8, 9], 'losing_months': [2, 2, 0], 'worst_month': [-20.97, -20.38, 6.0], 'G_ci95': [0.13, 2.41], 'worst_trade': -10.95, 'exits': {'stop': 7, 'target': 47}} {'p_all_four': 0.3135, 'p_each': {'G': 0.6175, 'GM': 0.3135, 'S': 0.5935, 'WR': 0.9978}, 'p_g_wr_s': 0.5102} None 0 0
+   by year {'2024': (16, -0.277, 75.0, 6, 6, 2, -20.97, -4.4), '2025': (20, 1.038, 85.0, 8, 8, 2, -20.38, 20.8), '2026': (18, 3.203, 100.0, 9, 9, 0, 6.0, 57.7)}
+blind exit 0
+16:33:10 world 1587 sessions; {'close+next1000': 331, 'next1000+next1300': 331} pseudo 8988
+16:33:10 world79 events {'close+next1000': 343, 'next1000+next1300': 343}
+VERIFY DC78_signature_typicality identical
+VERIFY DF78_coexceedance_hawkes identical
+verify exit 0
+lists ['data/raw/goals_trades_blind_2024_2026.csv', 'data/raw/stage13_blind_trades_LOCAL_ONLY.csv', 'data/raw/stage13_round13_blind_trades_LOCAL_ONLY.csv', 'data/raw/stage13_round14_blind_trades_LOCAL_ONLY.csv', 'data/raw/stage15_blind_trades_LOCAL_ONLY.csv', 'data/raw/stage16_blind_trades_LOCAL_ONLY.csv', 'data/raw/stage20_blind_trades_LOCAL_ONLY.csv', 'data/raw/stage21_blind_trades_LOCAL_ONLY.csv', 'data/raw/stage25b_blind_trades_LOCAL_ONLY.csv', 'data/raw/stage35b_blind_trades_LOCAL_ONLY.csv', 'data/raw/stage46_blind_trades_LOCAL_ONLY.csv', 'data/raw/stage53_blind_trades_LOCAL_ONLY.csv', 'data/raw/stage74_blind_trades_LOCAL_ONLY.csv', 'data/raw/stage76_blind_trades_LOCAL_ONLY.csv', 'data/raw/stage77_blind_trades_LOCAL_ONLY.csv', 'data/raw/stage79_blind_trades_LOCAL_ONLY.csv']
+score exit 0                   22                                  6.0        1         3        0                      1.2509         754.30    0.575  11.0
+        BT2. Scorecard evolution strategy      54               0.5114      83.3                       19                                  5.0        0         3        0                      0.4833         276.14    0.435  23.0
+      CG. Slide-prior PFN (deep learning)      54               1.3701      87.0                       23                                  6.0        1         3        0                      1.3420         739.86    0.598   5.0
+  CB. Contagion autoencoder (Mahalanobis)      54               1.3701      87.0                       23                                  6.0        1         3        0                      1.3420         739.86    0.598   6.0
+CC. Soft-scorecard policy (deep learning)      70               1.3787      87.1                       21                                  5.0        1         3        0                      1.3504         965.12    0.576  10.0
+     CB. Contagion autoencoder (Deep SAD)      54               1.3701      87.0                       23                                  6.0        1         3        0                      1.3420         739.86    0.598   7.0
+   DC. Signature typicality (mathematics)      54               1.0944      83.3                       22                                  5.0        1         3        0                      1.0662         590.95    0.568  13.0
+   DF. Co-exceedance Hawkes (mathematics)      54               1.3701      87.0                       23                                  6.0        1         3        0                      1.3420         739.86    0.598   8.0
+top 10: [(1, 'BM69_constrained_rl'), (2, 'R9_one_a_month_stop15'), (3, 'Z20_regime_age_campaign'), (4, 'AB25_vol_target_campaign'), (5, 'CG75_slide_prior_pfn'), (6, 'CB75_contagion_mae'), (7, 'U15_meta_label_campaign'), (8, 'CB75_contagion_mae_dsad'), (9, 'AQ45_cnq_refiners_basket'), (10, 'DF78_coexceedance_hawkes')] | top 5: ['BM69_constrained_rl', 'R9_one_a_month_stop15', 'Z20_regime_age_campaign', 'AB25_vol_target_campaign', 'CG75_slide_prior_pfn'] | strict: ['BM69_constrained_rl', 'R9_one_a_month_stop15', 'Z20_regime_age_campaign', 'AB25_vol_target_campaign', 'CG75_slide_prior_pfn'] | leaders: {'G': 'R6_one_a_month', 'GM': 'AE28_triple_barrier_campaign', 'S_worst_year': 'R6_one_a_month', 'WR': 'BM69_constrained_rl', 'S': 'R6_one_a_month'}
+ 
+page exit 0 wrote data/raw/_work79/project-03.html 627042
+ 
+top-level keys ['goals', 'basis', 'top5', 'top10', 'top10_rule', 'top5_if_scratch_is_not_a_win', 'level1_on_all_four', 'level1_on_all_three', 'level1_on_all_three_within_5pct', 'level1_but_breaks_loss_limit', 'same_time_rule', 'risk_rule']
+
+finished 2026-12-03 16:35:38 exit 0

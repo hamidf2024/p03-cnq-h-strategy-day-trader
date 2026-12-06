@@ -527,7 +527,7 @@ def select():
     from gate_f import p_year_passes
     hw = {}
     try:
-        hw = json.load(open(os.path.expanduser('~/Documents/p03_gpu/results/hw_inventory.json')))
+        hw = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'p03_gpu', 'results', 'hw_inventory.json')))
     except Exception:
         pass
     bench = TIMER.run('bench', SL.Bench30); bench.trials0 += LOOP_TRIALS

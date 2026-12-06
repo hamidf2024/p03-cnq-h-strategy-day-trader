@@ -14,3 +14,9 @@ models/
 
 # Stage 78: scratch outputs of runs on the Mac GPU worker made on cut data (forecasts with forward returns)
 data/raw/_work*/
+
+# Mac GPU worker runtime files (the code, jobs and logs are tracked)
+p03_gpu/venv/
+p03_gpu/status.json
+p03_gpu/worker_*.log
+.DS_Store

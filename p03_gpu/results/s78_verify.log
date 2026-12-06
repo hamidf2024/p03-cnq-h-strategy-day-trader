@@ -1,0 +1,61 @@
+started 2026-12-03 14:55:01
+bench ready (4s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+14:55:07 world 861 sessions; {'close+next1000': 163, 'next1000+next1300': 163} pseudo 0
+{
+ "barrier": {
+  "paths": 20000,
+  "steps": 780,
+  "same_exit_step": 1.0,
+  "max_abs_ret_diff_pct": 0.0,
+  "p_gain_cpu64": 0.83795,
+  "p_gain_gpu32": 0.83795,
+  "mean_ret_cpu64": 0.89335,
+  "mean_ret_gpu32": 0.89335
+ },
+ "simulation_60k_paths_780_steps_seconds": {
+  "gpu_mps_float32": 0.95,
+  "cpu_float32": 2.87
+ },
+ "signature_depth3": {
+  "paths": 64,
+  "max_rel_err": 2.20813921743309e-07
+ }
+}
+ 
+DC rerun exit 0 161 s 
+{
+ "dc_rerun_identical": {
+  "{\"b\": 0.04, \"depth\": 2, \"points\": \"c2\"}": true,
+  "{\"b\": 0.1, \"depth\": 2, \"points\": \"c2\"}": true,
+  "{\"b\": 0.04, \"depth\": 2, \"points\": \"c2c3\"}": true,
+  "{\"b\": 0.1, \"depth\": 2, \"points\": \"c2c3\"}": true,
+  "{\"b\": 0.04, \"depth\": 3, \"points\": \"c2\"}": true,
+  "{\"b\": 0.1, \"depth\": 3, \"points\": \"c2\"}": true,
+  "{\"b\": 0.04, \"depth\": 3, \"points\": \"c2c3\"}": true,
+  "{\"b\": 0.1, \"depth\": 3, \"points\": \"c2c3\"}": true
+ },
+ "all_identical": true,
+ "accuracy": {
+  "barrier": {
+   "paths": 20000,
+   "steps": 780,
+   "same_exit_step": 1.0,
+   "max_abs_ret_diff_pct": 0.0,
+   "p_gain_cpu64": 0.83795,
+   "p_gain_gpu32": 0.83795,
+   "mean_ret_cpu64": 0.89335,
+   "mean_ret_gpu32": 0.89335
+  },
+  "simulation_60k_paths_780_steps_seconds": {
+   "gpu_mps_float32": 0.95,
+   "cpu_float32": 2.87
+  },
+  "signature_depth3": {
+   "paths": 64,
+   "max_rel_err": 2.20813921743309e-07
+  }
+ },
+ "ran": "2026-12-03 14:57:55"
+}
+
+finished 2026-12-03 14:57:55 exit 0

@@ -1,0 +1,10 @@
+started 2026-12-03 16:13:03
+bench ready (3s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+16:13:10 world 861 sessions; {'close+next1000': 163, 'next1000+next1300': 163} pseudo 4632
+16:13:10 world79 events {'close+next1000': 167, 'next1000+next1300': 167}
+16:13:44 training result DC78_signature_typicality {'n': 56, 'G': 2.368, 'p_all_four': 0.7675, 'worst_month': [-4.41, 0.0, -8.92], 'stage78': {'n': 54, 'G': 2.582, 'p_all_four': 0.68, 'worst_month': [-4.41, -3.28, 6.0]}} closed trades fingerprinted 54
+16:14:02 training result DF78_coexceedance_hawkes {'n': 55, 'G': 2.391, 'p_all_four': 0.6432, 'worst_month': [-20.0, 0.0, 6.0], 'stage78': {'n': 53, 'G': 2.368, 'p_all_four': 0.6298, 'worst_month': [-20.0, 3.0, 6.0]}} closed trades fingerprinted 53
+16:14:02 artefact + manifest written
+exit 0
+
+finished 2026-12-03 16:14:03 exit 0

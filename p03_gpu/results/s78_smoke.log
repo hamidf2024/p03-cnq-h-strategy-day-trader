@@ -1,0 +1,68 @@
+started 2026-12-03 14:38:39
+exit codes [0, 1, 0] seconds 72
+===== DA,DE,DG
+bench ready (4s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+14:38:47 world 861 sessions; {'close+next1000': 163, 'next1000+next1300': 163} pseudo 1158
+14:38:48 Z10 reference {'n': 54, 'G': 2.379, 'p_all_four': 0.6452} device mps
+DA {"beta": "1/3", "cond": "none", "menu": "wide"}                        | n 0 G   nan WR   nan S [0, 0, 0] GM [0, 0, 0] neg [0, 0, 0] worst [0.0, 0.0, 0.0] | yrs4 0 P4 0.0 | peers 0/18 | -
+DA {"beta": "1/3", "cond": "none", "menu": "tight"}                       | n 0 G   nan WR   nan S [0, 0, 0] GM [0, 0, 0] neg [0, 0, 0] worst [0.0, 0.0, 0.0] | yrs4 0 P4 0.0 | peers 0/18 | -
+PBO {'pbo': 1.0, 'combinations': 70, 'configurations': 2, 'months': 32, 'logit_median': 0.0} | RC {'best': '{"beta": "1/3", "cond": "none", "menu": "wide"}', 'best_mean_monthly': 0.0, 'p_value': np.float64(1.0), 'configurations': 2}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 2, 'best_p4': 0.0, 'Z_p4': 0.5617, 'pbo': 1.0}
+14:38:58 DA july/vsZ10 {'{"beta": "1/3", "cond": "none", "menu": "wide"}': (0.0, {'better': 1, 'worse': 25}), '{"beta": "1/3", "cond": "none", "menu": "tight"}': (0.0, {'better': 1, 'worse': 25})}
+DE {"drift": "nodrift", "low": "skip", "m": 0.0}                          | n 40 G  2.10 WR  92.5 S [7, 9, 4] GM [7, 9, 0] neg [2, 0, 0] worst [-20.0, 6.0, 3.0] | yrs4 1 P4 0.196 | peers 2/18 | -
+DE {"drift": "nodrift", "low": "one", "m": 0.0}                           | n 45 G  2.24 WR  93.3 S [7, 9, 9] GM [7, 9, 0] neg [2, 0, 0] worst [-20.0, 6.0, 3.0] | yrs4 1 P4 0.196 | peers 2/18 | -
+PBO {'pbo': 0.1429, 'combinations': 70, 'configurations': 2, 'months': 32, 'logit_median': 0.693} | RC {'best': '{"drift": "nodrift", "low": "one", "m": 0.0}', 'best_mean_monthly': 3.144, 'p_value': np.float64(0.0), 'configurations': 2}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 0, 'best_p4': 0.196, 'Z_p4': 0.5617, 'pbo': 0.1429}
+14:39:46 DE july/vsZ10 {'{"drift": "nodrift", "low": "skip", "m": 0.0}': (-20.0, {'better': 0, 'worse': 9}), '{"drift": "nodrift", "low": "one", "m": 0.0}': (-20.0, {'better': 0, 'worse': 9})}
+DG {"eta": 1.0, "fallback": "skip", "tau": 0.4}                           | n 0 G   nan WR   nan S [0, 0, 0] GM [0, 0, 0] neg [0, 0, 0] worst [0.0, 0.0, 0.0] | yrs4 0 P4 0.0 | peers 0/18 | -
+DG {"eta": 1.0, "fallback": "one", "tau": 0.4}                            | n 27 G  2.65 WR  96.3 S [8, 9, 9] GM [0, 0, 0] neg [1, 0, 0] worst [-10.0, 3.0, 3.0] | yrs4 0 P4 0.0 | peers 0/18 | B
+PBO {'pbo': 0.0, 'combinations': 70, 'configurations': 2, 'months': 32, 'logit_median': 0.693} | RC {'best': '{"eta": 1.0, "fallback": "one", "tau": 0.4}', 'best_mean_monthly': 2.233, 'p_value': np.float64(0.0), 'configurations': 2}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 2, 'best_p4': 0.0, 'Z_p4': 0.5617, 'pbo': 0.0}
+14:39:52 DG july/vsZ10 {'{"eta": 1.0, "fallback": "skip", "tau": 0.4}': (0.0, {'better': 1, 'worse': 25}), '{"eta": 1.0, "fallback": "one", "tau": 0.4}': (-10.0, {'better': 1, 'worse': 25})}
+14:39:52 done {'DA': {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 2, 'best_p4': 0.0, 'Z_p4': 0.5617, 'pbo': 1.0}, 'DE': {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 0, 'best_p4': 0.196, 'Z_p4': 0.5617, 'pbo': 0.1429}, 'DG': {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 2, 'best_p4': 0.0, 'Z_p4': 0.5617, 'pbo': 0.0}}
+
+===== DB,DF
+bench ready (4s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+14:38:47 world 861 sessions; {'close+next1000': 163, 'next1000+next1300': 163} pseudo 1158
+14:38:48 Z10 reference {'n': 54, 'G': 2.379, 'p_all_four': 0.6452} device mps
+DB {"factor": "sector", "kappa": 1.0, "stake2": "dp"}                     | n 42 G  2.12 WR  88.1 S [8, 8, 9] GM [5, 5, 2] neg [1, 1, 0] worst [-20.0, -5.48, 3.0] | yrs4 0 P4 0.0245 | peers 0/18 | -
+DB {"factor": "sector", "kappa": 1.0, "stake2": "always"}                 | n 54 G  1.33 WR  77.8 S [7, 8, 6] GM [6, 8, 4] neg [2, 1, 3] worst [-20.0, -5.48, -7.91] | yrs4 1 P4 0.2527 | peers 3/18 | -
+PBO {'pbo': 0.4571, 'combinations': 70, 'configurations': 2, 'months': 32, 'logit_median': 0.693} | RC {'best': '{"factor": "sector", "kappa": 1.0, "stake2": "dp"}', 'best_mean_monthly': 2.779, 'p_value': np.float64(0.0008), 'configurations': 2}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 0, 'best_p4': 0.2527, 'Z_p4': 0.5617, 'pbo': 0.4571}
+14:39:01 DB july/vsZ10 {'{"factor": "sector", "kappa": 1.0, "stake2": "dp"}': (-20.0, {'better': 0, 'worse': 13}), '{"factor": "sector", "kappa": 1.0, "stake2": "always"}': (-20.0, {'better': 0, 'worse': 7})}
+Traceback (most recent call last):
+  File "/Users/hamid/Documents/GitHub/p03-cnq-h-strategy-day-trader/src/stage78_math_designs.py", line 582, in <module>
+    {'select': select, 'combine': combine}.get(sys.argv[1] if len(sys.argv) > 1 else '', lambda: print(__doc__))()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/hamid/Documents/GitHub/p03-cnq-h-strategy-day-trader/src/stage78_math_designs.py", line 552, in select
+    m = BudgetDP(W); run('DB', DB_FAMILY, m.make_fn(), m.diag, extra=lambda: dict(accuracy=m.accuracy_check(), regime_params={f'{k[0]}|{k[1].date()}': v.params() for k, v in m.rm.items()}))
+                     ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hamid/Documents/GitHub/p03-cnq-h-strategy-day-trader/src/stage78_math_designs.py", line 546, in run
+    res.update(extra() if callable(extra) else extra)
+               ~~~~~^^
+  File "/Users/hamid/Documents/GitHub/p03-cnq-h-strategy-day-trader/src/stage78_math_designs.py", line 552, in <lambda>
+    m = BudgetDP(W); run('DB', DB_FAMILY, m.make_fn(), m.diag, extra=lambda: dict(accuracy=m.accuracy_check(), regime_params={f'{k[0]}|{k[1].date()}': v.params() for k, v in m.rm.items()}))
+                                                                                           ~~~~~~~~~~~~~~~~^^
+  File "/Users/hamid/Documents/GitHub/p03-cnq-h-strategy-day-trader/src/stage78_math_designs.py", line 221, in accuracy_check
+    _, rr = ML.barrier_exit(Cd, SDd, 0.03, 0.10, g2, dv); res[str(dv)] = rr.double().cpu()
+                                                                         ~~~~~~~~~^^
+TypeError: Cannot convert a MPS Tensor to float64 dtype as the MPS framework doesn't support float64. Please use float32 instead.
+
+===== DC,DD
+bench ready (4s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+14:38:47 world 861 sessions; {'close+next1000': 163, 'next1000+next1300': 163} pseudo 1158
+14:38:48 Z10 reference {'n': 54, 'G': 2.379, 'p_all_four': 0.6452} device mps
+DC {"b": 0.04, "depth": 2, "points": "c2"}                                | n 54 G  1.86 WR  85.2 S [5, 9, 8] GM [4, 9, 8] neg [4, 0, 1] worst [-20.0, 6.0, -4.09] | yrs4 2 P4 0.4625 | peers 3/18 | -
+DC {"b": 0.1, "depth": 2, "points": "c2"}                                 | n 54 G  1.79 WR  75.9 S [5, 8, 7] GM [4, 6, 7] neg [4, 1, 2] worst [-2.09, -3.28, -6.1] | yrs4 1 P4 0.2085 | peers 3/18 | -
+PBO {'pbo': 0.9143, 'combinations': 70, 'configurations': 2, 'months': 32, 'logit_median': -0.693} | RC {'best': '{"b": 0.04, "depth": 2, "points": "c2"}', 'best_mean_monthly': 3.131, 'p_value': np.float64(0.0), 'configurations': 2}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 1, 'best_p4': 0.4625, 'Z_p4': 0.5617, 'pbo': 0.9143}
+14:39:02 DC july/vsZ10 {'{"b": 0.04, "depth": 2, "points": "c2"}': (-20.0, {'better': 0, 'worse': 4}), '{"b": 0.1, "depth": 2, "points": "c2"}': (-2.09, {'better': 1, 'worse': 8})}
+DD {"b": 0.04, "h": 13, "score": "curvature"}                             | n 54 G  1.97 WR  87.0 S [7, 8, 8] GM [7, 8, 8] neg [2, 1, 1] worst [-20.0, -3.28, -6.1] | yrs4 2 P4 0.5805 | peers 6/18 | E
+DD {"b": 0.04, "h": 13, "score": "oinfo"}                                 | n 54 G  1.60 WR  77.8 S [5, 7, 8] GM [5, 7, 8] neg [4, 2, 1] worst [-20.0, -5.85, -6.1] | yrs4 1 P4 0.3623 | peers 3/18 | -
+PBO {'pbo': 0.2143, 'combinations': 70, 'configurations': 2, 'months': 32, 'logit_median': 0.693} | RC {'best': '{"b": 0.04, "h": 13, "score": "curvature"}', 'best_mean_monthly': 3.327, 'p_value': np.float64(0.0), 'configurations': 2}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 1, 'floor_all_years': 0, 'best_p4': 0.5805, 'Z_p4': 0.5617, 'pbo': 0.2143}
+14:39:23 DD july/vsZ10 {'{"b": 0.04, "h": 13, "score": "curvature"}': (-20.0, {'better': 0, 'worse': 2}), '{"b": 0.04, "h": 13, "score": "oinfo"}': (-20.0, {'better': 0, 'worse': 5})}
+14:39:23 done {'DC': {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 1, 'best_p4': 0.4625, 'Z_p4': 0.5617, 'pbo': 0.9143}, 'DD': {'passes': 0, 'gate_A': 0, 'gate_E': 1, 'floor_all_years': 0, 'best_p4': 0.5805, 'Z_p4': 0.5617, 'pbo': 0.2143}}
+
+
+finished 2026-12-03 14:39:52 exit 0

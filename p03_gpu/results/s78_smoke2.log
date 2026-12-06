@@ -1,0 +1,37 @@
+started 2026-12-03 14:42:44
+exit codes [0, 0, 0] seconds 22
+===== DA
+bench ready (3s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+14:42:50 world 861 sessions; {'close+next1000': 163, 'next1000+next1300': 163} pseudo 1158
+14:42:51 Z10 reference {'n': 54, 'G': 2.379, 'p_all_four': 0.6452} device mps
+DA {"beta": "1/3", "cond": "signal_pool", "menu": "wide"}                 | n 9 G  1.56 WR  88.9 S [8, 0, 0] GM [0, 0, 0] neg [1, 0, 0] worst [-10.0, 0.0, 0.0] | yrs4 0 P4 0.0 | peers 0/18 | -
+DA {"beta": "1/3", "cond": "signal_pool", "menu": "tight"}                | n 0 G   nan WR   nan S [0, 0, 0] GM [0, 0, 0] neg [0, 0, 0] worst [0.0, 0.0, 0.0] | yrs4 0 P4 0.0 | peers 0/18 | -
+PBO {'pbo': 0.3571, 'combinations': 70, 'configurations': 2, 'months': 32, 'logit_median': 0.693} | RC {'best': '{"beta": "1/3", "cond": "signal_pool", "menu": "wide"}', 'best_mean_monthly': 0.438, 'p_value': np.float64(0.088), 'configurations': 2}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 2, 'best_p4': 0.0, 'Z_p4': 0.5617, 'pbo': 0.3571}
+14:42:57 DA july/vsZ10 {'{"beta": "1/3", "cond": "signal_pool", "menu": "wide"}': (-10.0, {'better': 1, 'worse': 25}), '{"beta": "1/3", "cond": "signal_pool", "menu": "tight"}': (0.0, {'better': 1, 'worse': 25})}
+14:42:57 done {'DA': {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 2, 'best_p4': 0.0, 'Z_p4': 0.5617, 'pbo': 0.3571}}
+
+===== DB
+bench ready (3s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+14:42:50 world 861 sessions; {'close+next1000': 163, 'next1000+next1300': 163} pseudo 1158
+14:42:51 Z10 reference {'n': 54, 'G': 2.379, 'p_all_four': 0.6452} device mps
+DB {"factor": "sector", "kappa": 1.0, "stake2": "dp"}                     | n 42 G  2.39 WR  92.9 S [8, 9, 9] GM [4, 5, 4] neg [1, 0, 0] worst [-20.0, 3.0, 3.0] | yrs4 0 P4 0.0235 | peers 0/18 | -
+DB {"factor": "sector", "kappa": 1.0, "stake2": "always"}                 | n 54 G  1.20 WR  75.9 S [7, 6, 7] GM [7, 6, 5] neg [2, 3, 2] worst [-20.0, -5.48, -7.91] | yrs4 0 P4 0.197 | peers 1/18 | -
+PBO {'pbo': 0.0286, 'combinations': 70, 'configurations': 2, 'months': 32, 'logit_median': 0.693} | RC {'best': '{"factor": "sector", "kappa": 1.0, "stake2": "dp"}', 'best_mean_monthly': 3.139, 'p_value': np.float64(0.0), 'configurations': 2}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 0, 'best_p4': 0.197, 'Z_p4': 0.5617, 'pbo': 0.0286}
+14:43:04 DB july/vsZ10 {'{"factor": "sector", "kappa": 1.0, "stake2": "dp"}': (-20.0, {'better': 0, 'worse': 12}), '{"factor": "sector", "kappa": 1.0, "stake2": "always"}': (-20.0, {'better': 0, 'worse': 7})}
+14:43:06 done {'DB': {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 0, 'best_p4': 0.197, 'Z_p4': 0.5617, 'pbo': 0.0286}}
+
+===== DG
+bench ready (3s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+14:42:50 world 861 sessions; {'close+next1000': 163, 'next1000+next1300': 163} pseudo 1158
+14:42:51 Z10 reference {'n': 54, 'G': 2.379, 'p_all_four': 0.6452} device mps
+DG {"eta": 1.0, "fallback": "skip", "tau": 0.4}                           | n 0 G   nan WR   nan S [0, 0, 0] GM [0, 0, 0] neg [0, 0, 0] worst [0.0, 0.0, 0.0] | yrs4 0 P4 0.0 | peers 0/18 | -
+DG {"eta": 1.0, "fallback": "one", "tau": 0.4}                            | n 27 G  2.65 WR  96.3 S [8, 9, 9] GM [0, 0, 0] neg [1, 0, 0] worst [-10.0, 3.0, 3.0] | yrs4 0 P4 0.0 | peers 0/18 | B
+PBO {'pbo': 0.0, 'combinations': 70, 'configurations': 2, 'months': 32, 'logit_median': 0.693} | RC {'best': '{"eta": 1.0, "fallback": "one", "tau": 0.4}', 'best_mean_monthly': 2.233, 'p_value': np.float64(0.0), 'configurations': 2}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 2, 'best_p4': 0.0, 'Z_p4': 0.5617, 'pbo': 0.0}
+14:42:57 DG july/vsZ10 {'{"eta": 1.0, "fallback": "skip", "tau": 0.4}': (0.0, {'better': 1, 'worse': 25}), '{"eta": 1.0, "fallback": "one", "tau": 0.4}': (-10.0, {'better': 1, 'worse': 25})}
+14:42:57 done {'DG': {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 2, 'best_p4': 0.0, 'Z_p4': 0.5617, 'pbo': 0.0}}
+
+
+finished 2026-12-03 14:43:06 exit 0
