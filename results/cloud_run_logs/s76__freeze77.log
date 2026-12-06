@@ -1,0 +1,11 @@
+bench ready (9s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+20:27:52 world {'close+next1000': 167, 'next1000+next1300': 167} pseudo 4632
+20:28:24 training result CC75_soft_scorecard_real {'n': 64, 'G': 2.751, 'p_all_four': 0.4858, 'worst_month': [-10.0, 0.0, 6.0], 'stage75': {'n': 60, 'G': 2.709, 'p_all_four': 0.4193, 'worst_month': [-10.0, 6.0, 6.0]}}
+20:28:32 M2 fit 2021-01-01 group 1144
+20:28:49 M2 fit 2021-07-01 group 2743
+20:29:00 M2 fit 2022-01-01 group 4394
+20:29:10 M2 fit 2022-07-01 group 5993
+20:29:22 M2 fit 2023-01-01 group 7644
+20:29:34 M2 fit 2023-07-01 group 9256
+20:29:46 training result CB75_contagion_mae_dsad {'n': 56, 'G': 2.194, 'p_all_four': 0.5948, 'worst_month': [-20.0, -3.28, 6.0], 'stage75': {'n': 54, 'G': 2.163, 'p_all_four': 0.526, 'worst_month': [-7.0, -3.28, -4.09]}}
+20:29:46 artefact + manifest written

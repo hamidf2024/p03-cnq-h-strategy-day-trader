@@ -1,0 +1,21 @@
+bench ready (9s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+17:39:09 panel ready 861 sessions
+17:39:09 events {'close+next1000': 163, 'next1000+next1300': 163} pseudo 2316 related 2702
+17:39:10 counterfactual outcomes ready
+17:39:12 Z10 reference {'n': 54, 'G': 2.379, 'p_all_four': 0.6452}
+17:39:20 M7 PFN trained ('uniform', 'empirical')
+CG {"b": 0.04, "context": "events", "points": "c2c3", "rho": "uniform", " | n 54 G  2.27 WR  94.4 S [7, 9, 9] GM [6, 8, 9] neg [2, 0, 0] worst [-20.0, 3.74, 6.0] | yrs4 2 P4 0.5905 | peers 6/18 | E
+CG {"b": 0.04, "context": "plus_pseudo", "points": "c2c3", "rho": "unifor | n 54 G  2.21 WR  92.6 S [7, 9, 9] GM [6, 7, 9] neg [2, 0, 0] worst [-20.0, 2.76, 6.0] | yrs4 1 P4 0.512 | peers 5/18 | -
+17:41:39 M7 PFN trained ('uniform', 'x2')
+CG {"b": 0.04, "context": "events", "points": "c2c3", "rho": "uniform", " | n 54 G  2.38 WR  94.4 S [7, 9, 9] GM [7, 9, 9] neg [2, 0, 0] worst [-20.0, 6.0, 6.0] | yrs4 2 P4 0.6452 | peers 5/18 | E
+CG {"b": 0.04, "context": "plus_pseudo", "points": "c2c3", "rho": "unifor | n 54 G  2.38 WR  94.4 S [7, 9, 9] GM [7, 9, 9] neg [2, 0, 0] worst [-20.0, 6.0, 6.0] | yrs4 2 P4 0.6452 | peers 3/18 | E
+17:42:21 M7 PFN trained ('sceptical', 'empirical')
+CG {"b": 0.04, "context": "events", "points": "c2c3", "rho": "sceptical", | n 54 G  2.32 WR  94.4 S [7, 9, 9] GM [6, 9, 9] neg [2, 0, 0] worst [-20.0, 6.0, 6.0] | yrs4 2 P4 0.6205 | peers 4/18 | E
+CG {"b": 0.04, "context": "plus_pseudo", "points": "c2c3", "rho": "scepti | n 54 G  2.21 WR  92.6 S [7, 9, 9] GM [6, 7, 9] neg [2, 0, 0] worst [-20.0, 2.76, 6.0] | yrs4 1 P4 0.512 | peers 3/18 | -
+17:43:01 M7 PFN trained ('sceptical', 'x2')
+CG {"b": 0.04, "context": "events", "points": "c2c3", "rho": "sceptical", | n 54 G  2.38 WR  94.4 S [7, 9, 9] GM [7, 9, 9] neg [2, 0, 0] worst [-20.0, 6.0, 6.0] | yrs4 2 P4 0.6452 | peers 4/18 | E
+CG {"b": 0.04, "context": "plus_pseudo", "points": "c2c3", "rho": "scepti | n 54 G  2.30 WR  94.4 S [7, 9, 8] GM [7, 9, 8] neg [2, 0, 0] worst [-20.0, 6.0, 1.67] | yrs4 2 P4 0.6178 | peers 3/18 | E
+PBO {'pbo': 0.2857, 'combinations': 70, 'configurations': 8, 'months': 32, 'logit_median': 0.693} | RC {'best': '{"b": 0.04, "context": "events", "points": "c2c3", "rho": "uniform", "share": "x2"}', 'best_mean_monthly': 4.015, 'p_value': np.float64(0.0), 'configurations': 8}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 6, 'floor_all_years': 0, 'best_p4': 0.6452, 'Z_p4': 0.5617, 'pbo': 0.2857}
+17:43:37 CG july/vsZ10 {'{"b": 0.04, "context": "events", "points": "c2c3", "rho": "u': (-20.0, {'better': 0, 'worse': 0}), '{"b": 0.04, "context": "plus_pseudo", "points": "c2c3", "rho': (-20.0, {'better': 0, 'worse': 1}), '{"b": 0.04, "context": "events", "points": "c2c3", "rho": "s': (-20.0, {'better': 0, 'worse': 0})}
+17:43:37 done

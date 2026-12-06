@@ -1,0 +1,21 @@
+bench ready (8s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+jump days 3.0 XLE 8 ['2020-09-21', '2021-11-19', '2021-11-26', '2022-05-09', '2022-06-13', '2022-06-16', '2022-09-23', '2023-03-15'] | CNQ 5
+jump days 4.0 XLE 1 ['2023-03-15'] | CNQ 1
+BI {"c": 3.0, "engine": "Z", "series": "XLE"}                             | n 54 G  1.88 WR  90.7 S [5, 9, 10] GM [5, 9, 10] neg [3, 0, 0] worst [-30.0, 6.0, 6.0] | yrs4 2 P4 0.5088 | peers 7/18 | -
+BI {"c": 4.0, "engine": "Z", "series": "XLE"}                             | n 56 G  2.13 WR  94.6 S [7, 9, 10] GM [7, 9, 10] neg [2, 0, 0] worst [-30.0, 6.0, 6.0] | yrs4 2 P4 0.5617 | peers 8/18 | -
+BI {"c": 3.0, "engine": "Z", "series": "CNQ"}                             | n 55 G  1.84 WR  90.9 S [7, 9, 9] GM [7, 9, 8] neg [2, 0, 1] worst [-30.0, 6.0, -8.92] | yrs4 2 P4 0.5453 | peers 7/18 | -
+BI {"c": 4.0, "engine": "Z", "series": "CNQ"}                             | n 56 G  2.13 WR  94.6 S [7, 9, 10] GM [7, 9, 10] neg [2, 0, 0] worst [-30.0, 6.0, 6.0] | yrs4 2 P4 0.5617 | peers 8/18 | -
+BI {"c": 3.0, "engine": "ladder", "series": "XLE"}                        | n 80 G  1.96 WR  91.2 S [6, 9, 9] GM [5, 9, 9] neg [3, 0, 1] worst [-39.0, 6.0, -0.75] | yrs4 2 P4 0.4888 | peers 6/18 | -
+BI {"c": 4.0, "engine": "ladder", "series": "XLE"}                        | n 85 G  2.16 WR  94.1 S [7, 9, 9] GM [7, 9, 9] neg [2, 0, 1] worst [-39.0, 6.0, -0.75] | yrs4 2 P4 0.5537 | peers 7/18 | -
+BI {"c": 3.0, "engine": "ladder", "series": "CNQ"}                        | n 80 G  2.06 WR  92.5 S [7, 9, 9] GM [7, 9, 9] neg [2, 0, 1] worst [-39.0, 6.0, -8.92] | yrs4 2 P4 0.5545 | peers 7/18 | -
+BI {"c": 4.0, "engine": "ladder", "series": "CNQ"}                        | n 85 G  2.31 WR  95.3 S [7, 9, 10] GM [7, 9, 10] neg [2, 0, 0] worst [-39.0, 6.0, 6.0] | yrs4 2 P4 0.5617 | peers 7/18 | B
+PBO {'pbo': 0.0143, 'combinations': 70, 'configurations': 8, 'months': 32, 'logit_median': 1.253} | RC {'best': '{"c": 4.0, "engine": "ladder", "series": "CNQ"}', 'best_mean_monthly': 6.131, 'p_value': np.float64(0.0), 'configurations': 8}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 0, 'best_p4': 0.5617, 'Z_p4': 0.5617, 'pbo': 0.0143}
+jumps {"c": 3.0, "engine": "Z", "series": "XLE"} {'n': 2, 'G': -2.862, 'days': ['2021-11-19']} jul21 -30.0
+jumps {"c": 4.0, "engine": "Z", "series": "XLE"} {'n': 0, 'G': None, 'days': []} jul21 -30.0
+jumps {"c": 3.0, "engine": "Z", "series": "CNQ"} {'n': 2, 'G': -4.461, 'days': ['2023-10-04']} jul21 -30.0
+jumps {"c": 4.0, "engine": "Z", "series": "CNQ"} {'n': 0, 'G': None, 'days': []} jul21 -30.0
+jumps {"c": 3.0, "engine": "ladder", "series": "XLE"} {'n': 3, 'G': -5.158, 'days': ['2021-11-19', '2023-03-15']} jul21 -39.0
+jumps {"c": 4.0, "engine": "ladder", "series": "XLE"} {'n': 1, 'G': -9.749, 'days': ['2023-03-15']} jul21 -39.0
+jumps {"c": 3.0, "engine": "ladder", "series": "CNQ"} {'n': 2, 'G': -4.461, 'days': ['2023-10-04']} jul21 -39.0
+jumps {"c": 4.0, "engine": "ladder", "series": "CNQ"} {'n': 0, 'G': None, 'days': []} jul21 -39.0

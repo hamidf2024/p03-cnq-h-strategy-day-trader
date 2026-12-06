@@ -1,0 +1,43 @@
+bench ready (10s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+18:41:53 panel ready 861 sessions
+18:41:53 events {'close+next1000': 163, 'next1000+next1300': 163} pseudo 4632 related 5404
+18:41:54 counterfactual outcomes ready
+18:41:57 Z10 reference {'n': 54, 'G': 2.379, 'p_all_four': 0.6452}
+CC {"menu": "base", "objective": "full", "train": "real+pseudo"}          | n 60 G  2.71 WR  91.7 S [4, 9, 9] GM [0, 9, 9] neg [1, 0, 0] worst [-10.0, 6.0, 6.0] | yrs4 2 P4 0.4193 | peers 6/18 | B
+CC {"menu": "base", "objective": "full", "train": "pseudo"}               | n 75 G  2.06 WR  92.0 S [7, 9, 8] GM [7, 9, 8] neg [2, 0, 1] worst [-38.89, 5.2, -1.0] | yrs4 2 P4 0.6268 | peers 4/18 | E
+CC {"menu": "base", "objective": "gm_floor", "train": "real+pseudo"}      | n 64 G  2.52 WR  90.6 S [4, 9, 8] GM [0, 9, 8] neg [1, 0, 1] worst [-10.0, 6.0, -1.0] | yrs4 2 P4 0.3575 | peers 5/18 | -
+CC {"menu": "base", "objective": "gm_floor", "train": "pseudo"}           | n 72 G  2.00 WR  91.7 S [7, 9, 8] GM [7, 9, 8] neg [2, 0, 1] worst [-38.89, 5.2, -1.0] | yrs4 2 P4 0.6268 | peers 4/18 | E
+CC {"menu": "fallback", "objective": "full", "train": "real+pseudo"}      | n 53 G  2.32 WR  92.5 S [8, 10, 8] GM [0, 10, 8] neg [1, 1, 0] worst [-10.0, -20.0, 0.0] | yrs4 1 P4 0.263 | peers 2/18 | -
+CC {"menu": "fallback", "objective": "full", "train": "pseudo"}           | n 66 G  1.61 WR  89.4 S [7, 10, 9] GM [7, 10, 9] neg [2, 1, 0] worst [-20.0, -40.02, 6.0] | yrs4 1 P4 0.4165 | peers 4/18 | -
+CC {"menu": "fallback", "objective": "gm_floor", "train": "real+pseudo"}  | n 60 G  2.03 WR  91.7 S [7, 10, 9] GM [7, 10, 9] neg [2, 1, 0] worst [-20.0, -20.0, 6.0] | yrs4 1 P4 0.4165 | peers 4/18 | -
+CC {"menu": "fallback", "objective": "gm_floor", "train": "pseudo"}       | n 66 G  1.60 WR  89.4 S [7, 10, 9] GM [7, 10, 9] neg [2, 1, 0] worst [-20.0, -40.02, 6.0] | yrs4 1 P4 0.4165 | peers 4/18 | -
+PBO {'pbo': 0.4571, 'combinations': 70, 'configurations': 8, 'months': 32, 'logit_median': 0.223} | RC {'best': '{"menu": "base", "objective": "full", "train": "real+pseudo"}', 'best_mean_monthly': 5.079, 'p_value': np.float64(0.0), 'configurations': 8}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 2, 'floor_all_years': 2, 'best_p4': 0.6268, 'Z_p4': 0.5617, 'pbo': 0.4571}
+18:46:52 CC july/vsZ10 {'{"menu": "base", "objective": "full", "train": "real+pseudo"': (-10.0, {'better': 1, 'worse': 7}), '{"menu": "base", "objective": "full", "train": "pseudo"}': (-38.89, {'better': 0, 'worse': 1}), '{"menu": "base", "objective": "gm_floor", "train": "real+pse': (-10.0, {'better': 1, 'worse': 8}), '{"menu": "base", "objective": "gm_floor", "train": "pseudo"}': (-38.89, {'better': 0, 'worse': 1}), '{"menu": "fallback", "objective": "full", "train": "real+pse': (-10.0, {'better': 2, 'worse': 9}), '{"menu": "fallback", "objective": "full", "train": "pseudo"}': (-20.0, {'better': 1, 'worse': 1}), '{"menu": "fallback", "objective": "gm_floor", "train": "real': (-20.0, {'better': 1, 'worse': 1}), '{"menu": "fallback", "objective": "gm_floor", "train": "pseu': (-20.0, {'better': 1, 'worse': 1})}
+CD {"K": 64, "lam": 0.0, "pool": "producers"}                             | n 48 G  2.57 WR  87.5 S [5, 8, 8] GM [1, 5, 5] neg [1, 0, 0] worst [-10.0, 0.0, 0.0] | yrs4 0 P4 0.022 | peers 0/18 | -
+CD {"K": 64, "lam": 1.0, "pool": "producers"}                             | n 52 G  2.63 WR  88.5 S [4, 8, 9] GM [1, 7, 4] neg [1, 0, 0] worst [-10.0, 0.0, 3.0] | yrs4 0 P4 0.058 | peers 0/18 | -
+CD {"K": 256, "lam": 0.0, "pool": "producers"}                            | n 50 G  2.57 WR  88.0 S [5, 8, 8] GM [1, 7, 3] neg [1, 0, 0] worst [-10.0, 0.0, 0.0] | yrs4 0 P4 0.0783 | peers 1/18 | -
+CD {"K": 256, "lam": 1.0, "pool": "producers"}                            | n 47 G  2.62 WR  87.2 S [6, 8, 7] GM [1, 6, 2] neg [1, 0, 0] worst [-10.0, 0.0, 0.0] | yrs4 0 P4 0.0267 | peers 0/18 | -
+CD {"K": 64, "lam": 0.0, "pool": "plus_related"}                          | n 41 G  2.33 WR  80.5 S [5, 7, 7] GM [2, 5, 1] neg [1, 0, 0] worst [-10.0, 0.0, 0.0] | yrs4 0 P4 0.001 | peers 0/18 | -
+CD {"K": 64, "lam": 1.0, "pool": "plus_related"}                          | n 44 G  2.41 WR  81.8 S [6, 6, 7] GM [2, 5, 2] neg [1, 0, 0] worst [-10.0, 0.0, 0.0] | yrs4 0 P4 0.003 | peers 0/18 | -
+CD {"K": 256, "lam": 0.0, "pool": "plus_related"}                         | n 46 G  2.56 WR  87.0 S [5, 8, 8] GM [2, 5, 3] neg [1, 0, 0] worst [-10.0, 0.0, 0.0] | yrs4 0 P4 0.0032 | peers 0/18 | -
+CD {"K": 256, "lam": 1.0, "pool": "plus_related"}                         | n 50 G  2.57 WR  88.0 S [5, 8, 8] GM [3, 8, 1] neg [1, 0, 0] worst [-10.0, 0.0, 0.0] | yrs4 1 P4 0.095 | peers 1/18 | -
+PBO {'pbo': 0.7429, 'combinations': 70, 'configurations': 8, 'months': 32, 'logit_median': -0.693} | RC {'best': '{"K": 64, "lam": 1.0, "pool": "producers"}', 'best_mean_monthly': 4.28, 'p_value': np.float64(0.0002), 'configurations': 8}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 8, 'best_p4': 0.095, 'Z_p4': 0.5617, 'pbo': 0.7429}
+18:54:40 CD july/vsZ10 {'{"K": 64, "lam": 0.0, "pool": "producers"}': (-10.0, {'better': 1, 'worse': 14}), '{"K": 64, "lam": 1.0, "pool": "producers"}': (-10.0, {'better': 1, 'worse': 13}), '{"K": 256, "lam": 0.0, "pool": "producers"}': (-10.0, {'better': 1, 'worse': 14}), '{"K": 256, "lam": 1.0, "pool": "producers"}': (-10.0, {'better': 1, 'worse': 16}), '{"K": 64, "lam": 0.0, "pool": "plus_related"}': (-10.0, {'better': 1, 'worse': 17}), '{"K": 64, "lam": 1.0, "pool": "plus_related"}': (-10.0, {'better': 1, 'worse': 16}), '{"K": 256, "lam": 0.0, "pool": "plus_related"}': (-10.0, {'better': 1, 'worse': 15}), '{"K": 256, "lam": 1.0, "pool": "plus_related"}': (-10.0, {'better': 1, 'worse': 13})}
+18:55:41 M7 PFN trained ('uniform', 'empirical')
+CG {"b": 0.04, "context": "events", "points": "c2c3", "rho": "uniform", " | n 54 G  2.08 WR  88.9 S [7, 8, 9] GM [7, 7, 9] neg [2, 1, 0] worst [-20.0, -5.13, 6.0] | yrs4 1 P4 0.5723 | peers 5/18 | E
+CG {"b": 0.04, "context": "plus_pseudo", "points": "c2c3", "rho": "unifor | n 54 G  2.30 WR  94.4 S [7, 9, 9] GM [7, 9, 8] neg [2, 0, 0] worst [-20.0, 6.0, 2.37] | yrs4 2 P4 0.6295 | peers 6/18 | E
+19:00:04 M7 PFN trained ('uniform', 'x2')
+CG {"b": 0.04, "context": "events", "points": "c2c3", "rho": "uniform", " | n 54 G  2.32 WR  92.6 S [7, 9, 9] GM [7, 8, 9] neg [2, 0, 0] worst [-20.0, 2.84, 6.0] | yrs4 2 P4 0.6298 | peers 6/18 | E
+CG {"b": 0.04, "context": "plus_pseudo", "points": "c2c3", "rho": "unifor | n 54 G  2.38 WR  94.4 S [7, 9, 9] GM [7, 9, 9] neg [2, 0, 0] worst [-20.0, 6.0, 6.0] | yrs4 2 P4 0.6452 | peers 6/18 | E
+19:01:49 M7 PFN trained ('sceptical', 'empirical')
+CG {"b": 0.04, "context": "events", "points": "c2c3", "rho": "sceptical", | n 54 G  2.34 WR  94.4 S [7, 9, 9] GM [7, 8, 9] neg [2, 0, 0] worst [-20.0, 3.74, 6.0] | yrs4 2 P4 0.6245 | peers 6/18 | E
+CG {"b": 0.04, "context": "plus_pseudo", "points": "c2c3", "rho": "scepti | n 54 G  2.38 WR  94.4 S [7, 9, 9] GM [7, 9, 9] neg [2, 0, 0] worst [-20.0, 6.0, 6.0] | yrs4 2 P4 0.6452 | peers 5/18 | E
+19:03:31 M7 PFN trained ('sceptical', 'x2')
+CG {"b": 0.04, "context": "events", "points": "c2c3", "rho": "sceptical", | n 54 G  2.32 WR  92.6 S [7, 9, 9] GM [7, 8, 9] neg [2, 0, 0] worst [-20.0, 2.84, 6.0] | yrs4 2 P4 0.6298 | peers 6/18 | E
+CG {"b": 0.04, "context": "plus_pseudo", "points": "c2c3", "rho": "scepti | n 54 G  2.38 WR  94.4 S [7, 9, 9] GM [7, 9, 9] neg [2, 0, 0] worst [-20.0, 6.0, 6.0] | yrs4 2 P4 0.6452 | peers 6/18 | E
+PBO {'pbo': 0.8, 'combinations': 70, 'configurations': 8, 'months': 32, 'logit_median': -1.666} | RC {'best': '{"b": 0.04, "context": "plus_pseudo", "points": "c2c3", "rho": "uniform", "share": "x2"}', 'best_mean_monthly': 4.015, 'p_value': np.float64(0.0), 'configurations': 8}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 8, 'floor_all_years': 0, 'best_p4': 0.6452, 'Z_p4': 0.5617, 'pbo': 0.8}
+19:04:14 CG july/vsZ10 {'{"b": 0.04, "context": "events", "points": "c2c3", "rho": "u': (-20.0, {'better': 0, 'worse': 1}), '{"b": 0.04, "context": "plus_pseudo", "points": "c2c3", "rho': (-20.0, {'better': 0, 'worse': 0}), '{"b": 0.04, "context": "events", "points": "c2c3", "rho": "s': (-20.0, {'better': 0, 'worse': 1})}
+19:04:14 done

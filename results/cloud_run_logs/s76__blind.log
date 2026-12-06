@@ -1,0 +1,25 @@
+19:35:00 world {'close+next1000': 343, 'next1000+next1300': 343} pseudo 8988
+19:36:32 M7 PFN trained ('uniform', 'x2')
+Traceback (most recent call last):
+  File "/home/claude/work/p03/src/stage76_dl_blind.py", line 156, in <module>
+    {'freeze': freeze, 'blind': run, 'verify': lambda: run(verify=True)}.get(mode, lambda: print(__doc__))()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/claude/work/p03/src/stage76_dl_blind.py", line 126, in run
+    t, _ = mk[n][0](m['setting'], 'CNQ', 'close+next1000')
+           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/work/p03/src/stage75_deep_designs.py", line 101, in make
+    th, th2, n = tau(cfg, r)
+                 ~~~^^^^^^^^
+  File "/home/claude/work/p03/src/stage75_deep_designs.py", line 86, in tau
+    sc = np.array(scores(cfg, r, pts)).reshape(len(g), -1).max(1) if g else np.array([])
+                  ~~~~~~^^^^^^^^^^^^^
+  File "/home/claude/work/p03/src/stage75_deep_designs.py", line 77, in scores
+    v = scorer(cfg, r, need)
+  File "/home/claude/work/p03/src/stage75_deep_designs.py", line 665, in score
+    kind = 'c2' if t == e.checkpoints('c2c3')[0] else 'c3'; xc, yc, mu, sd = self.context(cfg, r, kind)
+                                                                             ~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/claude/work/p03/src/stage75_deep_designs.py", line 657, in context
+    ps = [ps[i] for i in rng.choice(len(ps), min(len(ps), 256 - len(items)), replace=False)]; items = items + ps
+                         ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "numpy/random/_generator.pyx", line 928, in numpy.random._generator.Generator.choice
+ValueError: negative dimensions are not allowed

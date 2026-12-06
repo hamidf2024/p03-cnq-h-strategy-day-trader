@@ -1,0 +1,66 @@
+bench ready (9s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+17:19:04 panel ready 861 sessions
+17:19:04 events {'close+next1000': 163, 'next1000+next1300': 163} pseudo 2316 related 2702
+17:19:05 counterfactual outcomes ready
+17:19:08 Z10 reference {'n': 54, 'G': 2.379, 'p_all_four': 0.6452}
+17:19:08 M1 samples 10807 slide share 0.178
+17:19:18 M2 fit 2021-01-01 group 1144
+17:19:28 M2 fit 2021-07-01 group 2743
+17:19:33 M2 fit 2022-01-01 group 4394
+17:19:38 M2 fit 2022-07-01 group 5993
+17:19:44 M2 fit 2023-01-01 group 7644
+17:19:50 M2 fit 2023-07-01 group 9256
+CB {"head": "mahalanobis", "mask": "group", "points": "c2"}               | n 54 G  2.01 WR  87.0 S [7, 8, 8] GM [7, 8, 8] neg [2, 1, 1] worst [-20.0, -5.13, -0.71] | yrs4 2 P4 0.5545 | peers 3/18 | -
+CB {"head": "deep_sad", "mask": "group", "points": "c2"}                  | n 54 G  2.16 WR  90.7 S [7, 8, 9] GM [7, 7, 9] neg [2, 1, 0] worst [-20.0, -3.28, 6.0] | yrs4 1 P4 0.5727 | peers 5/18 | E
+CB {"head": "mahalanobis", "mask": "group", "points": "c2c3"}             | n 54 G  2.20 WR  88.9 S [8, 8, 8] GM [7, 8, 8] neg [1, 1, 1] worst [-20.0, -5.13, -0.71] | yrs4 2 P4 0.5637 | peers 6/18 | E
+CB {"head": "deep_sad", "mask": "group", "points": "c2c3"}                | n 54 G  2.16 WR  90.7 S [7, 8, 9] GM [7, 7, 9] neg [2, 1, 0] worst [-20.0, -3.28, 6.0] | yrs4 1 P4 0.5727 | peers 5/18 | E
+17:22:21 M2 fit 2021-01-01 random 1144
+17:22:33 M2 fit 2021-07-01 random 2743
+17:22:39 M2 fit 2022-01-01 random 4394
+17:22:45 M2 fit 2022-07-01 random 5993
+17:22:51 M2 fit 2023-01-01 random 7644
+17:22:57 M2 fit 2023-07-01 random 9256
+CB {"head": "mahalanobis", "mask": "random", "points": "c2"}              | n 54 G  1.80 WR  83.3 S [7, 6, 8] GM [7, 6, 8] neg [2, 2, 1] worst [-20.0, -5.13, -0.71] | yrs4 1 P4 0.425 | peers 2/18 | -
+CB {"head": "deep_sad", "mask": "random", "points": "c2"}                 | n 54 G  2.16 WR  90.7 S [7, 8, 9] GM [7, 7, 9] neg [2, 1, 0] worst [-20.0, -3.28, 6.0] | yrs4 1 P4 0.5727 | peers 5/18 | E
+CB {"head": "mahalanobis", "mask": "random", "points": "c2c3"}            | n 54 G  2.20 WR  88.9 S [8, 8, 8] GM [7, 8, 8] neg [1, 1, 1] worst [-20.0, -5.13, -0.71] | yrs4 2 P4 0.5637 | peers 6/18 | E
+CB {"head": "deep_sad", "mask": "random", "points": "c2c3"}               | n 54 G  2.16 WR  90.7 S [7, 8, 9] GM [7, 7, 9] neg [2, 1, 0] worst [-20.0, -3.28, 6.0] | yrs4 1 P4 0.5727 | peers 5/18 | E
+PBO {'pbo': 1.0, 'combinations': 70, 'configurations': 8, 'months': 32, 'logit_median': -0.693} | RC {'best': '{"head": "mahalanobis", "mask": "group", "points": "c2c3"}', 'best_mean_monthly': 3.718, 'p_value': np.float64(0.0), 'configurations': 8}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 6, 'floor_all_years': 0, 'best_p4': 0.5727, 'Z_p4': 0.5617, 'pbo': 1.0}
+17:25:34 CB july/vsZ10 {'{"head": "mahalanobis", "mask": "group", "points": "c2"}': (-20.0, {'better': 0, 'worse': 2}), '{"head": "deep_sad", "mask": "group", "points": "c2"}': (-20.0, {'better': 0, 'worse': 2}), '{"head": "mahalanobis", "mask": "group", "points": "c2c3"}': (-20.0, {'better': 0, 'worse': 2}), '{"head": "deep_sad", "mask": "group", "points": "c2c3"}': (-20.0, {'better': 0, 'worse': 2}), '{"head": "mahalanobis", "mask": "random", "points": "c2"}': (-20.0, {'better': 0, 'worse': 4}), '{"head": "deep_sad", "mask": "random", "points": "c2"}': (-20.0, {'better': 0, 'worse': 2}), '{"head": "mahalanobis", "mask": "random", "points": "c2c3"}': (-20.0, {'better': 0, 'worse': 2}), '{"head": "deep_sad", "mask": "random", "points": "c2c3"}': (-20.0, {'better': 0, 'worse': 2})}
+CC {"menu": "base", "objective": "full", "train": "real+pseudo"}          | n 73 G  2.42 WR  94.5 S [7, 9, 8] GM [7, 9, 8] neg [2, 0, 1] worst [-20.0, 6.0, -1.0] | yrs4 2 P4 0.6268 | peers 5/18 | E
+CC {"menu": "base", "objective": "full", "train": "pseudo"}               | n 47 G  2.55 WR  95.7 S [8, 9, 8] GM [0, 9, 8] neg [1, 0, 1] worst [-10.0, 6.0, -1.0] | yrs4 2 P4 0.3575 | peers 4/18 | -
+CC {"menu": "base", "objective": "gm_floor", "train": "real+pseudo"}      | n 72 G  2.39 WR  94.4 S [7, 9, 8] GM [7, 9, 8] neg [2, 0, 1] worst [-20.0, 6.0, -1.0] | yrs4 2 P4 0.6268 | peers 5/18 | E
+CC {"menu": "base", "objective": "gm_floor", "train": "pseudo"}           | n 68 G  1.94 WR  91.2 S [7, 9, 8] GM [7, 9, 8] neg [2, 0, 1] worst [-38.89, 6.0, -1.0] | yrs4 2 P4 0.6268 | peers 4/18 | E
+CC {"menu": "fallback", "objective": "full", "train": "real+pseudo"}      | n 68 G  1.77 WR  89.7 S [7, 10, 9] GM [7, 10, 9] neg [2, 1, 0] worst [-20.0, -40.02, 6.0] | yrs4 1 P4 0.4165 | peers 4/18 | -
+CC {"menu": "fallback", "objective": "full", "train": "pseudo"}           | n 49 G  2.06 WR  85.7 S [4, 10, 9] GM [0, 10, 9] neg [1, 1, 0] worst [-10.0, -20.0, 6.0] | yrs4 1 P4 0.3058 | peers 4/18 | -
+CC {"menu": "fallback", "objective": "gm_floor", "train": "real+pseudo"}  | n 68 G  1.72 WR  89.7 S [7, 10, 9] GM [7, 10, 9] neg [2, 1, 0] worst [-20.0, -40.02, 6.0] | yrs4 1 P4 0.4165 | peers 4/18 | -
+CC {"menu": "fallback", "objective": "gm_floor", "train": "pseudo"}       | n 49 G  2.06 WR  85.7 S [4, 10, 9] GM [0, 10, 9] neg [1, 1, 0] worst [-10.0, -20.0, 6.0] | yrs4 1 P4 0.3058 | peers 4/18 | -
+PBO {'pbo': 0.0429, 'combinations': 70, 'configurations': 8, 'months': 32, 'logit_median': 1.609} | RC {'best': '{"menu": "base", "objective": "full", "train": "real+pseudo"}', 'best_mean_monthly': 5.518, 'p_value': np.float64(0.0), 'configurations': 8}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 3, 'floor_all_years': 1, 'best_p4': 0.6268, 'Z_p4': 0.5617, 'pbo': 0.0429}
+17:28:09 CC july/vsZ10 {'{"menu": "base", "objective": "full", "train": "real+pseudo"': (-20.0, {'better': 0, 'worse': 1}), '{"menu": "base", "objective": "full", "train": "pseudo"}': (-10.0, {'better': 1, 'worse': 8}), '{"menu": "base", "objective": "gm_floor", "train": "real+pse': (-20.0, {'better': 0, 'worse': 1}), '{"menu": "base", "objective": "gm_floor", "train": "pseudo"}': (-38.89, {'better': 0, 'worse': 1}), '{"menu": "fallback", "objective": "full", "train": "real+pse': (-20.0, {'better': 1, 'worse': 1}), '{"menu": "fallback", "objective": "full", "train": "pseudo"}': (-10.0, {'better': 2, 'worse': 8}), '{"menu": "fallback", "objective": "gm_floor", "train": "real': (-20.0, {'better': 1, 'worse': 1}), '{"menu": "fallback", "objective": "gm_floor", "train": "pseu': (-10.0, {'better': 2, 'worse': 8})}
+Traceback (most recent call last):
+  File "/home/claude/work/p03/src/stage75_deep_designs.py", line 736, in <module>
+    {'select': select}.get(sys.argv[1] if len(sys.argv) > 1 else '', lambda: print(__doc__))()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/claude/work/p03/src/stage75_deep_designs.py", line 720, in select
+    m4 = M4(W, m3); mk, dg = m4.make_fn(); run('CD', M4_FAMILY, mk, extra=dict(action_counts={k: {kk: pd.Series(v).value_counts().to_dict() for kk, v in d.items()} for k, d in dg.items()}))
+                                           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/work/p03/src/stage75_deep_designs.py", line 702, in run
+    t0 = time.time(); res = bench.evaluate(name, family, make, len(family), kind='change')
+                            ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/work/p03/src/stage30_lib.py", line 55, in evaluate
+    key = label(cfg); t, f0 = make(cfg, 'CNQ', 'close+next1000'); row, per = S25.score(b, t, f0)
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/work/p03/src/stage75_deep_designs.py", line 453, in make
+    r = year_refit(e.sd); a = 'A0_Z10' if r is None else self.choose(cfg, r, e)
+                                                         ~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/claude/work/p03/src/stage75_deep_designs.py", line 439, in choose
+    net, mu, sd, Xn, Ys, day, thr = self.fit(cfg, r); lim = max(1, int(np.searchsorted(day, e.i - 62)))
+                                    ~~~~~~~~^^^^^^^^
+  File "/home/claude/work/p03/src/stage75_deep_designs.py", line 429, in fit
+    qi = torch.randint(start, n, (64,)); lim = torch.tensor(np.searchsorted(day, day[qi.numpy()] - 62))
+RuntimeError: random_ expects 'from' to be less than 'to', but got from=72 >= to=72
+
+real	9m24.457s
+user	9m26.864s
+sys	0m0.806s

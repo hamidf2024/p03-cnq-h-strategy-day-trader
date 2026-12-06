@@ -1,0 +1,19 @@
+bench ready (9s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+BM {"actions": "base", "eta": 0.5, "explore": 1.0}                        | n 80 G  2.70 WR  97.5 S [8, 9, 10] GM [5, 9, 10] neg [1, 0, 0] worst [-24.0, 6.0, 6.0] | yrs4 2 P4 0.6178 | peers 7/18 | BE
+BM {"actions": "base", "eta": 0.5, "explore": 0.5}                        | n 80 G  2.70 WR  97.5 S [8, 9, 10] GM [5, 9, 10] neg [1, 0, 0] worst [-24.0, 6.0, 6.0] | yrs4 2 P4 0.6178 | peers 7/18 | BE
+BM {"actions": "plus", "eta": 0.5, "explore": 1.0}                        | n 78 G  2.69 WR  97.4 S [8, 9, 10] GM [4, 9, 10] neg [1, 0, 0] worst [-24.0, 6.0, 6.0] | yrs4 2 P4 0.5903 | peers 6/18 | BE
+BM {"actions": "plus", "eta": 0.5, "explore": 0.5}                        | n 78 G  2.69 WR  97.4 S [8, 9, 10] GM [4, 9, 10] neg [1, 0, 0] worst [-24.0, 6.0, 6.0] | yrs4 2 P4 0.5903 | peers 6/18 | BE
+BM {"actions": "base", "eta": 2.0, "explore": 1.0}                        | n 80 G  2.70 WR  97.5 S [8, 9, 10] GM [5, 9, 10] neg [1, 0, 0] worst [-24.0, 6.0, 6.0] | yrs4 2 P4 0.6178 | peers 7/18 | BE
+BM {"actions": "base", "eta": 2.0, "explore": 0.5}                        | n 80 G  2.70 WR  97.5 S [8, 9, 10] GM [5, 9, 10] neg [1, 0, 0] worst [-24.0, 6.0, 6.0] | yrs4 2 P4 0.6178 | peers 7/18 | BE
+BM {"actions": "plus", "eta": 2.0, "explore": 1.0}                        | n 78 G  2.69 WR  97.4 S [8, 9, 10] GM [4, 9, 10] neg [1, 0, 0] worst [-24.0, 6.0, 6.0] | yrs4 2 P4 0.5903 | peers 6/18 | BE
+BM {"actions": "plus", "eta": 2.0, "explore": 0.5}                        | n 78 G  2.69 WR  97.4 S [8, 9, 10] GM [4, 9, 10] neg [1, 0, 0] worst [-24.0, 6.0, 6.0] | yrs4 2 P4 0.5903 | peers 6/18 | BE
+PBO {'pbo': 0.2143, 'combinations': 70, 'configurations': 8, 'months': 32, 'logit_median': 0.956} | RC {'best': '{"actions": "base", "eta": 0.5, "explore": 1.0}', 'best_mean_monthly': 6.74, 'p_value': np.float64(0.0), 'configurations': 8}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 8, 'floor_all_years': 0, 'best_p4': 0.6178, 'Z_p4': 0.5617, 'pbo': 0.2143}
+acts BM {"actions": "base", "eta": 0.5, "explore": 1.0} {2021: {3: 3, 0: 2, 1: 2, 2: 2}, 2022: {3: 9}, 2023: {3: 10}} jul21 -24.0 end 0.28
+acts BM {"actions": "base", "eta": 0.5, "explore": 0.5} {2021: {3: 3, 0: 2, 1: 2, 2: 2}, 2022: {3: 9}, 2023: {3: 10}} jul21 -24.0 end 0.28
+acts BM {"actions": "plus", "eta": 0.5, "explore": 1.0} {2021: {0: 2, 1: 2, 2: 2, 3: 2, 4: 1}, 2022: {3: 9}, 2023: {3: 10}} jul21 -24.0 end 0.28
+acts BM {"actions": "plus", "eta": 0.5, "explore": 0.5} {2021: {0: 2, 1: 2, 2: 2, 3: 2, 4: 1}, 2022: {3: 9}, 2023: {3: 10}} jul21 -24.0 end 0.28
+acts BM {"actions": "base", "eta": 2.0, "explore": 1.0} {2021: {3: 3, 0: 2, 1: 2, 2: 2}, 2022: {3: 9}, 2023: {3: 10}} jul21 -24.0 end 1.12
+acts BM {"actions": "base", "eta": 2.0, "explore": 0.5} {2021: {3: 3, 0: 2, 1: 2, 2: 2}, 2022: {3: 9}, 2023: {3: 10}} jul21 -24.0 end 1.12
+acts BM {"actions": "plus", "eta": 2.0, "explore": 1.0} {2021: {0: 2, 1: 2, 2: 2, 3: 2, 4: 1}, 2022: {3: 9}, 2023: {3: 10}} jul21 -24.0 end 1.12
+acts BM {"actions": "plus", "eta": 2.0, "explore": 0.5} {2021: {0: 2, 1: 2, 2: 2, 3: 2, 4: 1}, 2022: {3: 9}, 2023: {3: 10}} jul21 -24.0 end 1.12

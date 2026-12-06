@@ -1,0 +1,11 @@
+bench ready (8s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+AY {"gate": "all", "hl": [10, 20, 60], "lam": 10.0}           | n 91 G  1.79 WR  92.3 S [6, 9, 5] GM [6, 7, 5] neg [2, 0, 0] worst [-57.0, 3.0, 0.06] | P4 0.2692 | bear days 271 skipped {'n': 52, 'G': 3.029} | B
+AY {"gate": "refiners", "hl": [10, 20, 60], "lam": 10.0}      | n 112 G  2.04 WR  93.8 S [7, 11, 9] GM [7, 10, 9] neg [2, 0, 0] worst [-57.0, 3.0, 0.06] | P4 0.6522 | bear days 271 skipped {'n': 31, 'G': 2.935} | BCE
+AY {"gate": "all", "hl": [20, 40, 120], "lam": 10.0}          | n 85 G  1.70 WR  91.8 S [6, 7, 5] GM [6, 6, 5] neg [2, 0, 0] worst [-57.0, 3.0, 0.06] | P4 0.201 | bear days 294 skipped {'n': 58, 'G': 3.029} | B
+AY {"gate": "refiners", "hl": [20, 40, 120], "lam": 10.0}     | n 109 G  2.02 WR  93.6 S [7, 10, 9] GM [7, 10, 9] neg [2, 0, 0] worst [-57.0, 6.0, 0.06] | P4 0.6522 | bear days 294 skipped {'n': 34, 'G': 2.946} | BCE
+AY {"gate": "all", "hl": [10, 20, 60], "lam": 50.0}           | n 89 G  1.93 WR  93.3 S [7, 8, 3] GM [7, 8, 3] neg [2, 0, 0] worst [-57.0, 9.0, 7.79] | P4 0.2622 | bear days 314 skipped {'n': 54, 'G': 2.751} | B
+AY {"gate": "refiners", "hl": [10, 20, 60], "lam": 50.0}      | n 112 G  2.18 WR  94.6 S [7, 10, 10] GM [7, 10, 10] neg [2, 0, 0] worst [-57.0, 6.0, 6.0] | P4 0.6623 | bear days 314 skipped {'n': 31, 'G': 2.432} | BCE
+AY {"gate": "all", "hl": [20, 40, 120], "lam": 50.0}          | n 90 G  1.95 WR  93.3 S [8, 8, 2] GM [8, 8, 2] neg [2, 0, 0] worst [-57.0, 9.0, 7.79] | P4 0.2695 | bear days 274 skipped {'n': 53, 'G': 2.731} | B
+AY {"gate": "refiners", "hl": [20, 40, 120], "lam": 50.0}     | n 112 G  2.19 WR  94.6 S [8, 10, 10] GM [8, 10, 10] neg [2, 0, 0] worst [-57.0, 6.0, 6.0] | P4 0.6653 | bear days 274 skipped {'n': 31, 'G': 2.406} | BCE
+PBO {'pbo': 0.3333, 'combinations': 6, 'configurations': 8, 'months': 32, 'logit_median': 0.589} | RC {'best': '{"gate": "refiners", "hl": [20, 40, 120], "lam": 50.0}', 'best_mean_monthly': 7.67, 'p_value': np.float64(0.0012), 'configurations': 8}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 4, 'floor_all_years': 0, 'best_p4': 0.6653, 'Z_p4': 0.5617, 'pbo': 0.3333}

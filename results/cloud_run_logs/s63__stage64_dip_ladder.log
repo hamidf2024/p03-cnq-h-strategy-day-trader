@@ -1,0 +1,11 @@
+bench ready (6s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+BH {"depths": [3.0]}                                                      | n 77 G  2.21 WR  94.8 S [7, 9, 10] GM [7, 9, 10] neg [2, 0, 0] worst [-42.0, 6.0, 6.0] | yrs4 2 P4 0.5617 | peers 8/18 | -
+BH {"depths": [3.0, 6.0]}                                                 | n 85 G  2.31 WR  95.3 S [7, 9, 10] GM [7, 9, 10] neg [2, 0, 0] worst [-39.0, 6.0, 6.0] | yrs4 2 P4 0.5617 | peers 8/18 | B
+BH {"depths": [2.0]}                                                      | n 77 G  1.92 WR  93.5 S [7, 9, 10] GM [7, 9, 10] neg [2, 0, 0] worst [-60.0, 6.0, 6.0] | yrs4 2 P4 0.5617 | peers 8/18 | -
+BH {"depths": [2.0, 4.0]}                                                 | n 92 G  2.14 WR  94.6 S [7, 9, 10] GM [7, 9, 10] neg [2, 0, 0] worst [-54.0, 6.0, 6.0] | yrs4 2 P4 0.5617 | peers 7/18 | -
+PBO {'pbo': 0.0429, 'combinations': 70, 'configurations': 4, 'months': 32, 'logit_median': 0.405} | RC {'best': '{"depths": [2.0, 4.0]}', 'best_mean_monthly': 6.157, 'p_value': np.float64(0.0), 'configurations': 4}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 0, 'best_p4': 0.5617, 'Z_p4': 0.5617, 'pbo': 0.0429}
+legs {"depths": [3.0]} {'dip3': {'n': 21, 'G': 2.411, 'stops': 1}, 'z': {'n': 56, 'G': 2.129, 'stops': 3}} jul21 -42.0
+legs {"depths": [3.0, 6.0]} {'dip3': {'n': 21, 'G': 2.411, 'stops': 1}, 'dip6': {'n': 8, 'G': 3.292, 'stops': 0}, 'z': {'n': 56, 'G': 2.129, 'stops': 3}} jul21 -39.0
+legs {"depths": [2.0]} {'dip2': {'n': 21, 'G': 1.377, 'stops': 2}, 'z': {'n': 56, 'G': 2.129, 'stops': 3}} jul21 -60.0
+legs {"depths": [2.0, 4.0]} {'dip2': {'n': 21, 'G': 1.377, 'stops': 2}, 'dip4': {'n': 15, 'G': 3.26, 'stops': 0}, 'z': {'n': 56, 'G': 2.129, 'stops': 3}} jul21 -54.0

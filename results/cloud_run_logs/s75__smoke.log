@@ -1,0 +1,28 @@
+bench ready (10s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+17:15:59 panel ready 861 sessions
+17:15:59 events {'close+next1000': 163, 'next1000+next1300': 163} pseudo 2316 related 2702
+17:15:59 counterfactual outcomes ready
+17:16:02 Z10 reference {'n': 54, 'G': 2.379, 'p_all_four': 0.6452}
+17:16:03 M1 samples 10807 slide share 0.178
+17:16:24 M1 fit 2021-01-01 samples 882
+17:16:30 M1 fit 2021-07-01 samples 2616
+17:16:31 M1 fit 2022-01-01 samples 4350
+17:16:32 M1 fit 2022-07-01 samples 5931
+17:16:33 M1 fit 2023-01-01 samples 7594
+17:16:34 M1 fit 2023-07-01 samples 9539
+CA {"b": 0.04, "points": "c2c3", "score": "stop_first"}                   | n 54 G  2.38 WR  94.4 S [7, 9, 9] GM [7, 9, 9] neg [2, 0, 0] worst [-20.0, 6.0, 6.0] | yrs4 2 P4 0.6452 | peers 6/18 | E
+CA {"b": 0.08, "points": "c2c3", "score": "stop_first"}                   | n 54 G  2.38 WR  94.4 S [7, 9, 9] GM [7, 9, 9] neg [2, 0, 0] worst [-20.0, 6.0, 6.0] | yrs4 2 P4 0.6452 | peers 6/18 | E
+CA {"b": 0.04, "points": "bar", "score": "stop_first"}                    | n 54 G  2.38 WR  94.4 S [7, 9, 9] GM [7, 9, 9] neg [2, 0, 0] worst [-20.0, 6.0, 6.0] | yrs4 2 P4 0.6452 | peers 6/18 | E
+CA {"b": 0.08, "points": "bar", "score": "stop_first"}                    | n 54 G  2.38 WR  94.4 S [7, 9, 9] GM [7, 9, 9] neg [2, 0, 0] worst [-20.0, 6.0, 6.0] | yrs4 2 P4 0.6452 | peers 6/18 | E
+CA {"b": 0.04, "points": "c2c3", "score": "slide"}                        | n 54 G  2.38 WR  94.4 S [7, 9, 9] GM [7, 9, 9] neg [2, 0, 0] worst [-20.0, 6.0, 6.0] | yrs4 2 P4 0.6452 | peers 6/18 | E
+CA {"b": 0.08, "points": "c2c3", "score": "slide"}                        | n 54 G  2.38 WR  94.4 S [7, 9, 9] GM [7, 9, 9] neg [2, 0, 0] worst [-20.0, 6.0, 6.0] | yrs4 2 P4 0.6452 | peers 6/18 | E
+CA {"b": 0.04, "points": "bar", "score": "slide"}                         | n 54 G  2.38 WR  94.4 S [7, 9, 9] GM [7, 9, 9] neg [2, 0, 0] worst [-20.0, 6.0, 6.0] | yrs4 2 P4 0.6452 | peers 6/18 | E
+CA {"b": 0.08, "points": "bar", "score": "slide"}                         | n 54 G  2.38 WR  94.4 S [7, 9, 9] GM [7, 9, 9] neg [2, 0, 0] worst [-20.0, 6.0, 6.0] | yrs4 2 P4 0.6452 | peers 6/18 | E
+PBO {'pbo': 1.0, 'combinations': 70, 'configurations': 8, 'months': 32, 'logit_median': 0.0} | RC {'best': '{"b": 0.04, "points": "c2c3", "score": "stop_first"}', 'best_mean_monthly': 4.015, 'p_value': np.float64(0.0), 'configurations': 8}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 8, 'floor_all_years': 0, 'best_p4': 0.6452, 'Z_p4': 0.5617, 'pbo': 1.0}
+17:18:36 CA july/vsZ10 {'{"b": 0.04, "points": "c2c3", "score": "stop_first"}': (-20.0, {'better': 0, 'worse': 0}), '{"b": 0.08, "points": "c2c3", "score": "stop_first"}': (-20.0, {'better': 0, 'worse': 0}), '{"b": 0.04, "points": "bar", "score": "stop_first"}': (-20.0, {'better': 0, 'worse': 0}), '{"b": 0.08, "points": "bar", "score": "stop_first"}': (-20.0, {'better': 0, 'worse': 0}), '{"b": 0.04, "points": "c2c3", "score": "slide"}': (-20.0, {'better': 0, 'worse': 0}), '{"b": 0.08, "points": "c2c3", "score": "slide"}': (-20.0, {'better': 0, 'worse': 0}), '{"b": 0.04, "points": "bar", "score": "slide"}': (-20.0, {'better': 0, 'worse': 0}), '{"b": 0.08, "points": "bar", "score": "slide"}': (-20.0, {'better': 0, 'worse': 0})}
+17:18:36 done
+
+real	2m54.581s
+user	2m44.715s
+sys	0m1.329s

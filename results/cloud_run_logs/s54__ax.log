@@ -1,0 +1,16 @@
+bench ready (7s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+candidates 143 2.238
+AX {"H": 10, "L": 250, "alpha": 0.05}       | n 22 G  3.07 WR 100.0 S [3, 9, 4] GM [1, 4, 0] neg [0, 0, 0] worst [3.0, 3.0, 3.0] | P4 0.0 | skipped {'n': 121, 'G': 2.087} | B
+AX {"H": 10, "L": 500, "alpha": 0.05}       | n 24 G  2.23 WR  91.7 S [0, 8, 5] GM [0, 4, 2] neg [0, 0, 1] worst [0.0, 3.0, -9.59] | P4 0.0 | skipped {'n': 119, 'G': 2.24} | -
+AX {"H": 20, "L": 250, "alpha": 0.05}       | n 2 G  3.10 WR 100.0 S [0, 2, 0] GM [0, 0, 0] neg [0, 0, 0] worst [0.0, 3.0, 0.0] | P4 0.0 | skipped {'n': 141, 'G': 2.226} | -
+AX {"H": 20, "L": 500, "alpha": 0.05}       | n 0 G   nan WR   nan S [0, 0, 0] GM [0, 0, 0] neg [0, 0, 0] worst [0.0, 0.0, 0.0] | P4 0.0 | skipped {'n': 143, 'G': 2.238} | -
+AX {"H": 10, "L": 250, "alpha": 0.1}        | n 63 G  2.31 WR  93.7 S [9, 12, 7] GM [5, 5, 3] neg [1, 0, 1] worst [-15.0, 3.0, -3.59] | P4 0.0295 | skipped {'n': 80, 'G': 2.184} | B
+AX {"H": 10, "L": 500, "alpha": 0.1}        | n 59 G  2.43 WR  94.9 S [9, 12, 8] GM [5, 5, 4] neg [1, 0, 1] worst [-15.0, 3.0, -3.59] | P4 0.0565 | skipped {'n': 84, 'G': 2.103} | B
+AX {"H": 20, "L": 250, "alpha": 0.1}        | n 39 G  3.06 WR 100.0 S [6, 9, 9] GM [2, 6, 3] neg [0, 0, 0] worst [3.0, 3.0, 3.0] | P4 0.0275 | skipped {'n': 104, 'G': 1.928} | B
+AX {"H": 20, "L": 500, "alpha": 0.1}        | n 37 G  2.52 WR  94.6 S [5, 10, 8] GM [1, 4, 3] neg [0, 0, 1] worst [3.0, 3.0, -9.59] | P4 0.0 | skipped {'n': 106, 'G': 2.138} | B
+AX {"H": 10, "L": 250, "alpha": 0.2}        | n 105 G  2.29 WR  94.3 S [8, 12, 9] GM [7, 10, 6] neg [2, 0, 0] worst [-30.0, 3.0, 0.06] | P4 0.5645 | skipped {'n': 38, 'G': 2.098} | BE
+AX {"H": 10, "L": 500, "alpha": 0.2}        | n 105 G  2.29 WR  94.3 S [8, 12, 9] GM [7, 10, 8] neg [2, 0, 0] worst [-30.0, 3.0, 0.06] | P4 0.6435 | skipped {'n': 38, 'G': 2.096} | BCE
+AX {"H": 20, "L": 250, "alpha": 0.2}        | n 109 G  2.13 WR  93.6 S [8, 12, 9] GM [6, 10, 8] neg [2, 0, 1] worst [-45.0, 3.0, -3.59] | P4 0.6075 | skipped {'n': 34, 'G': 2.57} | BE
+AX {"H": 20, "L": 500, "alpha": 0.2}        | n 109 G  2.15 WR  93.6 S [8, 12, 9] GM [6, 9, 8] neg [2, 0, 0] worst [-45.0, 3.0, 0.06] | P4 0.5795 | skipped {'n': 34, 'G': 2.522} | BE
+PBO {'pbo': 0.0, 'combinations': 70, 'configurations': 12, 'months': 32, 'logit_median': 0.811} | RC {'best': '{"H": 10, "L": 500, "alpha": 0.2}', 'best_mean_monthly': 7.512, 'p_value': np.float64(0.0), 'configurations': 12}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 4, 'floor_all_years': 6, 'best_p4': 0.6435, 'Z_p4': 0.5617, 'pbo': 0.0}

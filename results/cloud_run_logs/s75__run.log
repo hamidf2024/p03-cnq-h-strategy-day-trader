@@ -1,0 +1,178 @@
+bench ready (11s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+17:44:02 panel ready 861 sessions
+17:44:02 events {'close+next1000': 163, 'next1000+next1300': 163} pseudo 4632 related 5404
+17:44:03 counterfactual outcomes ready
+17:44:07 Z10 reference {'n': 54, 'G': 2.379, 'p_all_four': 0.6452}
+17:44:09 M1 samples 22010 slide share 0.177
+17:44:29 M1 fit 2021-01-01 samples 1894
+17:44:52 M1 fit 2021-07-01 samples 5338
+17:45:12 M1 fit 2022-01-01 samples 9057
+17:45:40 M1 fit 2022-07-01 samples 12107
+17:46:14 M1 fit 2023-01-01 samples 15494
+17:46:59 M1 fit 2023-07-01 samples 19500
+CA {"b": 0.04, "points": "c2c3", "score": "stop_first"}                   | n 54 G  1.94 WR  87.0 S [7, 8, 8] GM [7, 8, 8] neg [2, 1, 1] worst [-20.0, -3.28, -7.91] | yrs4 2 P4 0.5805 | peers 4/18 | E
+CA {"b": 0.08, "points": "c2c3", "score": "stop_first"}                   | n 54 G  1.60 WR  79.6 S [7, 8, 6] GM [7, 8, 6] neg [2, 1, 3] worst [-20.0, -3.28, -6.1] | yrs4 1 P4 0.3952 | peers 3/18 | -
+CA {"b": 0.04, "points": "bar", "score": "stop_first"}                    | n 54 G  1.68 WR  83.3 S [7, 7, 8] GM [7, 7, 7] neg [2, 2, 1] worst [-20.0, -5.72, -7.84] | yrs4 1 P4 0.438 | peers 3/18 | -
+CA {"b": 0.08, "points": "bar", "score": "stop_first"}                    | n 54 G  1.67 WR  81.5 S [7, 7, 7] GM [7, 7, 7] neg [2, 2, 1] worst [-20.0, -3.53, -7.84] | yrs4 1 P4 0.438 | peers 3/18 | -
+CA {"b": 0.04, "points": "c2c3", "score": "slide"}                        | n 54 G  1.93 WR  85.2 S [6, 7, 9] GM [6, 6, 9] neg [2, 2, 0] worst [-20.0, -3.28, 6.0] | yrs4 1 P4 0.4375 | peers 4/18 | -
+CA {"b": 0.08, "points": "c2c3", "score": "slide"}                        | n 54 G  1.71 WR  83.3 S [6, 7, 8] GM [6, 6, 7] neg [2, 2, 1] worst [-20.0, -3.28, -1.54] | yrs4 1 P4 0.2955 | peers 3/18 | -
+CA {"b": 0.04, "points": "bar", "score": "slide"}                         | n 54 G  1.81 WR  87.0 S [6, 7, 9] GM [6, 5, 9] neg [2, 2, 0] worst [-20.0, -3.53, 6.0] | yrs4 1 P4 0.3648 | peers 5/18 | -
+CA {"b": 0.08, "points": "bar", "score": "slide"}                         | n 54 G  1.65 WR  85.2 S [6, 6, 9] GM [6, 5, 8] neg [2, 2, 0] worst [-20.0, -3.53, 2.63] | yrs4 1 P4 0.3028 | peers 3/18 | -
+PBO {'pbo': 0.5714, 'combinations': 70, 'configurations': 8, 'months': 32, 'logit_median': -0.223} | RC {'best': '{"b": 0.04, "points": "c2c3", "score": "stop_first"}', 'best_mean_monthly': 3.27, 'p_value': np.float64(0.0), 'configurations': 8}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 1, 'floor_all_years': 0, 'best_p4': 0.5805, 'Z_p4': 0.5617, 'pbo': 0.5714}
+17:50:14 CA july/vsZ10 {'{"b": 0.04, "points": "c2c3", "score": "stop_first"}': (-20.0, {'better': 0, 'worse': 2}), '{"b": 0.08, "points": "c2c3", "score": "stop_first"}': (-20.0, {'better': 0, 'worse': 4}), '{"b": 0.04, "points": "bar", "score": "stop_first"}': (-20.0, {'better': 0, 'worse': 4}), '{"b": 0.08, "points": "bar", "score": "stop_first"}': (-20.0, {'better': 0, 'worse': 4}), '{"b": 0.04, "points": "c2c3", "score": "slide"}': (-20.0, {'better': 0, 'worse': 4}), '{"b": 0.08, "points": "c2c3", "score": "slide"}': (-20.0, {'better': 0, 'worse': 6}), '{"b": 0.04, "points": "bar", "score": "slide"}': (-20.0, {'better': 0, 'worse': 5}), '{"b": 0.08, "points": "bar", "score": "slide"}': (-20.0, {'better': 0, 'worse': 6})}
+17:50:25 M2 fit 2021-01-01 group 1144
+17:50:50 M2 fit 2021-07-01 group 2743
+17:51:03 M2 fit 2022-01-01 group 4394
+17:51:15 M2 fit 2022-07-01 group 5993
+17:51:30 M2 fit 2023-01-01 group 7644
+17:51:43 M2 fit 2023-07-01 group 9256
+CB {"head": "mahalanobis", "mask": "group", "points": "c2"}               | n 54 G  1.40 WR  75.9 S [7, 5, 7] GM [7, 3, 7] neg [2, 3, 2] worst [-20.0, -5.13, -0.71] | yrs4 1 P4 0.1583 | peers 1/18 | -
+CB {"head": "deep_sad", "mask": "group", "points": "c2"}                  | n 54 G  2.16 WR  83.3 S [6, 8, 8] GM [6, 7, 8] neg [3, 1, 1] worst [-7.0, -3.28, -4.09] | yrs4 1 P4 0.526 | peers 2/18 | -
+CB {"head": "mahalanobis", "mask": "group", "points": "c2c3"}             | n 54 G  2.25 WR  90.7 S [7, 9, 8] GM [7, 9, 8] neg [2, 0, 1] worst [-20.0, 6.0, -0.71] | yrs4 2 P4 0.6275 | peers 6/18 | E
+CB {"head": "deep_sad", "mask": "group", "points": "c2c3"}                | n 54 G  1.97 WR  87.0 S [7, 8, 8] GM [7, 7, 8] neg [2, 1, 1] worst [-20.0, -3.28, -4.09] | yrs4 1 P4 0.5232 | peers 2/18 | -
+17:56:26 M2 fit 2021-01-01 random 1144
+17:56:44 M2 fit 2021-07-01 random 2743
+17:56:55 M2 fit 2022-01-01 random 4394
+17:57:06 M2 fit 2022-07-01 random 5993
+17:57:19 M2 fit 2023-01-01 random 7644
+17:57:32 M2 fit 2023-07-01 random 9256
+CB {"head": "mahalanobis", "mask": "random", "points": "c2"}              | n 54 G  1.53 WR  77.8 S [7, 5, 8] GM [7, 3, 8] neg [2, 3, 1] worst [-20.0, -5.13, -0.71] | yrs4 1 P4 0.24 | peers 1/18 | -
+CB {"head": "deep_sad", "mask": "random", "points": "c2"}                 | n 54 G  1.71 WR  81.5 S [7, 7, 8] GM [6, 5, 8] neg [2, 2, 1] worst [-20.0, -3.28, -4.09] | yrs4 1 P4 0.3003 | peers 1/18 | -
+CB {"head": "mahalanobis", "mask": "random", "points": "c2c3"}            | n 54 G  2.01 WR  87.0 S [7, 8, 8] GM [7, 8, 8] neg [2, 1, 1] worst [-20.0, -5.13, -0.71] | yrs4 2 P4 0.5545 | peers 2/18 | -
+CB {"head": "deep_sad", "mask": "random", "points": "c2c3"}               | n 54 G  2.15 WR  90.7 S [7, 7, 9] GM [5, 7, 9] neg [1, 1, 0] worst [-20.0, -3.28, 6.0] | yrs4 1 P4 0.469 | peers 5/18 | -
+PBO {'pbo': 0.5, 'combinations': 70, 'configurations': 8, 'months': 32, 'logit_median': 0.112} | RC {'best': '{"head": "mahalanobis", "mask": "group", "points": "c2c3"}', 'best_mean_monthly': 3.806, 'p_value': np.float64(0.0), 'configurations': 8}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 1, 'floor_all_years': 1, 'best_p4': 0.6275, 'Z_p4': 0.5617, 'pbo': 0.5}
+18:01:42 CB july/vsZ10 {'{"head": "mahalanobis", "mask": "group", "points": "c2"}': (-20.0, {'better': 0, 'worse': 8}), '{"head": "deep_sad", "mask": "group", "points": "c2"}': (-2.09, {'better': 1, 'worse': 4}), '{"head": "mahalanobis", "mask": "group", "points": "c2c3"}': (-20.0, {'better': 0, 'worse': 1}), '{"head": "deep_sad", "mask": "group", "points": "c2c3"}': (-20.0, {'better': 0, 'worse': 3}), '{"head": "mahalanobis", "mask": "random", "points": "c2"}': (-20.0, {'better': 0, 'worse': 7}), '{"head": "deep_sad", "mask": "random", "points": "c2"}': (-20.0, {'better': 0, 'worse': 6}), '{"head": "mahalanobis", "mask": "random", "points": "c2c3"}': (-20.0, {'better': 0, 'worse': 2}), '{"head": "deep_sad", "mask": "random", "points": "c2c3"}': (-20.0, {'better': 0, 'worse': 4})}
+CC {"menu": "base", "objective": "full", "train": "real+pseudo"}          | n 60 G  2.71 WR  91.7 S [4, 9, 9] GM [0, 9, 9] neg [1, 0, 0] worst [-10.0, 6.0, 6.0] | yrs4 2 P4 0.4193 | peers 6/18 | B
+CC {"menu": "base", "objective": "full", "train": "pseudo"}               | n 75 G  2.06 WR  92.0 S [7, 9, 8] GM [7, 9, 8] neg [2, 0, 1] worst [-38.89, 5.2, -1.0] | yrs4 2 P4 0.6268 | peers 4/18 | E
+CC {"menu": "base", "objective": "gm_floor", "train": "real+pseudo"}      | n 64 G  2.52 WR  90.6 S [4, 9, 8] GM [0, 9, 8] neg [1, 0, 1] worst [-10.0, 6.0, -1.0] | yrs4 2 P4 0.3575 | peers 5/18 | -
+CC {"menu": "base", "objective": "gm_floor", "train": "pseudo"}           | n 72 G  2.00 WR  91.7 S [7, 9, 8] GM [7, 9, 8] neg [2, 0, 1] worst [-38.89, 5.2, -1.0] | yrs4 2 P4 0.6268 | peers 4/18 | E
+CC {"menu": "fallback", "objective": "full", "train": "real+pseudo"}      | n 53 G  2.32 WR  92.5 S [8, 10, 8] GM [0, 10, 8] neg [1, 1, 0] worst [-10.0, -20.0, 0.0] | yrs4 1 P4 0.263 | peers 2/18 | -
+CC {"menu": "fallback", "objective": "full", "train": "pseudo"}           | n 66 G  1.61 WR  89.4 S [7, 10, 9] GM [7, 10, 9] neg [2, 1, 0] worst [-20.0, -40.02, 6.0] | yrs4 1 P4 0.4165 | peers 4/18 | -
+CC {"menu": "fallback", "objective": "gm_floor", "train": "real+pseudo"}  | n 60 G  2.03 WR  91.7 S [7, 10, 9] GM [7, 10, 9] neg [2, 1, 0] worst [-20.0, -20.0, 6.0] | yrs4 1 P4 0.4165 | peers 4/18 | -
+CC {"menu": "fallback", "objective": "gm_floor", "train": "pseudo"}       | n 66 G  1.60 WR  89.4 S [7, 10, 9] GM [7, 10, 9] neg [2, 1, 0] worst [-20.0, -40.02, 6.0] | yrs4 1 P4 0.4165 | peers 4/18 | -
+PBO {'pbo': 0.4571, 'combinations': 70, 'configurations': 8, 'months': 32, 'logit_median': 0.223} | RC {'best': '{"menu": "base", "objective": "full", "train": "real+pseudo"}', 'best_mean_monthly': 5.079, 'p_value': np.float64(0.0), 'configurations': 8}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 2, 'floor_all_years': 2, 'best_p4': 0.6268, 'Z_p4': 0.5617, 'pbo': 0.4571}
+18:06:07 CC july/vsZ10 {'{"menu": "base", "objective": "full", "train": "real+pseudo"': (-10.0, {'better': 1, 'worse': 7}), '{"menu": "base", "objective": "full", "train": "pseudo"}': (-38.89, {'better': 0, 'worse': 1}), '{"menu": "base", "objective": "gm_floor", "train": "real+pse': (-10.0, {'better': 1, 'worse': 8}), '{"menu": "base", "objective": "gm_floor", "train": "pseudo"}': (-38.89, {'better': 0, 'worse': 1}), '{"menu": "fallback", "objective": "full", "train": "real+pse': (-10.0, {'better': 2, 'worse': 9}), '{"menu": "fallback", "objective": "full", "train": "pseudo"}': (-20.0, {'better': 1, 'worse': 1}), '{"menu": "fallback", "objective": "gm_floor", "train": "real': (-20.0, {'better': 1, 'worse': 1}), '{"menu": "fallback", "objective": "gm_floor", "train": "pseu': (-20.0, {'better': 1, 'worse': 1})}
+CD {"K": 64, "lam": 0.0, "pool": "producers"}                             | n 48 G  2.57 WR  87.5 S [5, 8, 8] GM [1, 5, 5] neg [1, 0, 0] worst [-10.0, 0.0, 0.0] | yrs4 0 P4 0.022 | peers 0/18 | -
+CD {"K": 64, "lam": 1.0, "pool": "producers"}                             | n 52 G  2.63 WR  88.5 S [4, 8, 9] GM [1, 7, 4] neg [1, 0, 0] worst [-10.0, 0.0, 3.0] | yrs4 0 P4 0.058 | peers 0/18 | -
+CD {"K": 256, "lam": 0.0, "pool": "producers"}                            | n 50 G  2.57 WR  88.0 S [5, 8, 8] GM [1, 7, 3] neg [1, 0, 0] worst [-10.0, 0.0, 0.0] | yrs4 0 P4 0.0783 | peers 1/18 | -
+CD {"K": 256, "lam": 1.0, "pool": "producers"}                            | n 47 G  2.62 WR  87.2 S [6, 8, 7] GM [1, 6, 2] neg [1, 0, 0] worst [-10.0, 0.0, 0.0] | yrs4 0 P4 0.0267 | peers 0/18 | -
+CD {"K": 64, "lam": 0.0, "pool": "plus_related"}                          | n 41 G  2.33 WR  80.5 S [5, 7, 7] GM [2, 5, 1] neg [1, 0, 0] worst [-10.0, 0.0, 0.0] | yrs4 0 P4 0.001 | peers 0/18 | -
+CD {"K": 64, "lam": 1.0, "pool": "plus_related"}                          | n 44 G  2.41 WR  81.8 S [6, 6, 7] GM [2, 5, 2] neg [1, 0, 0] worst [-10.0, 0.0, 0.0] | yrs4 0 P4 0.003 | peers 0/18 | -
+CD {"K": 256, "lam": 0.0, "pool": "plus_related"}                         | n 46 G  2.56 WR  87.0 S [5, 8, 8] GM [2, 5, 3] neg [1, 0, 0] worst [-10.0, 0.0, 0.0] | yrs4 0 P4 0.0032 | peers 0/18 | -
+CD {"K": 256, "lam": 1.0, "pool": "plus_related"}                         | n 50 G  2.57 WR  88.0 S [5, 8, 8] GM [3, 8, 1] neg [1, 0, 0] worst [-10.0, 0.0, 0.0] | yrs4 1 P4 0.095 | peers 1/18 | -
+PBO {'pbo': 0.7429, 'combinations': 70, 'configurations': 8, 'months': 32, 'logit_median': -0.693} | RC {'best': '{"K": 64, "lam": 1.0, "pool": "producers"}', 'best_mean_monthly': 4.28, 'p_value': np.float64(0.0002), 'configurations': 8}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 8, 'best_p4': 0.095, 'Z_p4': 0.5617, 'pbo': 0.7429}
+18:13:21 CD july/vsZ10 {'{"K": 64, "lam": 0.0, "pool": "producers"}': (-10.0, {'better': 1, 'worse': 14}), '{"K": 64, "lam": 1.0, "pool": "producers"}': (-10.0, {'better': 1, 'worse': 13}), '{"K": 256, "lam": 0.0, "pool": "producers"}': (-10.0, {'better': 1, 'worse': 14}), '{"K": 256, "lam": 1.0, "pool": "producers"}': (-10.0, {'better': 1, 'worse': 16}), '{"K": 64, "lam": 0.0, "pool": "plus_related"}': (-10.0, {'better': 1, 'worse': 17}), '{"K": 64, "lam": 1.0, "pool": "plus_related"}': (-10.0, {'better': 1, 'worse': 16}), '{"K": 256, "lam": 0.0, "pool": "plus_related"}': (-10.0, {'better': 1, 'worse': 15}), '{"K": 256, "lam": 1.0, "pool": "plus_related"}': (-10.0, {'better': 1, 'worse': 13})}
+18:13:39 M5 fit {'res': '30min', 'hazard': 'gru', 'sup': 'likelihood', 'points': 'c2c3', 'b': 0.04} 2021-01-01
+18:13:58 M5 fit {'res': '30min', 'hazard': 'gru', 'sup': 'likelihood', 'points': 'c2c3', 'b': 0.04} 2021-07-01
+18:14:06 M5 fit {'res': '30min', 'hazard': 'gru', 'sup': 'likelihood', 'points': 'c2c3', 'b': 0.04} 2022-01-01
+18:14:21 M5 fit {'res': '30min', 'hazard': 'gru', 'sup': 'likelihood', 'points': 'c2c3', 'b': 0.04} 2022-07-01
+18:14:35 M5 fit {'res': '30min', 'hazard': 'gru', 'sup': 'likelihood', 'points': 'c2c3', 'b': 0.04} 2023-01-01
+18:14:54 M5 fit {'res': '30min', 'hazard': 'gru', 'sup': 'likelihood', 'points': 'c2c3', 'b': 0.04} 2023-07-01
+CE {"b": 0.04, "hazard": "gru", "points": "c2c3", "res": "30min", "sup":  | n 54 G  1.96 WR  87.0 S [6, 8, 9] GM [5, 7, 9] neg [3, 1, 0] worst [-20.0, -3.28, 6.0] | yrs4 1 P4 0.4645 | peers 4/18 | -
+18:15:14 M5 fit {'res': '30min', 'hazard': 'gru', 'sup': 'weak', 'points': 'c2c3', 'b': 0.04} 2021-01-01
+18:15:31 M5 fit {'res': '30min', 'hazard': 'gru', 'sup': 'weak', 'points': 'c2c3', 'b': 0.04} 2021-07-01
+18:15:40 M5 fit {'res': '30min', 'hazard': 'gru', 'sup': 'weak', 'points': 'c2c3', 'b': 0.04} 2022-01-01
+18:15:53 M5 fit {'res': '30min', 'hazard': 'gru', 'sup': 'weak', 'points': 'c2c3', 'b': 0.04} 2022-07-01
+18:16:07 M5 fit {'res': '30min', 'hazard': 'gru', 'sup': 'weak', 'points': 'c2c3', 'b': 0.04} 2023-01-01
+18:16:27 M5 fit {'res': '30min', 'hazard': 'gru', 'sup': 'weak', 'points': 'c2c3', 'b': 0.04} 2023-07-01
+CE {"b": 0.04, "hazard": "gru", "points": "c2c3", "res": "30min", "sup":  | n 54 G  1.96 WR  87.0 S [6, 8, 9] GM [5, 7, 9] neg [3, 1, 0] worst [-20.0, -3.28, 6.0] | yrs4 1 P4 0.4645 | peers 5/18 | -
+18:16:45 M5 fit {'res': '30min', 'hazard': 'constant', 'sup': 'likelihood', 'points': 'c2c3', 'b': 0.04} 2021-01-01
+18:17:02 M5 fit {'res': '30min', 'hazard': 'constant', 'sup': 'likelihood', 'points': 'c2c3', 'b': 0.04} 2021-07-01
+18:17:07 M5 fit {'res': '30min', 'hazard': 'constant', 'sup': 'likelihood', 'points': 'c2c3', 'b': 0.04} 2022-01-01
+18:17:18 M5 fit {'res': '30min', 'hazard': 'constant', 'sup': 'likelihood', 'points': 'c2c3', 'b': 0.04} 2022-07-01
+18:17:28 M5 fit {'res': '30min', 'hazard': 'constant', 'sup': 'likelihood', 'points': 'c2c3', 'b': 0.04} 2023-01-01
+18:17:44 M5 fit {'res': '30min', 'hazard': 'constant', 'sup': 'likelihood', 'points': 'c2c3', 'b': 0.04} 2023-07-01
+CE {"b": 0.04, "hazard": "constant", "points": "c2c3", "res": "30min", "s | n 54 G  2.21 WR  90.7 S [7, 8, 9] GM [7, 8, 9] neg [2, 1, 0] worst [-20.0, -3.28, 6.0] | yrs4 2 P4 0.625 | peers 5/18 | E
+18:18:03 M5 fit {'res': '30min', 'hazard': 'constant', 'sup': 'weak', 'points': 'c2c3', 'b': 0.04} 2021-01-01
+18:18:20 M5 fit {'res': '30min', 'hazard': 'constant', 'sup': 'weak', 'points': 'c2c3', 'b': 0.04} 2021-07-01
+18:18:26 M5 fit {'res': '30min', 'hazard': 'constant', 'sup': 'weak', 'points': 'c2c3', 'b': 0.04} 2022-01-01
+18:18:37 M5 fit {'res': '30min', 'hazard': 'constant', 'sup': 'weak', 'points': 'c2c3', 'b': 0.04} 2022-07-01
+18:18:48 M5 fit {'res': '30min', 'hazard': 'constant', 'sup': 'weak', 'points': 'c2c3', 'b': 0.04} 2023-01-01
+18:19:05 M5 fit {'res': '30min', 'hazard': 'constant', 'sup': 'weak', 'points': 'c2c3', 'b': 0.04} 2023-07-01
+CE {"b": 0.04, "hazard": "constant", "points": "c2c3", "res": "30min", "s | n 54 G  2.21 WR  90.7 S [7, 8, 9] GM [7, 8, 9] neg [2, 1, 0] worst [-20.0, -3.28, 6.0] | yrs4 2 P4 0.625 | peers 5/18 | E
+18:19:21 M5 fit {'res': 'daily', 'hazard': 'gru', 'sup': 'likelihood', 'points': 'c2c3', 'b': 0.04} 2021-01-01
+18:19:35 M5 fit {'res': 'daily', 'hazard': 'gru', 'sup': 'likelihood', 'points': 'c2c3', 'b': 0.04} 2021-07-01
+18:19:37 M5 fit {'res': 'daily', 'hazard': 'gru', 'sup': 'likelihood', 'points': 'c2c3', 'b': 0.04} 2022-01-01
+18:19:39 M5 fit {'res': 'daily', 'hazard': 'gru', 'sup': 'likelihood', 'points': 'c2c3', 'b': 0.04} 2022-07-01
+18:19:41 M5 fit {'res': 'daily', 'hazard': 'gru', 'sup': 'likelihood', 'points': 'c2c3', 'b': 0.04} 2023-01-01
+18:19:42 M5 fit {'res': 'daily', 'hazard': 'gru', 'sup': 'likelihood', 'points': 'c2c3', 'b': 0.04} 2023-07-01
+CE {"b": 0.04, "hazard": "gru", "points": "c2c3", "res": "daily", "sup":  | n 54 G  2.19 WR  90.7 S [7, 9, 8] GM [7, 9, 8] neg [2, 0, 1] worst [-20.0, 6.0, -4.09] | yrs4 2 P4 0.6235 | peers 3/18 | E
+18:19:59 M5 fit {'res': 'daily', 'hazard': 'gru', 'sup': 'weak', 'points': 'c2c3', 'b': 0.04} 2021-01-01
+18:20:11 M5 fit {'res': 'daily', 'hazard': 'gru', 'sup': 'weak', 'points': 'c2c3', 'b': 0.04} 2021-07-01
+18:20:13 M5 fit {'res': 'daily', 'hazard': 'gru', 'sup': 'weak', 'points': 'c2c3', 'b': 0.04} 2022-01-01
+18:20:15 M5 fit {'res': 'daily', 'hazard': 'gru', 'sup': 'weak', 'points': 'c2c3', 'b': 0.04} 2022-07-01
+18:20:17 M5 fit {'res': 'daily', 'hazard': 'gru', 'sup': 'weak', 'points': 'c2c3', 'b': 0.04} 2023-01-01
+18:20:20 M5 fit {'res': 'daily', 'hazard': 'gru', 'sup': 'weak', 'points': 'c2c3', 'b': 0.04} 2023-07-01
+CE {"b": 0.04, "hazard": "gru", "points": "c2c3", "res": "daily", "sup":  | n 54 G  1.94 WR  87.0 S [7, 8, 8] GM [7, 8, 8] neg [2, 1, 1] worst [-20.0, -5.13, -4.09] | yrs4 2 P4 0.5595 | peers 3/18 | -
+18:20:35 M5 fit {'res': 'daily', 'hazard': 'constant', 'sup': 'likelihood', 'points': 'c2c3', 'b': 0.04} 2021-01-01
+18:20:46 M5 fit {'res': 'daily', 'hazard': 'constant', 'sup': 'likelihood', 'points': 'c2c3', 'b': 0.04} 2021-07-01
+18:20:48 M5 fit {'res': 'daily', 'hazard': 'constant', 'sup': 'likelihood', 'points': 'c2c3', 'b': 0.04} 2022-01-01
+18:20:49 M5 fit {'res': 'daily', 'hazard': 'constant', 'sup': 'likelihood', 'points': 'c2c3', 'b': 0.04} 2022-07-01
+18:20:51 M5 fit {'res': 'daily', 'hazard': 'constant', 'sup': 'likelihood', 'points': 'c2c3', 'b': 0.04} 2023-01-01
+18:20:52 M5 fit {'res': 'daily', 'hazard': 'constant', 'sup': 'likelihood', 'points': 'c2c3', 'b': 0.04} 2023-07-01
+CE {"b": 0.04, "hazard": "constant", "points": "c2c3", "res": "daily", "s | n 54 G  2.14 WR  90.7 S [7, 8, 9] GM [7, 8, 9] neg [2, 1, 0] worst [-20.0, -5.13, 6.0] | yrs4 2 P4 0.6005 | peers 4/18 | E
+18:21:06 M5 fit {'res': 'daily', 'hazard': 'constant', 'sup': 'weak', 'points': 'c2c3', 'b': 0.04} 2021-01-01
+18:21:17 M5 fit {'res': 'daily', 'hazard': 'constant', 'sup': 'weak', 'points': 'c2c3', 'b': 0.04} 2021-07-01
+18:21:19 M5 fit {'res': 'daily', 'hazard': 'constant', 'sup': 'weak', 'points': 'c2c3', 'b': 0.04} 2022-01-01
+18:21:20 M5 fit {'res': 'daily', 'hazard': 'constant', 'sup': 'weak', 'points': 'c2c3', 'b': 0.04} 2022-07-01
+18:21:21 M5 fit {'res': 'daily', 'hazard': 'constant', 'sup': 'weak', 'points': 'c2c3', 'b': 0.04} 2023-01-01
+18:21:22 M5 fit {'res': 'daily', 'hazard': 'constant', 'sup': 'weak', 'points': 'c2c3', 'b': 0.04} 2023-07-01
+CE {"b": 0.04, "hazard": "constant", "points": "c2c3", "res": "daily", "s | n 54 G  2.14 WR  90.7 S [7, 8, 9] GM [7, 8, 9] neg [2, 1, 0] worst [-20.0, -5.13, 6.0] | yrs4 2 P4 0.6005 | peers 3/18 | E
+PBO {'pbo': 0.6286, 'combinations': 70, 'configurations': 8, 'months': 32, 'logit_median': -0.223} | RC {'best': '{"b": 0.04, "hazard": "constant", "points": "c2c3", "res": "30min", "sup": "likelihood"}', 'best_mean_monthly': 3.725, 'p_value': np.float64(0.0), 'configurations': 8}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 5, 'floor_all_years': 0, 'best_p4': 0.625, 'Z_p4': 0.5617, 'pbo': 0.6286}
+18:21:25 CE july/vsZ10 {'{"b": 0.04, "hazard": "gru", "points": "c2c3", "res": "30min': (-20.0, {'better': 0, 'worse': 4}), '{"b": 0.04, "hazard": "constant", "points": "c2c3", "res": "': (-20.0, {'better': 0, 'worse': 1}), '{"b": 0.04, "hazard": "gru", "points": "c2c3", "res": "daily': (-20.0, {'better': 0, 'worse': 2})}
+18:21:40 M6 fit ('asset', 'peh', Timestamp('2021-01-01 00:00:00'))
+18:21:56 M6 fit ('asset', 'peh', Timestamp('2021-07-01 00:00:00'))
+18:22:03 M6 fit ('asset', 'peh', Timestamp('2022-01-01 00:00:00'))
+18:22:10 M6 fit ('asset', 'peh', Timestamp('2022-07-01 00:00:00'))
+18:22:17 M6 fit ('asset', 'peh', Timestamp('2023-01-01 00:00:00'))
+18:22:24 M6 fit ('asset', 'peh', Timestamp('2023-07-01 00:00:00'))
+CF {"alpha": 0.08, "loss": "asset", "rep": "peh"}                         | n 54 G  0.55 WR  59.3 S [4, 5, 4] GM [2, 2, 2] neg [4, 3, 5] worst [-2.09, -5.13, -6.1] | yrs4 0 P4 0.0003 | peers 0/18 | -
+CF {"alpha": 0.15, "loss": "asset", "rep": "peh"}                         | n 54 G  0.55 WR  59.3 S [4, 5, 4] GM [2, 2, 2] neg [4, 3, 5] worst [-2.09, -5.13, -6.1] | yrs4 0 P4 0.0003 | peers 0/18 | -
+18:23:11 M6 fit ('asset', 'hand', Timestamp('2021-01-01 00:00:00'))
+18:23:28 M6 fit ('asset', 'hand', Timestamp('2021-07-01 00:00:00'))
+18:23:35 M6 fit ('asset', 'hand', Timestamp('2022-01-01 00:00:00'))
+18:23:42 M6 fit ('asset', 'hand', Timestamp('2022-07-01 00:00:00'))
+18:23:49 M6 fit ('asset', 'hand', Timestamp('2023-01-01 00:00:00'))
+18:23:57 M6 fit ('asset', 'hand', Timestamp('2023-07-01 00:00:00'))
+CF {"alpha": 0.08, "loss": "asset", "rep": "hand"}                        | n 54 G  0.20 WR  55.6 S [3, 4, 4] GM [2, 0, 1] neg [4, 4, 5] worst [-4.2, -5.13, -6.1] | yrs4 0 P4 0.0 | peers 0/18 | -
+CF {"alpha": 0.15, "loss": "asset", "rep": "hand"}                        | n 54 G  0.20 WR  55.6 S [3, 4, 4] GM [2, 0, 1] neg [4, 4, 5] worst [-4.2, -5.13, -6.1] | yrs4 0 P4 0.0 | peers 0/18 | -
+18:24:43 M6 fit ('peer_median', 'peh', Timestamp('2021-01-01 00:00:00'))
+18:24:59 M6 fit ('peer_median', 'peh', Timestamp('2021-07-01 00:00:00'))
+18:25:06 M6 fit ('peer_median', 'peh', Timestamp('2022-01-01 00:00:00'))
+18:25:12 M6 fit ('peer_median', 'peh', Timestamp('2022-07-01 00:00:00'))
+18:25:19 M6 fit ('peer_median', 'peh', Timestamp('2023-01-01 00:00:00'))
+18:25:25 M6 fit ('peer_median', 'peh', Timestamp('2023-07-01 00:00:00'))
+CF {"alpha": 0.08, "loss": "peer_median", "rep": "peh"}                   | n 54 G  0.70 WR  61.1 S [4, 5, 5] GM [2, 3, 4] neg [4, 4, 3] worst [-2.09, -5.85, -6.1] | yrs4 0 P4 0.0005 | peers 1/18 | -
+CF {"alpha": 0.15, "loss": "peer_median", "rep": "peh"}                   | n 54 G  0.70 WR  61.1 S [4, 5, 5] GM [2, 3, 4] neg [4, 4, 3] worst [-2.09, -5.85, -6.1] | yrs4 0 P4 0.0005 | peers 1/18 | -
+18:26:08 M6 fit ('peer_median', 'hand', Timestamp('2021-01-01 00:00:00'))
+18:26:24 M6 fit ('peer_median', 'hand', Timestamp('2021-07-01 00:00:00'))
+18:26:30 M6 fit ('peer_median', 'hand', Timestamp('2022-01-01 00:00:00'))
+18:26:36 M6 fit ('peer_median', 'hand', Timestamp('2022-07-01 00:00:00'))
+18:26:43 M6 fit ('peer_median', 'hand', Timestamp('2023-01-01 00:00:00'))
+18:26:50 M6 fit ('peer_median', 'hand', Timestamp('2023-07-01 00:00:00'))
+CF {"alpha": 0.08, "loss": "peer_median", "rep": "hand"}                  | n 54 G  0.21 WR  55.6 S [4, 3, 4] GM [2, 0, 1] neg [3, 4, 5] worst [-4.41, -5.13, -6.1] | yrs4 0 P4 0.0 | peers 0/18 | -
+CF {"alpha": 0.15, "loss": "peer_median", "rep": "hand"}                  | n 54 G  0.21 WR  55.6 S [4, 3, 4] GM [2, 0, 1] neg [3, 4, 5] worst [-4.41, -5.13, -6.1] | yrs4 0 P4 0.0 | peers 0/18 | -
+PBO {'pbo': 0.1286, 'combinations': 70, 'configurations': 8, 'months': 32, 'logit_median': 0.452} | RC {'best': '{"alpha": 0.08, "loss": "peer_median", "rep": "peh"}', 'best_mean_monthly': 1.182, 'p_value': np.float64(0.0195), 'configurations': 8}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 8, 'best_p4': 0.0005, 'Z_p4': 0.5617, 'pbo': 0.1286}
+18:27:17 CF july/vsZ10 {'{"alpha": 0.08, "loss": "asset", "rep": "peh"}': (-2.09, {'better': 1, 'worse': 19}), '{"alpha": 0.15, "loss": "asset", "rep": "peh"}': (-2.09, {'better': 1, 'worse': 19}), '{"alpha": 0.08, "loss": "asset", "rep": "hand"}': (-2.09, {'better': 1, 'worse': 22}), '{"alpha": 0.15, "loss": "asset", "rep": "hand"}': (-2.09, {'better': 1, 'worse': 22}), '{"alpha": 0.08, "loss": "peer_median", "rep": "peh"}': (-2.09, {'better': 1, 'worse': 16}), '{"alpha": 0.15, "loss": "peer_median", "rep": "peh"}': (-2.09, {'better': 1, 'worse': 16}), '{"alpha": 0.08, "loss": "peer_median", "rep": "hand"}': (-4.41, {'better': 1, 'worse': 22}), '{"alpha": 0.15, "loss": "peer_median", "rep": "hand"}': (-4.41, {'better': 1, 'worse': 22})}
+18:28:16 M7 PFN trained ('uniform', 'empirical')
+CG {"b": 0.04, "context": "events", "points": "c2c3", "rho": "uniform", " | n 54 G  2.08 WR  88.9 S [7, 8, 9] GM [7, 7, 9] neg [2, 1, 0] worst [-20.0, -5.13, 6.0] | yrs4 1 P4 0.5723 | peers 5/18 | E
+CG {"b": 0.04, "context": "plus_pseudo", "points": "c2c3", "rho": "unifor | n 54 G  2.30 WR  94.4 S [7, 9, 9] GM [7, 9, 8] neg [2, 0, 0] worst [-20.0, 6.0, 2.37] | yrs4 2 P4 0.6295 | peers 6/18 | E
+18:32:45 M7 PFN trained ('uniform', 'x2')
+CG {"b": 0.04, "context": "events", "points": "c2c3", "rho": "uniform", " | n 54 G  2.32 WR  92.6 S [7, 9, 9] GM [7, 8, 9] neg [2, 0, 0] worst [-20.0, 2.84, 6.0] | yrs4 2 P4 0.6298 | peers 6/18 | E
+CG {"b": 0.04, "context": "plus_pseudo", "points": "c2c3", "rho": "unifor | n 54 G  2.38 WR  94.4 S [7, 9, 9] GM [7, 9, 9] neg [2, 0, 0] worst [-20.0, 6.0, 6.0] | yrs4 2 P4 0.6452 | peers 6/18 | E
+18:34:29 M7 PFN trained ('sceptical', 'empirical')
+CG {"b": 0.04, "context": "events", "points": "c2c3", "rho": "sceptical", | n 54 G  2.34 WR  94.4 S [7, 9, 9] GM [7, 8, 9] neg [2, 0, 0] worst [-20.0, 3.74, 6.0] | yrs4 2 P4 0.6245 | peers 6/18 | E
+CG {"b": 0.04, "context": "plus_pseudo", "points": "c2c3", "rho": "scepti | n 54 G  2.38 WR  94.4 S [7, 9, 9] GM [7, 9, 9] neg [2, 0, 0] worst [-20.0, 6.0, 6.0] | yrs4 2 P4 0.6452 | peers 5/18 | E
+18:36:15 M7 PFN trained ('sceptical', 'x2')
+CG {"b": 0.04, "context": "events", "points": "c2c3", "rho": "sceptical", | n 54 G  2.32 WR  92.6 S [7, 9, 9] GM [7, 8, 9] neg [2, 0, 0] worst [-20.0, 2.84, 6.0] | yrs4 2 P4 0.6298 | peers 6/18 | E
+CG {"b": 0.04, "context": "plus_pseudo", "points": "c2c3", "rho": "scepti | n 54 G  2.38 WR  94.4 S [7, 9, 9] GM [7, 9, 9] neg [2, 0, 0] worst [-20.0, 6.0, 6.0] | yrs4 2 P4 0.6452 | peers 6/18 | E
+PBO {'pbo': 0.8, 'combinations': 70, 'configurations': 8, 'months': 32, 'logit_median': -1.666} | RC {'best': '{"b": 0.04, "context": "plus_pseudo", "points": "c2c3", "rho": "uniform", "share": "x2"}', 'best_mean_monthly': 4.015, 'p_value': np.float64(0.0), 'configurations': 8}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 8, 'floor_all_years': 0, 'best_p4': 0.6452, 'Z_p4': 0.5617, 'pbo': 0.8}
+18:37:01 CG july/vsZ10 {'{"b": 0.04, "context": "events", "points": "c2c3", "rho": "u': (-20.0, {'better': 0, 'worse': 1}), '{"b": 0.04, "context": "plus_pseudo", "points": "c2c3", "rho': (-20.0, {'better': 0, 'worse': 0}), '{"b": 0.04, "context": "events", "points": "c2c3", "rho": "s': (-20.0, {'better': 0, 'worse': 1})}
+18:37:01 done

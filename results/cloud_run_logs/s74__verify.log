@@ -1,0 +1,6 @@
+BT2 rule for 2024 {'theta': {'s1': 9.956, 's2': 9.988, 't2': 2, 'd': 0.038, 'T': 2.5, 'stake2': True, 'B': 9.884, 'x': -5.992}, 'fitness': 0.1073, 'ref_fitness': {'Z10': 0.0653, 'P1': 0.0, 'LAD10': 0.058}, 'sim_calibration': {'Z10_month_ge5': 0.709, 'Z10_month_breach': 0.196, 'events': 181}}
+BT2 rule for 2025 {'theta': {'s1': 10.0, 's2': 10.0, 't2': 2, 'd': 0.0, 'T': 2.5, 'stake2': True, 'B': 9.56, 'x': -6.0}, 'fitness': 0.0947, 'ref_fitness': {'Z10': 0.0573, 'P1': 0.0, 'LAD10': 0.0547}, 'sim_calibration': {'Z10_month_ge5': 0.733, 'Z10_month_breach': 0.187, 'events': 228}}
+BT2 rule for 2026 {'theta': {'s1': 9.904, 's2': 9.997, 't2': 2, 'd': 0.0, 'T': 2.501, 'stake2': True, 'B': 6.49, 'x': -5.983}, 'fitness': 0.1493, 'ref_fitness': {'Z10': 0.106, 'P1': 0.0, 'LAD10': 0.108}, 'sim_calibration': {'Z10_month_ge5': 0.737, 'Z10_month_breach': 0.176, 'events': 285}}
+VERIFY BM69_constrained_rl identical
+VERIFY BW73_esper_clone identical
+VERIFY BT73_scorecard_es identical

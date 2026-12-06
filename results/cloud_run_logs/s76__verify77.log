@@ -1,0 +1,15 @@
+21:08:49 world {'close+next1000': 343, 'next1000+next1300': 343} pseudo 8988
+21:13:12 M2 fit 2021-01-01 group 1144
+21:14:21 M2 fit 2021-07-01 group 2743
+21:14:56 M2 fit 2022-01-01 group 4394
+21:15:33 M2 fit 2022-07-01 group 5993
+21:16:09 M2 fit 2023-01-01 group 7644
+21:16:45 M2 fit 2023-07-01 group 9256
+21:17:21 M2 fit 2024-01-01 group 10894
+21:17:58 M2 fit 2024-07-01 group 12506
+21:18:37 M2 fit 2025-01-01 group 14170
+21:19:17 M2 fit 2025-07-01 group 15756
+21:19:56 M2 fit 2026-01-01 group 17420
+21:20:36 M2 fit 2026-07-01 group 19019
+VERIFY CC75_soft_scorecard_real identical
+VERIFY CB75_contagion_mae_dsad identical

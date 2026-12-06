@@ -1,0 +1,15 @@
+bench ready (7s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+BJ {"S": 7.0, "d": 4.0}                                                   | n 43 G  1.23 WR  76.7 S [8, 6, 7] GM [2, 3, 3] neg [1, 2, 3] worst [-1.0, -11.38, -10.13] | yrs4 0 P4 0.003 | peers 0/18 | -
+BJ {"S": 8.0, "d": 4.0}                                                   | n 43 G  2.15 WR  88.4 S [8, 7, 9] GM [2, 3, 5] neg [1, 2, 1] worst [-2.0, -12.17, -1.17] | yrs4 0 P4 0.0127 | peers 0/18 | -
+BJ {"S": 8.0, "d": 5.0}                                                   | n 39 G  2.12 WR  87.2 S [8, 7, 9] GM [2, 1, 4] neg [1, 1, 1] worst [-5.0, -8.42, -0.16] | yrs4 0 P4 0.001 | peers 0/18 | -
+BJ {"S": 10.0, "d": 5.0}                                                  | n 39 G  2.59 WR  94.9 S [8, 8, 10] GM [2, 2, 5] neg [1, 1, 0] worst [-7.0, -1.5, 3.0] | yrs4 0 P4 0.0055 | peers 0/18 | -
+BJ {"S": 6.0, "d": 3.0}                                                   | n 49 G  0.75 WR  69.4 S [7, 6, 6] GM [2, 5, 3] neg [2, 2, 4] worst [-9.95, -12.18, -9.09] | yrs4 0 P4 0.027 | peers 0/18 | -
+BJ {"S": 7.0, "d": 3.0}                                                   | n 49 G  1.26 WR  77.6 S [8, 6, 7] GM [3, 5, 4] neg [1, 3, 3] worst [-8.12, -12.18, -11.12] | yrs4 0 P4 0.054 | peers 0/18 | -
+PBO {'pbo': 0.3286, 'combinations': 70, 'configurations': 6, 'months': 32, 'logit_median': 0.288} | RC {'best': '{"S": 10.0, "d": 5.0}', 'best_mean_monthly': 3.152, 'p_value': np.float64(0.0012), 'configurations': 6}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 2, 'best_p4': 0.054, 'Z_p4': 0.5617, 'pbo': 0.3286}
+legs {"S": 7.0, "d": 4.0} {'dip': {'n': 15, 'G': 1.088, 'stops': 5}, 'first': {'n': 28, 'G': 1.304, 'stops': 5}} jul21 -1.0
+legs {"S": 8.0, "d": 4.0} {'dip': {'n': 15, 'G': 1.803, 'stops': 3}, 'first': {'n': 28, 'G': 2.338, 'stops': 2}} jul21 -2.0
+legs {"S": 8.0, "d": 5.0} {'dip': {'n': 11, 'G': 1.57, 'stops': 3}, 'first': {'n': 28, 'G': 2.338, 'stops': 2}} jul21 -5.0
+legs {"S": 10.0, "d": 5.0} {'dip': {'n': 11, 'G': 2.4, 'stops': 1}, 'first': {'n': 28, 'G': 2.659, 'stops': 1}} jul21 -7.0
+legs {"S": 6.0, "d": 3.0} {'dip': {'n': 21, 'G': 0.693, 'stops': 8}, 'first': {'n': 28, 'G': 0.794, 'stops': 7}} jul21 -6.5
+legs {"S": 7.0, "d": 3.0} {'dip': {'n': 21, 'G': 1.195, 'stops': 6}, 'first': {'n': 28, 'G': 1.304, 'stops': 5}} jul21 -8.12

@@ -1,0 +1,24 @@
+bench ready (8s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+first-buy check ok 28
+BF {"K": 3, "d": 1.5, "mode": "skip"}                                     | n 44 G  2.30 WR  95.5 S [8, 9, 10] GM [3, 7, 5] neg [1, 0, 0] worst [-30.0, 3.0, 3.0] | yrs4 0 P4 0.104 | peers 1/18 | -
+BF {"K": 10, "d": 1.5, "mode": "skip"}                                    | n 51 G  2.04 WR  94.1 S [8, 9, 10] GM [4, 9, 7] neg [1, 0, 0] worst [-45.0, 6.0, 3.0] | yrs4 2 P4 0.4295 | peers 6/18 | -
+BF {"K": 3, "d": 3.0, "mode": "skip"}                                     | n 39 G  2.25 WR  94.9 S [8, 9, 10] GM [0, 5, 5] neg [1, 0, 0] worst [-30.0, 3.0, 3.0] | yrs4 0 P4 0.0103 | peers 0/18 | -
+BF {"K": 10, "d": 3.0, "mode": "skip"}                                    | n 49 G  2.45 WR  95.9 S [8, 9, 10] GM [3, 8, 7] neg [1, 0, 0] worst [-27.0, 3.0, 3.0] | yrs4 2 P4 0.3232 | peers 3/18 | B
+BF {"K": 3, "d": 1.5, "mode": "fallback"}                                 | n 56 G  1.72 WR  91.1 S [8, 9, 8] GM [7, 9, 8] neg [1, 0, 1] worst [-45.0, 6.0, -12.0] | yrs4 1 P4 0.4027 | peers 3/18 | -
+BF {"K": 10, "d": 1.5, "mode": "fallback"}                                | n 56 G  1.79 WR  92.9 S [7, 9, 10] GM [5, 9, 9] neg [2, 0, 0] worst [-45.0, 6.0, 3.0] | yrs4 2 P4 0.5315 | peers 9/18 | -
+BF {"K": 3, "d": 3.0, "mode": "fallback"}                                 | n 56 G  1.75 WR  91.1 S [8, 9, 8] GM [7, 9, 8] neg [1, 0, 1] worst [-45.0, 6.0, -12.0] | yrs4 1 P4 0.4027 | peers 3/18 | -
+BF {"K": 10, "d": 3.0, "mode": "fallback"}                                | n 56 G  1.86 WR  92.9 S [7, 8, 10] GM [5, 8, 9] neg [2, 1, 0] worst [-27.0, -12.0, 3.0] | yrs4 1 P4 0.3093 | peers 4/18 | -
+BF {"K": 10, "d": 1.5, "mode": "both"}                                    | n 44 G  1.94 WR  93.2 S [4, 9, 7] GM [3, 8, 7] neg [1, 0, 0] worst [-42.0, 3.0, 6.0] | yrs4 2 P4 0.3232 | peers 2/18 | -
+BF {"K": 10, "d": 3.0, "mode": "both"}                                    | n 29 G  2.65 WR  96.6 S [3, 8, 8] GM [0, 2, 4] neg [1, 0, 0] worst [-9.0, 3.0, 3.0] | yrs4 0 P4 0.0 | peers 0/18 | B
+PBO {'pbo': 0.5429, 'combinations': 70, 'configurations': 10, 'months': 32, 'logit_median': -0.981} | RC {'best': '{"K": 10, "d": 3.0, "mode": "skip"}', 'best_mean_monthly': 3.753, 'p_value': np.float64(0.0), 'configurations': 10}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 1, 'best_p4': 0.5315, 'Z_p4': 0.5617, 'pbo': 0.5429}
+legs {"K": 3, "d": 1.5, "mode": "skip"} {'first': {'n': 28, 'G': 2.481}, 'limit': {'n': 16, 'G': 1.973, 'stops': 1}} jul21 -30.0
+legs {"K": 10, "d": 1.5, "mode": "skip"} {'first': {'n': 28, 'G': 2.481}, 'limit': {'n': 23, 'G': 1.503, 'stops': 2}} jul21 -45.0
+legs {"K": 3, "d": 3.0, "mode": "skip"} {'first': {'n': 28, 'G': 2.481}, 'limit': {'n': 11, 'G': 1.651, 'stops': 1}} jul21 -30.0
+legs {"K": 10, "d": 3.0, "mode": "skip"} {'first': {'n': 28, 'G': 2.481}, 'limit': {'n': 21, 'G': 2.411, 'stops': 1}} jul21 -27.0
+legs {"K": 3, "d": 1.5, "mode": "fallback"} {'first': {'n': 28, 'G': 2.481}, 'limit': {'n': 28, 'G': 0.968, 'stops': 3}} jul21 -45.0
+legs {"K": 10, "d": 1.5, "mode": "fallback"} {'first': {'n': 28, 'G': 2.481}, 'limit': {'n': 28, 'G': 1.096, 'stops': 3}} jul21 -45.0
+legs {"K": 3, "d": 3.0, "mode": "fallback"} {'first': {'n': 28, 'G': 2.481}, 'limit': {'n': 28, 'G': 1.026, 'stops': 3}} jul21 -45.0
+legs {"K": 10, "d": 3.0, "mode": "fallback"} {'first': {'n': 28, 'G': 2.481}, 'limit': {'n': 28, 'G': 1.242, 'stops': 3}} jul21 -27.0
+legs {"K": 10, "d": 1.5, "mode": "both"} {'first': {'n': 0, 'G': None}, 'limit': {'n': 44, 'G': 1.937, 'stops': 3}} jul21 -42.0
+legs {"K": 10, "d": 3.0, "mode": "both"} {'first': {'n': 0, 'G': None}, 'limit': {'n': 29, 'G': 2.654, 'stops': 1}} jul21 -9.0

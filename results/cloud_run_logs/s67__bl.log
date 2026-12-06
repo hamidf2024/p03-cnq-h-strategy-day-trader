@@ -1,0 +1,11 @@
+bench ready (8s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+BL {"kappa": 0.0, "state": "basic"}                                       | n 56 G  2.01 WR  92.9 S [6, 9, 10] GM [6, 9, 10] neg [3, 0, 0] worst [-30.0, 6.0, 6.0] | yrs4 2 P4 0.544 | peers 7/18 | -
+BL {"kappa": 0.0, "state": "sector"}                                      | n 56 G  1.43 WR  85.7 S [4, 7, 9] GM [4, 7, 8] neg [3, 1, 0] worst [-30.0, -3.28, 0.23] | yrs4 1 P4 0.307 | peers 4/18 | -
+BL {"kappa": 2.0, "state": "basic"}                                       | n 56 G  0.40 WR  82.1 S [5, 5, 5] GM [4, 0, 1] neg [3, 2, 0] worst [-30.0, -3.28, 0.07] | yrs4 0 P4 0.0 | peers 0/18 | -
+BL {"kappa": 2.0, "state": "sector"}                                      | n 56 G  0.68 WR  73.2 S [5, 4, 7] GM [4, 3, 6] neg [3, 4, 2] worst [-30.0, -3.28, -3.79] | yrs4 0 P4 0.04 | peers 0/18 | -
+PBO {'pbo': 0.0, 'combinations': 70, 'configurations': 4, 'months': 32, 'logit_median': 1.386} | RC {'best': '{"kappa": 0.0, "state": "basic"}', 'best_mean_monthly': 3.524, 'p_value': np.float64(0.0), 'configurations': 4}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 0, 'best_p4': 0.544, 'Z_p4': 0.5617, 'pbo': 0.0}
+policy {"kappa": 0.0, "state": "basic"} {'n': 2, 'G': -0.215, 'months': ['2021-11']} jul21 -30.0
+policy {"kappa": 0.0, "state": "sector"} {'n': 11, 'G': -0.406, 'months': ['2021-09', '2021-11', '2021-12', '2022-01', '2022-08', '2023-05', '2023-08']} jul21 -30.0
+policy {"kappa": 2.0, "state": "basic"} {'n': 38, 'G': 0.552, 'months': ['2021-09', '2021-11', '2021-12', '2022-01', '2022-02', '2022-03', '2022-04', '2022-05', '2022-07', '2022-08', '2022-09', '2022-12', '2023-02', '2023-03', '2023-04', '2023-05', '2023-06', '2023-07', '2023-08', '2023-09', '2023-10']} jul21 -30.0
+policy {"kappa": 2.0, "state": "sector"} {'n': 24, 'G': -0.235, 'months': ['2021-09', '2021-11', '2021-12', '2022-01', '2022-02', '2022-04', '2022-07', '2022-08', '2022-09', '2023-02', '2023-04', '2023-05', '2023-06', '2023-08']} jul21 -30.0

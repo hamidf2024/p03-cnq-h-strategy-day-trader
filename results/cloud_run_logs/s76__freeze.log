@@ -1,0 +1,12 @@
+bench ready (11s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+19:25:41 world {'close+next1000': 167, 'next1000+next1300': 167} pseudo 4632
+19:26:39 M7 PFN trained ('uniform', 'x2')
+19:28:57 training result CG75_slide_prior_pfn {'n': 56, 'G': 2.402, 'p_all_four': 0.6545, 'stage75': {'n': 54, 'G': 2.379, 'p_all_four': 0.6452}}
+19:29:08 M2 fit 2021-01-01 group 1144
+19:29:28 M2 fit 2021-07-01 group 2743
+19:29:38 M2 fit 2022-01-01 group 4394
+19:29:50 M2 fit 2022-07-01 group 5993
+19:30:02 M2 fit 2023-01-01 group 7644
+19:30:15 M2 fit 2023-07-01 group 9256
+19:30:28 training result CB75_contagion_mae {'n': 56, 'G': 2.004, 'p_all_four': 0.5995, 'stage75': {'n': 54, 'G': 2.255, 'p_all_four': 0.6275}}
+19:30:28 artefact + manifest written

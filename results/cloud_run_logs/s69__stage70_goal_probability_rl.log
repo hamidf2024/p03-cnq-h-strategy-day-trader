@@ -1,0 +1,19 @@
+bench ready (7s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+BN {"actions": "base", "prior": 1, "w_loss": 1.0}                         | n 51 G  2.75 WR  98.0 S [8, 9, 10] GM [4, 9, 10] neg [1, 0, 0] worst [-15.0, 6.0, 6.0] | yrs4 2 P4 0.5717 | peers 7/18 | E
+BN {"actions": "base", "prior": 3, "w_loss": 1.0}                         | n 51 G  2.75 WR  98.0 S [8, 9, 10] GM [4, 9, 10] neg [1, 0, 0] worst [-15.0, 6.0, 6.0] | yrs4 2 P4 0.5717 | peers 7/18 | E
+BN {"actions": "plus", "prior": 1, "w_loss": 1.0}                         | n 51 G  2.75 WR  98.0 S [8, 9, 10] GM [4, 9, 10] neg [1, 0, 0] worst [-15.0, 6.0, 6.0] | yrs4 2 P4 0.5717 | peers 7/18 | E
+BN {"actions": "plus", "prior": 3, "w_loss": 1.0}                         | n 51 G  2.75 WR  98.0 S [8, 9, 10] GM [4, 9, 10] neg [1, 0, 0] worst [-15.0, 6.0, 6.0] | yrs4 2 P4 0.5717 | peers 7/18 | E
+BN {"actions": "base", "prior": 1, "w_loss": 3.0}                         | n 51 G  2.75 WR  98.0 S [8, 9, 10] GM [4, 9, 10] neg [1, 0, 0] worst [-15.0, 6.0, 6.0] | yrs4 2 P4 0.5717 | peers 5/18 | E
+BN {"actions": "base", "prior": 3, "w_loss": 3.0}                         | n 51 G  2.75 WR  98.0 S [8, 9, 10] GM [4, 9, 10] neg [1, 0, 0] worst [-15.0, 6.0, 6.0] | yrs4 2 P4 0.5717 | peers 7/18 | E
+BN {"actions": "plus", "prior": 1, "w_loss": 3.0}                         | n 51 G  2.75 WR  98.0 S [8, 9, 10] GM [4, 9, 10] neg [1, 0, 0] worst [-15.0, 6.0, 6.0] | yrs4 2 P4 0.5717 | peers 7/18 | E
+BN {"actions": "plus", "prior": 3, "w_loss": 3.0}                         | n 51 G  2.75 WR  98.0 S [8, 9, 10] GM [4, 9, 10] neg [1, 0, 0] worst [-15.0, 6.0, 6.0] | yrs4 2 P4 0.5717 | peers 7/18 | E
+PBO {'pbo': 1.0, 'combinations': 70, 'configurations': 8, 'months': 32, 'logit_median': 0.0} | RC {'best': '{"actions": "base", "prior": 1, "w_loss": 1.0}', 'best_mean_monthly': 4.377, 'p_value': np.float64(0.0), 'configurations': 8}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 8, 'floor_all_years': 0, 'best_p4': 0.5717, 'Z_p4': 0.5617, 'pbo': 1.0}
+acts BN {"actions": "base", "prior": 1, "w_loss": 1.0} {2021: {0: 5, 1: 4}, 2022: {1: 9}, 2023: {1: 10}} jul21 -15.0 end [-0.4, 0.86, 0.0, 0.0]
+acts BN {"actions": "base", "prior": 3, "w_loss": 1.0} {2021: {0: 5, 1: 4}, 2022: {1: 9}, 2023: {1: 10}} jul21 -15.0 end [-0.08, 0.81, 0.0, 0.0]
+acts BN {"actions": "plus", "prior": 1, "w_loss": 1.0} {2021: {0: 5, 1: 4}, 2022: {1: 9}, 2023: {1: 10}} jul21 -15.0 end [-0.08, 0.97, 0.0, 0.0, 0.0]
+acts BN {"actions": "plus", "prior": 3, "w_loss": 1.0} {2021: {0: 5, 1: 4}, 2022: {1: 9}, 2023: {1: 10}} jul21 -15.0 end [-0.25, 0.97, 0.0, 0.0, 0.0]
+acts BN {"actions": "base", "prior": 1, "w_loss": 3.0} {2021: {0: 5, 1: 4}, 2022: {1: 9}, 2023: {1: 10}} jul21 -15.0 end [-1.21, 0.86, 0.0, 0.0]
+acts BN {"actions": "base", "prior": 3, "w_loss": 3.0} {2021: {0: 5, 1: 4}, 2022: {1: 9}, 2023: {1: 10}} jul21 -15.0 end [-0.23, 0.81, 0.0, 0.0]
+acts BN {"actions": "plus", "prior": 1, "w_loss": 3.0} {2021: {0: 5, 1: 4}, 2022: {1: 9}, 2023: {1: 10}} jul21 -15.0 end [-0.23, 0.97, 0.0, 0.0, 0.0]
+acts BN {"actions": "plus", "prior": 3, "w_loss": 3.0} {2021: {0: 5, 1: 4}, 2022: {1: 9}, 2023: {1: 10}} jul21 -15.0 end [-0.76, 0.97, 0.0, 0.0, 0.0]

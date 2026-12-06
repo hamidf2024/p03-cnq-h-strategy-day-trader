@@ -1,0 +1,12 @@
+bench ready (7s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+path check ok 143
+BC {"L": 10.0, "closed_profit": true}   | n 135 G  1.35 WR  77.0 S [7, 9, 6] GM [7, 8, 6] neg [3, 3, 4] worst [-14.87, -11.84, -10.56] | P4 0.0053 | insured {'n': 29, 'G': -4.106, 'months': 9, 'dropped': 8} jul21 -14.87 | -
+BC {"L": 10.0, "closed_profit": false}  | n 133 G  0.90 WR  69.9 S [6, 7, 4] GM [6, 6, 4] neg [4, 5, 6] worst [-14.87, -11.66, -10.56] | P4 0.0135 | insured {'n': 40, 'G': -4.084, 'months': 15, 'dropped': 10} jul21 -14.87 | -
+BC {"L": 9.0, "closed_profit": true}    | n 135 G  1.22 WR  75.6 S [7, 9, 5] GM [7, 8, 5] neg [3, 3, 5] worst [-14.87, -11.84, -10.49] | P4 0.0553 | insured {'n': 31, 'G': -4.231, 'months': 10, 'dropped': 8} jul21 -14.87 | -
+BC {"L": 9.0, "closed_profit": false}   | n 133 G  1.01 WR  69.9 S [6, 7, 4] GM [6, 6, 4] neg [4, 5, 6] worst [-14.87, -9.26, -10.4] | P4 0.022 | insured {'n': 40, 'G': -3.729, 'months': 15, 'dropped': 10} jul21 -14.87 | -
+BC {"L": 8.0, "closed_profit": true}    | n 129 G  1.24 WR  75.2 S [6, 9, 5] GM [6, 8, 5] neg [4, 3, 5] worst [-9.5, -9.11, -8.69] | P4 0.0815 | insured {'n': 30, 'G': -4.008, 'months': 11, 'dropped': 14} jul21 -8.29 | -
+BC {"L": 8.0, "closed_profit": false}   | n 128 G  0.91 WR  68.0 S [4, 7, 4] GM [4, 6, 4] neg [3, 5, 4] worst [-9.5, -9.11, -8.69] | P4 0.0173 | insured {'n': 41, 'G': -3.62, 'months': 17, 'dropped': 15} jul21 -8.29 | -
+BC {"L": 6.0, "closed_profit": true}    | n 128 G  1.08 WR  70.3 S [6, 8, 4] GM [6, 7, 4] neg [4, 4, 6] worst [-6.28, -9.11, -8.5] | P4 0.0168 | insured {'n': 37, 'G': -3.189, 'months': 13, 'dropped': 15} jul21 -6.03 | -
+BC {"L": 6.0, "closed_profit": false}   | n 127 G  0.76 WR  61.4 S [4, 6, 3] GM [4, 5, 3] neg [3, 6, 6] worst [-6.23, -9.11, -8.5] | P4 0.0027 | insured {'n': 51, 'G': -2.651, 'months': 19, 'dropped': 16} jul21 -6.03 | -
+PBO {'pbo': 0.3333, 'combinations': 6, 'configurations': 8, 'months': 32, 'logit_median': 0.223} | RC {'best': '{"L": 10.0, "closed_profit": true}', 'best_mean_monthly': 5.702, 'p_value': np.float64(0.0015), 'configurations': 8}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 4, 'best_p4': 0.0815, 'Z_p4': 0.5617, 'pbo': 0.3333}

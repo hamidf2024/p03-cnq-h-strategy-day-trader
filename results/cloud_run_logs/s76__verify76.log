@@ -1,0 +1,16 @@
+20:47:14 world {'close+next1000': 343, 'next1000+next1300': 343} pseudo 8988
+20:48:39 M7 PFN trained ('uniform', 'x2')
+21:00:18 M2 fit 2021-01-01 group 1144
+21:01:24 M2 fit 2021-07-01 group 2743
+21:02:01 M2 fit 2022-01-01 group 4394
+21:02:38 M2 fit 2022-07-01 group 5993
+21:03:18 M2 fit 2023-01-01 group 7644
+21:03:54 M2 fit 2023-07-01 group 9256
+21:04:31 M2 fit 2024-01-01 group 10894
+21:05:10 M2 fit 2024-07-01 group 12506
+21:05:48 M2 fit 2025-01-01 group 14170
+21:06:27 M2 fit 2025-07-01 group 15756
+21:07:09 M2 fit 2026-01-01 group 17420
+21:07:50 M2 fit 2026-07-01 group 19019
+VERIFY CG75_slide_prior_pfn identical
+VERIFY CB75_contagion_mae identical

@@ -1,0 +1,47 @@
+bench ready (8s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+SAMS 2021 history days 110 slide months 348 critic True
+SAMS 2022 history days 362 slide months 378 critic True
+SAMS 2023 history days 613 slide months 335 critic True
+BO {"eps": 0.05, "m": 1.0}                                                | n 56 G  0.23 WR  55.4 S [3, 4, 4] GM [2, 0, 1] neg [5, 4, 5] worst [-2.09, -5.13, -6.1] | yrs4 0 P4 0.0 | peers 0/18 | -
+BO {"eps": 0.05, "m": 2.0}                                                | n 56 G  0.23 WR  55.4 S [3, 4, 4] GM [2, 0, 1] neg [5, 4, 5] worst [-2.09, -5.13, -6.1] | yrs4 0 P4 0.0 | peers 0/18 | -
+BO {"eps": 0.1, "m": 1.0}                                                 | n 56 G  0.24 WR  51.8 S [3, 2, 3] GM [1, 2, 3] neg [5, 5, 5] worst [-2.09, -5.85, -6.1] | yrs4 0 P4 0.0 | peers 0/18 | -
+BO {"eps": 0.1, "m": 2.0}                                                 | n 56 G  0.24 WR  51.8 S [3, 2, 3] GM [1, 2, 3] neg [5, 5, 5] worst [-2.09, -5.85, -6.1] | yrs4 0 P4 0.0 | peers 0/18 | -
+BO {"eps": 0.2, "m": 1.0}                                                 | n 56 G  0.79 WR  58.9 S [4, 5, 6] GM [4, 5, 6] neg [5, 4, 4] worst [-4.2, -5.85, -8.92] | yrs4 0 P4 0.057 | peers 0/18 | -
+BO {"eps": 0.2, "m": 2.0}                                                 | n 56 G  0.79 WR  58.9 S [4, 5, 6] GM [4, 5, 6] neg [5, 4, 4] worst [-4.2, -5.85, -8.92] | yrs4 0 P4 0.057 | peers 0/18 | -
+BO {"eps": null, "m": 1.0}                                                | n 56 G  1.83 WR  87.5 S [7, 7, 10] GM [7, 7, 10] neg [2, 2, 0] worst [-12.28, -13.92, 6.0] | yrs4 1 P4 0.2 | peers 4/18 | -
+BO {"eps": null, "m": 2.0}                                                | n 56 G  1.29 WR  80.4 S [7, 7, 8] GM [7, 7, 8] neg [2, 2, 2] worst [-12.28, -13.92, -8.92] | yrs4 1 P4 0.1895 | peers 5/18 | -
+PBO {'pbo': 0.0286, 'combinations': 70, 'configurations': 8, 'months': 32, 'logit_median': 2.079} | RC {'best': '{"eps": null, "m": 1.0}', 'best_mean_monthly': 3.201, 'p_value': np.float64(0.0008), 'configurations': 8}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 6, 'best_p4': 0.2, 'Z_p4': 0.5617, 'pbo': 0.0286}
+BP {"chk": "d1", "tau": 0.05}                                             | n 40 G  0.22 WR  45.0 S [1, 1, 2] GM [0, 1, 2] neg [3, 5, 5] worst [-1.54, -2.95, -4.75] | yrs4 0 P4 0.0 | peers 0/18 | -
+BP {"chk": "d1", "tau": 0.1}                                              | n 55 G  0.09 WR  32.7 S [1, 1, 2] GM [0, 1, 2] neg [3, 5, 5] worst [-1.54, -6.5, -4.75] | yrs4 0 P4 0.0 | peers 0/18 | -
+BP {"chk": "d1", "tau": 0.2}                                              | n 56 G  0.09 WR  32.1 S [1, 1, 2] GM [0, 1, 2] neg [3, 5, 5] worst [-1.54, -6.5, -4.75] | yrs4 0 P4 0.0 | peers 0/18 | -
+BP {"chk": "d1", "tau": 0.4}                                              | n 56 G  0.09 WR  32.1 S [1, 1, 2] GM [0, 1, 2] neg [3, 5, 5] worst [-1.54, -6.5, -4.75] | yrs4 0 P4 0.0 | peers 0/18 | -
+BP {"chk": "always10", "tau": 0.0}                                        | n 56 G  0.24 WR  51.8 S [3, 2, 3] GM [1, 2, 3] neg [5, 5, 5] worst [-2.09, -5.85, -6.1] | yrs4 0 P4 0.0 | peers 0/18 | -
+BP {"chk": "alwaysd1", "tau": 0.0}                                        | n 56 G  0.09 WR  32.1 S [1, 1, 2] GM [0, 1, 2] neg [3, 5, 5] worst [-1.54, -6.5, -4.75] | yrs4 0 P4 0.0 | peers 0/18 | -
+PBO {'pbo': 0.4714, 'combinations': 70, 'configurations': 6, 'months': 32, 'logit_median': 0.916} | RC {'best': '{"chk": "always10", "tau": 0.0}', 'best_mean_monthly': 0.417, 'p_value': np.float64(0.2068), 'configurations': 6}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 6, 'best_p4': 0.0, 'Z_p4': 0.5617, 'pbo': 0.4714}
+BQ {"floor": -8.0, "menu": "P1P2"}                                        | n 36 G  0.41 WR  52.8 S [4, 3, 4] GM [0, 0, 3] neg [3, 5, 5] worst [-1.54, -2.95, -6.1] | yrs4 0 P4 0.0 | peers 0/18 | -
+BQ {"floor": -10.0, "menu": "P1P2"}                                       | n 36 G  0.41 WR  52.8 S [4, 3, 4] GM [0, 0, 3] neg [3, 5, 5] worst [-1.54, -2.95, -6.1] | yrs4 0 P4 0.0 | peers 0/18 | -
+BQ {"floor": -8.0, "menu": "P1P2P3"}                                      | n 36 G  0.41 WR  52.8 S [4, 3, 4] GM [0, 0, 3] neg [3, 5, 5] worst [-1.54, -2.95, -6.1] | yrs4 0 P4 0.0 | peers 0/18 | -
+BQ {"floor": -10.0, "menu": "P1P2P3"}                                     | n 36 G  0.41 WR  52.8 S [4, 3, 4] GM [0, 0, 3] neg [3, 5, 5] worst [-1.54, -2.95, -6.1] | yrs4 0 P4 0.0 | peers 0/18 | -
+BQ {"floor": -8.0, "menu": "P1P4"}                                        | n 36 G  0.41 WR  52.8 S [4, 3, 4] GM [0, 0, 3] neg [3, 5, 5] worst [-1.54, -2.95, -6.1] | yrs4 0 P4 0.0 | peers 0/18 | -
+BQ {"floor": -10.0, "menu": "P1P4"}                                       | n 36 G  0.41 WR  52.8 S [4, 3, 4] GM [0, 0, 3] neg [3, 5, 5] worst [-1.54, -2.95, -6.1] | yrs4 0 P4 0.0 | peers 0/18 | -
+PBO {'pbo': 1.0, 'combinations': 70, 'configurations': 6, 'months': 32, 'logit_median': 0.0} | RC {'best': '{"floor": -8.0, "menu": "P1P2"}', 'best_mean_monthly': 0.459, 'p_value': np.float64(0.0707), 'configurations': 6}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 6, 'best_p4': 0.0, 'Z_p4': 0.5617, 'pbo': 1.0}
+BS {"alpha": 0.1, "c": 0.5, "n0": 3}                                      | n 31 G  0.28 WR  51.6 S [4, 3, 4] GM [0, 0, 0] neg [4, 5, 5] worst [-1.54, -2.95, -4.75] | yrs4 0 P4 0.0 | peers 0/18 | -
+BS {"alpha": 0.3, "c": 0.5, "n0": 3}                                      | n 31 G  0.28 WR  51.6 S [4, 3, 4] GM [0, 0, 0] neg [4, 5, 5] worst [-1.54, -2.95, -4.75] | yrs4 0 P4 0.0 | peers 0/18 | -
+BS {"alpha": 0.1, "c": 0.5, "n0": 6}                                      | n 39 G  0.36 WR  51.3 S [4, 3, 4] GM [0, 0, 3] neg [4, 5, 5] worst [-1.54, -2.95, -6.1] | yrs4 0 P4 0.0 | peers 0/18 | -
+BS {"alpha": 0.3, "c": 0.5, "n0": 6}                                      | n 39 G  0.36 WR  51.3 S [4, 3, 4] GM [0, 0, 3] neg [4, 5, 5] worst [-1.54, -2.95, -6.1] | yrs4 0 P4 0.0 | peers 0/18 | -
+BS {"alpha": 0.1, "c": 1.0, "n0": 3}                                      | n 31 G  0.28 WR  51.6 S [4, 3, 4] GM [0, 0, 0] neg [4, 5, 5] worst [-1.54, -2.95, -4.75] | yrs4 0 P4 0.0 | peers 0/18 | -
+BS {"alpha": 0.3, "c": 1.0, "n0": 3}                                      | n 31 G  0.28 WR  51.6 S [4, 3, 4] GM [0, 0, 0] neg [4, 5, 5] worst [-1.54, -2.95, -4.75] | yrs4 0 P4 0.0 | peers 0/18 | -
+BS {"alpha": 0.1, "c": 1.0, "n0": 6}                                      | n 39 G  0.36 WR  51.3 S [4, 3, 4] GM [0, 0, 3] neg [4, 5, 5] worst [-1.54, -2.95, -6.1] | yrs4 0 P4 0.0 | peers 0/18 | -
+BS {"alpha": 0.3, "c": 1.0, "n0": 6}                                      | n 39 G  0.36 WR  51.3 S [4, 3, 4] GM [0, 0, 3] neg [4, 5, 5] worst [-1.54, -2.95, -6.1] | yrs4 0 P4 0.0 | peers 0/18 | -
+PBO {'pbo': 0.7143, 'combinations': 70, 'configurations': 8, 'months': 32, 'logit_median': -0.956} | RC {'best': '{"alpha": 0.1, "c": 0.5, "n0": 6}', 'best_mean_monthly': 0.44, 'p_value': np.float64(0.0902), 'configurations': 8}
+SUMMARY {'passes': 0, 'gate_A': 0, 'gate_E': 0, 'floor_all_years': 8, 'best_p4': 0.0, 'Z_p4': 0.5617, 'pbo': 0.7143}
+BR Z {'worst_sim_month': -55.47, 'cvar10_month_under_slides': -35.61, 'p_all_four': 0.5617, 'july_2021': -30.0}
+BR ladder(BM-like) {'worst_sim_month': -96.19, 'cvar10_month_under_slides': -67.64, 'p_all_four': 0.5617, 'july_2021': -39.0}
+BR A eps0.10 m2 {'worst_sim_month': -28.52, 'cvar10_month_under_slides': -6.14, 'p_all_four': 0.0, 'july_2021': -2.09}
+BR A off m2 {'worst_sim_month': -46.31, 'cvar10_month_under_slides': -21.49, 'p_all_four': 0.1895, 'july_2021': -10.03}
+BR B tau0.2 {'worst_sim_month': -28.52, 'cvar10_month_under_slides': -6.14, 'p_all_four': 0.0, 'july_2021': -1.54}
+BR A+ladder {'worst_sim_month': -28.52, 'cvar10_month_under_slides': -6.14, 'p_all_four': 0.0, 'july_2021': -2.09}
+BR selected: No Solution Found (keep BM)

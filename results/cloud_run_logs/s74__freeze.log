@@ -1,0 +1,5 @@
+bench ready (12s); references {'M': 0.152, 'Z': 0.5617}, Z G 2.129
+training result reproduced: BM69_constrained_rl (80, 2.696)
+training result reproduced: BW73_esper_clone (54, 2.379)
+training result reproduced: BT73_scorecard_es (56, 1.661)
+artefact + manifest written
